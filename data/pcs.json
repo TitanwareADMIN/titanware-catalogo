@@ -220,5 +220,286 @@
         "qty": 1
       }
     ]
+  },
+  {
+    "id": "pc-pc-gamer-inicial-ryzen-5-5500-rtx-3050",
+    "nombre": "PC Gamer Inicial Ryzen 5 5500 + RTX 3050",
+    "categoria": "Gamer",
+    "descripcion": "Tu primera PC gamer: juega Fortnite, Valorant, CS2 y GTA V en 1080p con buenos FPS. Gabinete con vidrio templado y 3 ventiladores RGB.",
+    "destacado": false,
+    "precio": 1726998,
+    "imagen": "",
+    "componentes": [
+      {
+        "id": "amd-ryzen-5-5500-sin-video-con-cooler-box-am4",
+        "qty": 1
+      },
+      {
+        "id": "mother-asus-prime-b550m-k-argb-ddr4-am4",
+        "qty": 1
+      },
+      {
+        "id": "hiksemi-sword-rgb-16gb-ddr4-3200mhz-con-disipador",
+        "qty": 1
+      },
+      {
+        "id": "hd-ssd-500gb-kingston-snvs-nv3-m-2-nvme-gen4",
+        "qty": 1
+      },
+      {
+        "id": "placa-de-video-geforce-rtx-3050-6gb-asus-dual-oc",
+        "qty": 1
+      },
+      {
+        "id": "sentey-epp600-gt-600w-80-plus-bronze",
+        "qty": 1
+      },
+      {
+        "id": "gabinete-raptor-blaze-force-v2-tg-3fan-rgb",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": "pc-pc-gamer-esports-ryzen-5-8600g-16gb-ddr5",
+    "nombre": "PC Gamer eSports Ryzen 5 8600G 16GB DDR5",
+    "categoria": "Gamer",
+    "descripcion": "Gráficos Radeon 760M integrados: corre Valorant, LoL, Fortnite y CS2 sin placa de video. Plataforma AM5 lista para sumar una placa más adelante.",
+    "destacado": false,
+    "precio": 1697989,
+    "imagen": "",
+    "componentes": [
+      {
+        "id": "amd-ryzen-5-8600g-con-video-y-cooler-box-am5",
+        "qty": 1
+      },
+      {
+        "id": "mother-gigabyte-a620m-h-ddr5-am5",
+        "qty": 1
+      },
+      {
+        "id": "memox-16gb-ddr5-5600mhz",
+        "qty": 1
+      },
+      {
+        "id": "ssd-kingston-nv3-1tb-m-2-nvme-pcie-gen4",
+        "qty": 1
+      },
+      {
+        "id": "x-micro-600w-80-plus-bronze",
+        "qty": 1
+      },
+      {
+        "id": "gabinete-evolabs-duality-tg-4fan-argb",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": "pc-pc-gamer-ryzen-5-7600-rtx-5060",
+    "nombre": "PC Gamer Ryzen 5 7600 + RTX 5060",
+    "categoria": "Gamer",
+    "descripcion": "La más equilibrada: RTX 5060 con DLSS 4 para jugar en 1080p ultra y 1440p. Memoria DDR5 RGB, SSD de 1TB y gabinete con 6 ventiladores ARGB.",
+    "destacado": true,
+    "precio": 3099842,
+    "imagen": "",
+    "componentes": [
+      {
+        "id": "amd-ryzen-5-7600-con-video-y-cooler-box-am5",
+        "qty": 1
+      },
+      {
+        "id": "gigabyte-b650m-d3hp-ddr5-am5",
+        "qty": 1
+      },
+      {
+        "id": "adata-xpg-lancer-blade-rgb-16gb-ddr5-5600mhz",
+        "qty": 1
+      },
+      {
+        "id": "ssd-kingston-nv3-1tb-m-2-nvme-pcie-gen4",
+        "qty": 1
+      },
+      {
+        "id": "asus-dual-geforce-rtx-5060-8gb-oc-evo",
+        "qty": 1
+      },
+      {
+        "id": "cooler-master-mwe-650w-v3-80-plus-bronze",
+        "qty": 1
+      },
+      {
+        "id": "gamemax-storm-2-ab-tg-6fan-argb",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": "pc-pc-gamer-intel-i5-14400f-rtx-5060-ti-16gb-32gb",
+    "nombre": "PC Gamer Intel i5 14400F + RTX 5060 Ti 16GB 32GB",
+    "categoria": "Gamer",
+    "descripcion": "10 núcleos Intel y RTX 5060 Ti de 16GB: 1440p alto, streaming y edición. 32GB de RAM RGB y fuente 80 Plus Gold.",
+    "destacado": false,
+    "precio": 3720228,
+    "imagen": "",
+    "componentes": [
+      {
+        "id": "micro-intel-core-i5-14400f-s-video-c-cooler-box-s1700",
+        "qty": 1
+      },
+      {
+        "id": "asus-prime-b760m-k-d4-ddr4-s1700",
+        "qty": 1
+      },
+      {
+        "id": "hiksemi-sword-rgb-16gb-ddr4-3200mhz-con-disipador",
+        "qty": 2
+      },
+      {
+        "id": "ssd-kingston-nv3-1tb-m-2-nvme-pcie-gen4",
+        "qty": 1
+      },
+      {
+        "id": "asus-dual-geforce-rtx-5060-ti-16gb-oc-edition",
+        "qty": 1
+      },
+      {
+        "id": "msi-mag-a650gn-ii-650w-80-plus-gold",
+        "qty": 1
+      },
+      {
+        "id": "gabinete-adata-xpg-lander-500-tg-4fan-argb",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": "pc-pc-gamer-white-edition-ryzen-5-9600x-rtx-5060",
+    "nombre": "PC Gamer White Edition Ryzen 5 9600X + RTX 5060",
+    "categoria": "Gamer",
+    "descripcion": "Toda blanca: gabinete, placa de video, memoria RGB, cooler ARGB y fuente en blanco. Zen 5 y RTX 5060 para jugar en 1080p ultra con estilo.",
+    "destacado": true,
+    "precio": 3364104,
+    "imagen": "",
+    "componentes": [
+      {
+        "id": "amd-ryzen-5-9600x-con-video-sin-cooler-box-am5",
+        "qty": 1
+      },
+      {
+        "id": "asus-prime-b650m-a-ii-ddr5-am5",
+        "qty": 1
+      },
+      {
+        "id": "cpu-cooler-thermaltake-ux200-se-argb-white-cl-p116-al12sw-a",
+        "qty": 1
+      },
+      {
+        "id": "adata-xpg-lancer-blade-rgb-white-16gb-ddr5-6000mhz",
+        "qty": 1
+      },
+      {
+        "id": "ssd-kingston-nv3-1tb-m-2-nvme-pcie-gen4",
+        "qty": 1
+      },
+      {
+        "id": "msi-geforce-rtx-5060-8gb-ventus-2x-oc-white",
+        "qty": 1
+      },
+      {
+        "id": "gigabyte-gp-p650ss-ice-650w-80-plus-silver-blanca",
+        "qty": 1
+      },
+      {
+        "id": "thermaltake-view-170-tg-argb-snow-white",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": "pc-pc-gamer-ryzen-7-7800x3d-rtx-5070-32gb",
+    "nombre": "PC Gamer Ryzen 7 7800X3D + RTX 5070 32GB",
+    "categoria": "Gamer",
+    "descripcion": "El mejor procesador para juegos con 3D V-Cache y RTX 5070: 1440p ultra a altos FPS. Refrigeración líquida ARGB y gabinete panorámico.",
+    "destacado": true,
+    "precio": 5778828,
+    "imagen": "",
+    "componentes": [
+      {
+        "id": "amd-ryzen-7-7800x3d-con-video-sin-cooler-am5",
+        "qty": 1
+      },
+      {
+        "id": "gigabyte-b650m-gaming-plus-wifi-ddr5-am5",
+        "qty": 1
+      },
+      {
+        "id": "msi-mag-coreliquid-a12-240-argb-black",
+        "qty": 1
+      },
+      {
+        "id": "adata-xpg-armax-rgb-black-16gb-ddr5-6000mhz-cl36-expo",
+        "qty": 2
+      },
+      {
+        "id": "ssd-kingston-nv3-1tb-m-2-nvme-pcie-gen4",
+        "qty": 1
+      },
+      {
+        "id": "gigabyte-geforce-rtx-5070-12gb-gaming-oc",
+        "qty": 1
+      },
+      {
+        "id": "cooler-master-mwe-gold-v3-750w-80-plus-gold",
+        "qty": 1
+      },
+      {
+        "id": "evolabs-luma-x-tg-panoramico-4fan-argb",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "id": "pc-pc-gamer-extreme-ryzen-7-9800x3d-rtx-5070-ti",
+    "nombre": "PC Gamer Extreme Ryzen 7 9800X3D + RTX 5070 Ti",
+    "categoria": "Gamer",
+    "descripcion": "Lo máximo: Ryzen 7 9800X3D, RTX 5070 Ti de 16GB, 32GB DDR5 6400 y SSD Gen5. Para 1440p y 4K sin concesiones.",
+    "destacado": false,
+    "precio": 6781698,
+    "imagen": "",
+    "componentes": [
+      {
+        "id": "amd-ryzen-7-9800x3d-con-video-sin-cooler-am5",
+        "qty": 1
+      },
+      {
+        "id": "asus-prime-b850m-a-wifi",
+        "qty": 1
+      },
+      {
+        "id": "gigabyte-gaming-240-argb",
+        "qty": 1
+      },
+      {
+        "id": "patriot-viper-venom-32gb-2x16gb-ddr5-6400mhz",
+        "qty": 1
+      },
+      {
+        "id": "ssd-kingston-fury-renegade-g5-1tb-m-2-nvme-pcie-gen5",
+        "qty": 1
+      },
+      {
+        "id": "msi-geforce-rtx-5070-ti-16gb-shadow-3x-oc",
+        "qty": 1
+      },
+      {
+        "id": "fuente-850w-sentey-mbp850-gm-atx-3-1-pcie-5-1-80-plus-bronze-semi-modu",
+        "qty": 1
+      },
+      {
+        "id": "evolabs-luma-dark-tg-panoramico-6fan",
+        "qty": 1
+      }
+    ]
   }
 ]
