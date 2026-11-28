@@ -7089,39 +7089,6 @@
     ]
   },
   {
-    "id": "gabinete-kit-performance-mate-c-fuente-500w",
-    "nombre": "Gabinete Kit Performance Mate con Fuente 500W",
-    "categoria": "Gabinetes",
-    "sub": "-",
-    "precio": 46601,
-    "destacado": false,
-    "stock": "disponible",
-    "imagen": "img/productos/gabinete-kit-performance-mate-c-fuente-500w.webp",
-    "attrs": {
-      "formato": "ATX",
-      "fuente": 500,
-      "radiador": 0
-    },
-    "origen": "GABINETE KIT PERFORMANCE MATE C/FUENTE 500W",
-    "marca": "Genérico",
-    "specs": [
-      "Incluye fuente 500W",
-      "Formato ATX",
-      "Kit económico"
-    ],
-    "desc": "Gabinete gamer genérico de la línea Performance que viene con fuente de alimentación de 500 W incluida, listo para armar una PC completa a bajo costo.",
-    "ficha": [
-      [
-        "Formato",
-        "ATX"
-      ],
-      [
-        "Fuente incluida",
-        "Sí, 500 W"
-      ]
-    ]
-  },
-  {
     "id": "gabinete-kit-gamer-c-fuente-600w-rgb-teclado-mouse-y-parlantes-aurus",
     "nombre": "Gabinete Kit Gamer con Fuente 600W RGB, Teclado, Mouse y Parlantes Aurus",
     "categoria": "Gabinetes",
@@ -25955,60 +25922,6 @@
         "AM5"
       ],
       "maxTdp": 95
-    }
-  },
-  {
-    "id": "x-micro-value-8gb-ddr4-3200mhz",
-    "nombre": "X-Micro Value 8GB DDR4 3200MHz",
-    "origen": "Memoria Ram DDR4 - 8Gb 3200 Mhz X-Micro Value",
-    "marca": "X-Micro",
-    "categoria": "Memorias RAM",
-    "sub": "DDR4",
-    "precio": 119999,
-    "stock": "disponible",
-    "specs": [
-      "8GB DDR4 3200MHz",
-      "Sin disipador, formato estándar"
-    ],
-    "desc": "Memoria RAM DDR4 de la línea Value de X-Micro, pensada para armar o actualizar una PC de uso general sin gastar de más. Con 8GB a 3200MHz rinde bien en tareas de oficina, estudio y navegación cotidiana.",
-    "ficha": [
-      [
-        "Tipo",
-        "DDR4"
-      ],
-      [
-        "Capacidad",
-        "8 GB"
-      ],
-      [
-        "Módulos",
-        "1 módulo de 8GB"
-      ],
-      [
-        "Frecuencia",
-        "3200 MHz"
-      ],
-      [
-        "Formato",
-        "DIMM (PC de escritorio)"
-      ],
-      [
-        "Disipador",
-        "No"
-      ],
-      [
-        "Compatibilidad",
-        "Motherboards con soporte DDR4 (socket AM4, LGA1200 o LGA1700 según el resto del equipo)"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/x-micro-value-8gb-ddr4-3200mhz.webp",
-    "attrs": {
-      "ddr": "DDR4",
-      "gb": 8,
-      "modulos": 1,
-      "mhz": 3200,
-      "sodimm": false
     }
   },
   {
