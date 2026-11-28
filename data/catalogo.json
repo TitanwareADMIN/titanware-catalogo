@@ -1058,83 +1058,6 @@
     ]
   },
   {
-    "id": "mother-msi-pro-h610m-a-ddr4-s1700",
-    "nombre": "MSI PRO H610M-A DDR4 S1700",
-    "categoria": "Motherboards",
-    "sub": "Intel LGA 1700",
-    "precio": 145038,
-    "destacado": false,
-    "stock": "disponible",
-    "imagen": "img/productos/mother-msi-pro-h610m-a-ddr4-s1700.webp",
-    "attrs": {
-      "socket": "LGA 1700",
-      "ddr": "DDR4",
-      "formato": "Micro-ATX",
-      "slots": 2,
-      "m2": 1,
-      "sata": 4,
-      "wifi": false
-    },
-    "origen": "MOTHER MSI PRO H610M-A DDR4 S1700",
-    "marca": "MSI",
-    "specs": [
-      "Chipset H610 para Intel 12ª/13ª/14ª gen",
-      "2 slots DDR4 hasta 64GB",
-      "Red 2.5G y 4 SATA"
-    ],
-    "desc": "Motherboard Micro-ATX de MSI con chipset H610 y memoria DDR4 para procesadores Intel de 12ª a 14ª generación. Se destaca en su segmento por la red de 2.5G, las salidas HDMI 2.1 y DisplayPort y el USB Type-C frontal. Una buena base para PCs de oficina u hogar que reaprovechan memoria DDR4.",
-    "ficha": [
-      [
-        "Socket",
-        "LGA 1700 (Intel Core 12ª/13ª/14ª gen)"
-      ],
-      [
-        "Chipset",
-        "Intel H610"
-      ],
-      [
-        "Formato",
-        "Micro-ATX (22,5 x 24,4 cm)"
-      ],
-      [
-        "Memoria",
-        "2x DIMM DDR4, hasta 64GB, 3200 MHz"
-      ],
-      [
-        "Slots M.2",
-        "1x M.2 PCIe 3.0 x4 / SATA"
-      ],
-      [
-        "SATA",
-        "4x SATA 6Gb/s"
-      ],
-      [
-        "PCIe",
-        "1x PCIe 4.0 x16 + 1x PCIe 3.0 x1"
-      ],
-      [
-        "Video integrado",
-        "HDMI 2.1, DisplayPort 1.4"
-      ],
-      [
-        "Red",
-        "Realtek 8125D 2.5G"
-      ],
-      [
-        "WiFi",
-        "No incluye"
-      ],
-      [
-        "USB traseros",
-        "1x USB 3.2 Gen1 · 4x USB 2.0"
-      ],
-      [
-        "USB frontales (conectores internos)",
-        "4x USB 2.0 · 2x USB 3.2 Gen1 · 1x USB-C 3.2 Gen1"
-      ]
-    ]
-  },
-  {
     "id": "mother-asus-prime-h610m-k-ddr5-s1700",
     "nombre": "ASUS PRIME H610M-K DDR5 S1700",
     "categoria": "Motherboards",
@@ -6814,57 +6737,6 @@
     ]
   },
   {
-    "id": "gabinete-sentey-h30-black-vidro-lateral-y-frontal",
-    "nombre": "Sentey H30 Black Vidrio Templado",
-    "categoria": "Gabinetes",
-    "sub": "-",
-    "precio": 43373,
-    "destacado": false,
-    "stock": "disponible",
-    "imagen": "img/productos/gabinete-sentey-h30-black-vidro-lateral-y-frontal.webp",
-    "attrs": {
-      "formato": "Micro-ATX",
-      "fuente": 0,
-      "maxGpu": 350,
-      "maxCooler": 165,
-      "radiador": 0
-    },
-    "origen": "GABINETE SENTEY H30 BLACK VIDRO LATERAL Y FRONTAL",
-    "marca": "Sentey",
-    "specs": [
-      "Micro-ATX / Mini-ITX",
-      "Vidrio templado lateral y frontal",
-      "VGA hasta 350 mm"
-    ],
-    "desc": "Gabinete compacto Sentey H30 con paneles de vidrio templado frontal y lateral, pensado para placas Micro-ATX y Mini-ITX. Admite tarjetas de video de hasta 350 mm y coolers de CPU de hasta 165 mm, con muy buen aprovechamiento del espacio interno.",
-    "ficha": [
-      [
-        "Formato",
-        "Micro-ATX / Mini-ITX (no ATX)"
-      ],
-      [
-        "Fuente incluida",
-        "No"
-      ],
-      [
-        "VGA máxima",
-        "350 mm"
-      ],
-      [
-        "Cooler CPU máximo",
-        "165 mm"
-      ],
-      [
-        "Paneles",
-        "Vidrio templado frontal y lateral"
-      ],
-      [
-        "Formato de fuente",
-        "ATX"
-      ]
-    ]
-  },
-  {
     "id": "gabinete-sentey-h30-white-vidro-lateral-y-frontal",
     "nombre": "Sentey H30 White Vidrio Templado",
     "categoria": "Gabinetes",
@@ -7421,58 +7293,6 @@
     ],
     "alias": [
       "Gabinete Mid Tower Evolabs Sophystix 3 Fan Frgb"
-    ]
-  },
-  {
-    "id": "gabinete-raptor-infinity-mesh-tg-4fan-rgb",
-    "nombre": "Raptor Infinity Mesh TG 4FAN RGB",
-    "categoria": "Gabinetes",
-    "sub": "-",
-    "precio": 65067,
-    "destacado": false,
-    "stock": "disponible",
-    "imagen": "img/productos/gabinete-raptor-infinity-mesh-tg-4fan-rgb.webp",
-    "attrs": {
-      "formato": "Micro-ATX",
-      "fuente": 0,
-      "maxGpu": 310,
-      "maxCooler": 165,
-      "radiador": 0,
-      "fans": 4
-    },
-    "origen": "GABINETE RAPTOR INFINITY MESH TG 4FAN RGB",
-    "marca": "Raptor",
-    "specs": [
-      "Micro-ATX / Mini-ITX",
-      "4 fans RGB incluidos",
-      "VGA hasta 310 mm"
-    ],
-    "desc": "Gabinete gamer Raptor Infinity Mesh con frente de malla para mejor flujo de aire y cuatro ventiladores RGB incluidos, compatible con placas Micro-ATX y Mini-ITX. Admite tarjetas de video de hasta 310 mm y coolers de CPU de hasta 165 mm.",
-    "ficha": [
-      [
-        "Formato",
-        "Micro-ATX / Mini-ITX (no ATX)"
-      ],
-      [
-        "Fuente incluida",
-        "No"
-      ],
-      [
-        "VGA máxima",
-        "310 mm"
-      ],
-      [
-        "Cooler CPU máximo",
-        "165 mm"
-      ],
-      [
-        "Ventiladores incluidos",
-        "4 RGB"
-      ],
-      [
-        "Dimensiones",
-        "315 x 210 x 386 mm"
-      ]
     ]
   },
   {
