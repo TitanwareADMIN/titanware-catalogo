@@ -750,83 +750,6 @@
     ]
   },
   {
-    "id": "mother-msi-pro-h610m-b-ddr5-s1700",
-    "nombre": "MSI PRO H610M-B DDR5 S1700",
-    "categoria": "Motherboards",
-    "sub": "Intel LGA 1700",
-    "precio": 126359,
-    "destacado": false,
-    "stock": "disponible",
-    "imagen": "img/productos/mother-msi-pro-h610m-b-ddr5-s1700.webp",
-    "attrs": {
-      "socket": "LGA 1700",
-      "ddr": "DDR5",
-      "formato": "Micro-ATX",
-      "slots": 2,
-      "m2": 1,
-      "sata": 4,
-      "wifi": false
-    },
-    "origen": "MOTHER MSI PRO H610M-B DDR5 S1700",
-    "marca": "MSI",
-    "specs": [
-      "Chipset H610 para Intel 12ª/13ª/14ª gen",
-      "2 slots DDR5 hasta 128GB",
-      "HDMI 2.1 y DisplayPort"
-    ],
-    "desc": "Motherboard Micro-ATX de entrada con chipset Intel H610 y soporte para memoria DDR5. Es una opción simple y confiable para armar PCs de oficina o de uso hogareño con procesadores Core de 12ª a 14ª generación. Tiene un slot M.2 para SSD, cuatro puertos SATA y salidas HDMI y DisplayPort.",
-    "ficha": [
-      [
-        "Socket",
-        "LGA 1700 (Intel Core 12ª/13ª/14ª gen)"
-      ],
-      [
-        "Chipset",
-        "Intel H610"
-      ],
-      [
-        "Formato",
-        "Micro-ATX (22,5 x 24,4 cm)"
-      ],
-      [
-        "Memoria",
-        "2x DIMM DDR5, hasta 128GB, 5600 MHz"
-      ],
-      [
-        "Slots M.2",
-        "1x M.2 PCIe 3.0 x4 / SATA"
-      ],
-      [
-        "SATA",
-        "4x SATA 6Gb/s"
-      ],
-      [
-        "PCIe",
-        "1x PCIe 4.0 x16 + 1x PCIe 3.0 x1"
-      ],
-      [
-        "Video integrado",
-        "HDMI 2.1, DisplayPort 1.4"
-      ],
-      [
-        "Red",
-        "Realtek RTL8111H Gigabit"
-      ],
-      [
-        "WiFi",
-        "No incluye"
-      ],
-      [
-        "USB traseros",
-        "2x USB 3.2 Gen1 · 4x USB 2.0"
-      ],
-      [
-        "USB frontales (conectores internos)",
-        "4x USB 2.0 · 2x USB 3.2 Gen1"
-      ]
-    ]
-  },
-  {
     "id": "mother-msi-pro-h610m-s-ddr4-s1700",
     "nombre": "MSI PRO H610M-S DDR4 S1700",
     "categoria": "Motherboards",
@@ -1697,7 +1620,7 @@
     "nombre": "AMD Ryzen 7 5700 sin video con cooler AM4",
     "categoria": "Procesadores",
     "sub": "AMD AM4",
-    "precio": 292200,
+    "precio": 293697,
     "destacado": false,
     "stock": "disponible",
     "imagen": "img/productos/amd-ryzen-7-5000-box.webp",
@@ -2582,7 +2505,7 @@
     "nombre": "Cooler Master Hyper 212 Spectrum V3 RGB",
     "categoria": "Coolers",
     "sub": "Coolers de aire",
-    "precio": 38268,
+    "precio": 40249,
     "destacado": true,
     "stock": "disponible",
     "imagen": "img/productos/cpu-cooler-coolermaster-hyper-212-spectrum-v3-rgb.webp",
@@ -2852,58 +2775,6 @@
     ]
   },
   {
-    "id": "cpu-cooler-thermaltake-ux500-argb-sync",
-    "nombre": "Thermaltake UX500 ARGB Sync",
-    "categoria": "Coolers",
-    "sub": "Coolers de aire",
-    "precio": 59232,
-    "destacado": false,
-    "stock": "disponible",
-    "imagen": "img/productos/cpu-cooler-thermaltake-ux500-argb-sync.webp",
-    "attrs": {
-      "tipo": "Aire",
-      "sockets": [
-        "AM4",
-        "AM5",
-        "LGA 1200",
-        "LGA 1700",
-        "LGA 1851"
-      ],
-      "maxTdp": 260,
-      "altura": 158
-    },
-    "origen": "CPU COOLER THERMALTAKE UX500 ARGB SYNC",
-    "marca": "Thermaltake",
-    "specs": [
-      "Hasta 260W",
-      "Ventilador ARGB",
-      "Color negro"
-    ],
-    "desc": "Cooler de aire de alto rendimiento con gran capacidad de disipación. Apunta a procesadores de gama alta o con overclock que necesitan más margen térmico.",
-    "ficha": [
-      [
-        "Tipo",
-        "Aire"
-      ],
-      [
-        "TDP máximo",
-        "260 W"
-      ],
-      [
-        "Sockets",
-        "AM4, AM5, LGA 1200, LGA 1700, LGA 1851"
-      ],
-      [
-        "Altura",
-        "158 mm"
-      ],
-      [
-        "Part number",
-        "CL-P144-AL12SW-A"
-      ]
-    ]
-  },
-  {
     "id": "cpu-cooler-thermaltake-ux500-argb-sync-white",
     "nombre": "Thermaltake UX500 ARGB Sync White",
     "categoria": "Coolers",
@@ -2964,7 +2835,7 @@
     "nombre": "Cooler Master Hyper 212 3DHP Black",
     "categoria": "Coolers",
     "sub": "Coolers de aire",
-    "precio": 67071,
+    "precio": 63249,
     "destacado": false,
     "stock": "disponible",
     "imagen": "img/productos/cpu-cooler-coolermaster-hyper-212-3dhp-black.webp",
@@ -3798,7 +3669,7 @@
     "nombre": "Corsair Vengeance RGB RS 8GB DDR4 3200MHz Negro",
     "categoria": "Memorias RAM",
     "sub": "DDR4",
-    "precio": 184547,
+    "precio": 200849,
     "destacado": false,
     "stock": "disponible",
     "imagen": "img/productos/memoria-8gb-ddr4-3200-corsair-vengeance-rgb-rs.webp",
@@ -3859,7 +3730,7 @@
     "nombre": "Corsair Vengeance LPX 8GB DDR4 3200MHz",
     "categoria": "Memorias RAM",
     "sub": "DDR4",
-    "precio": 206577,
+    "precio": 189245,
     "destacado": false,
     "stock": "disponible",
     "imagen": "img/productos/memoria-8gb-ddr4-3200-corsair-vengeance-lpx.webp",
@@ -4997,7 +4868,7 @@
     "nombre": "SSD ADATA XPG Gammix S70 Blade 512GB M.2 NVMe PCIe Gen4 7400MB/s",
     "categoria": "Almacenamientos",
     "sub": "SSD",
-    "precio": 255362,
+    "precio": 259014,
     "destacado": false,
     "stock": "disponible",
     "imagen": "img/productos/xpg-gammix-s70-blade.webp",
@@ -5120,50 +4991,6 @@
       "interfaz": "SATA",
       "gb": 1000
     }
-  },
-  {
-    "id": "hd-hdd-1tb-seagate-skyhawk-sata-iii-3-5",
-    "nombre": "HDD Seagate Skyhawk 1TB SATA III 3.5\" Videovigilancia",
-    "categoria": "Almacenamientos",
-    "sub": "HDD",
-    "precio": 255012,
-    "destacado": false,
-    "stock": "disponible",
-    "imagen": "img/productos/hd-hdd-1tb-seagate-skyhawk-sata-iii-3-5.webp",
-    "origen": "HD HDD 1TB SEAGATE SKYHAWK SATA III 3.5\"",
-    "marca": "Seagate",
-    "specs": [
-      "1 TB",
-      "SATA III 3.5\"",
-      "Uso videovigilancia DVR/NVR"
-    ],
-    "desc": "Disco rígido de la línea Skyhawk de Seagate, de 1 TB, pensado específicamente para sistemas de videovigilancia (DVR/NVR) con grabación continua de varias cámaras.",
-    "ficha": [
-      [
-        "Capacidad",
-        "1 TB"
-      ],
-      [
-        "Interfaz",
-        "SATA III 6 Gb/s"
-      ],
-      [
-        "Formato",
-        "3.5\""
-      ],
-      [
-        "Uso recomendado",
-        "Videovigilancia DVR/NVR"
-      ]
-    ],
-    "attrs": {
-      "tipo": "HDD",
-      "interfaz": "SATA",
-      "gb": 1000
-    },
-    "alias": [
-      "Disco Rigido 1Tb Seagate Skyhawk"
-    ]
   },
   {
     "id": "hd-hdd-externo-1tb-wd-elements-usb-3-0",
@@ -5294,7 +5121,7 @@
     "nombre": "HDD 1TB WD Purple SATA III 3.5\"",
     "categoria": "Almacenamientos",
     "sub": "HDD",
-    "precio": 308448,
+    "precio": 328094,
     "destacado": false,
     "stock": "disponible",
     "imagen": "img/productos/wd-purple.webp",
@@ -5338,7 +5165,7 @@
     "nombre": "Disco Rigido 2TB WD Purple SATA III 3.5\"",
     "categoria": "Almacenamientos",
     "sub": "HDD",
-    "precio": 363227,
+    "precio": 394510,
     "destacado": false,
     "stock": "disponible",
     "imagen": "img/productos/wd-purple.webp",
@@ -5382,7 +5209,7 @@
     "nombre": "Disco Externo WD Elements 2TB USB 3.0",
     "categoria": "Almacenamientos",
     "sub": "HDD",
-    "precio": 385199,
+    "precio": 404984,
     "destacado": false,
     "stock": "disponible",
     "imagen": "img/productos/wd-elements-portable.webp",
@@ -6230,7 +6057,7 @@
     "nombre": "LNZ SX 700-TS 700W",
     "categoria": "Fuentes de poder",
     "sub": "Fuentes de poder",
-    "precio": 56243,
+    "precio": 60891,
     "destacado": false,
     "stock": "disponible",
     "imagen": "img/productos/lnz-sx700-ts.webp",
@@ -6357,7 +6184,7 @@
     "nombre": "Evolabs Power 600W",
     "categoria": "Fuentes de poder",
     "sub": "Fuentes de poder",
-    "precio": 74795,
+    "precio": 78753,
     "destacado": false,
     "stock": "disponible",
     "imagen": "img/productos/fuente-600w-evolabs-power-series.webp",
@@ -7262,7 +7089,7 @@
     "nombre": "Evolabs Streak TG 2FAN FRGB",
     "categoria": "Gabinetes",
     "sub": "-",
-    "precio": 56322,
+    "precio": 58856,
     "destacado": false,
     "stock": "disponible",
     "imagen": "img/productos/gabinete-evolabs-streak-tg-2fan-frgb.webp",
@@ -7796,53 +7623,6 @@
     ],
     "alias": [
       "Gabinete Mid Tower Evolabs Duality 4 Fan Argb"
-    ]
-  },
-  {
-    "id": "gabinete-adata-xpg-valor-air-black",
-    "nombre": "ADATA XPG Valor Air Black",
-    "categoria": "Gabinetes",
-    "sub": "-",
-    "precio": 84609,
-    "destacado": false,
-    "stock": "disponible",
-    "imagen": "img/productos/gabinete-adata-xpg-valor-air-black.webp",
-    "attrs": {
-      "formato": "ATX",
-      "fuente": 0,
-      "maxGpu": 305,
-      "maxCooler": 166,
-      "radiador": 0
-    },
-    "origen": "GABINETE ADATA XPG VALOR AIR BLACK",
-    "marca": "ADATA XPG",
-    "specs": [
-      "ATX",
-      "VGA hasta 305 mm",
-      "Cooler CPU hasta 166 mm"
-    ],
-    "desc": "Gabinete gamer XPG Valor Air compacto en color negro, compatible con placas ATX. Admite tarjetas de video de hasta 305 mm (335 mm sin los fans frontales) y coolers de CPU de hasta 166 mm.",
-    "ficha": [
-      [
-        "Formato",
-        "ATX"
-      ],
-      [
-        "Fuente incluida",
-        "No"
-      ],
-      [
-        "VGA máxima",
-        "305 mm (335 mm sin fans frontales)"
-      ],
-      [
-        "Cooler CPU máximo",
-        "166 mm"
-      ],
-      [
-        "Formato de fuente",
-        "ATX"
-      ]
     ]
   },
   {
@@ -8861,87 +8641,6 @@
     }
   },
   {
-    "id": "msi-pro-b850m-b-ddr5-am5",
-    "nombre": "MSI PRO B850M-B DDR5 AM5",
-    "origen": "Motherboard AM5 - Msi PRO B850M-B",
-    "marca": "MSI",
-    "categoria": "Motherboards",
-    "sub": "AMD AM5",
-    "precio": 227999,
-    "stock": "disponible",
-    "specs": [
-      "Chipset B850, socket AM5",
-      "4 slots DDR5, Micro-ATX",
-      "M.2 Gen5, gama media"
-    ],
-    "desc": "Motherboard Micro-ATX de gama media con el nuevo chipset B850, que habilita PCIe 5.0 en el slot principal y en el primer M.2 con los Ryzen más nuevos. Buena opción para armar un equipo gamer actual con margen de crecimiento.",
-    "ficha": [
-      [
-        "Socket",
-        "AM5"
-      ],
-      [
-        "Chipset",
-        "AMD B850"
-      ],
-      [
-        "Formato",
-        "Micro-ATX"
-      ],
-      [
-        "Memoria",
-        "DDR5, 4 slots dual channel"
-      ],
-      [
-        "Memoria máxima",
-        "Hasta 192GB"
-      ],
-      [
-        "Ranuras M.2",
-        "2 (uno PCIe 5.0)"
-      ],
-      [
-        "Puertos SATA",
-        "4"
-      ],
-      [
-        "PCIe principal",
-        "PCIe 5.0 x16"
-      ],
-      [
-        "Video/salidas",
-        "HDMI + DisplayPort"
-      ],
-      [
-        "Red",
-        "LAN Realtek 2.5GbE"
-      ],
-      [
-        "WiFi",
-        "No"
-      ],
-      [
-        "USB traseros",
-        "3x USB 3.2 Gen1 · 1x USB-C 3.2 Gen1 · 2x USB 2.0"
-      ],
-      [
-        "USB frontales (conectores internos)",
-        "4x USB 2.0 · 2x USB 3.2 Gen1 · 1x USB-C 3.2 Gen2"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/msi-pro-b850m-b-ddr5-am5.webp",
-    "attrs": {
-      "socket": "AM5",
-      "ddr": "DDR5",
-      "formato": "Micro-ATX",
-      "slots": 4,
-      "m2": 2,
-      "sata": 4,
-      "wifi": false
-    }
-  },
-  {
     "id": "asus-tuf-gaming-a620am-plus-ddr5-am5",
     "nombre": "ASUS TUF GAMING A620AM-PLUS DDR5 AM5",
     "origen": "MOTHER ASUS TUF GAMING A620AM-PLUS DDR5 AM5",
@@ -9263,87 +8962,6 @@
       "m2": 2,
       "sata": 4,
       "wifi": false
-    }
-  },
-  {
-    "id": "gigabyte-b840m-gaming-p-wifi6e-ddr5-am5",
-    "nombre": "Gigabyte B840M GAMING P WIFI6E DDR5 AM5",
-    "origen": "Motherboard AM5 - Gigabyte B840M GAMING P WIFI6E",
-    "marca": "Gigabyte",
-    "categoria": "Motherboards",
-    "sub": "AMD AM5",
-    "precio": 254279,
-    "stock": "disponible",
-    "specs": [
-      "Chipset B840, socket AM5, con WiFi 6E",
-      "4 slots DDR5, Micro-ATX",
-      "2 M.2, línea gaming"
-    ],
-    "desc": "Versión gamer del B840M de Gigabyte, con WiFi 6E integrado y mejor estética para un armado con onda. Cuatro slots de RAM DDR5 y buena base de conectividad para un equipo de entrada/media orientado al gaming.",
-    "ficha": [
-      [
-        "Socket",
-        "AM5"
-      ],
-      [
-        "Chipset",
-        "AMD B840"
-      ],
-      [
-        "Formato",
-        "Micro-ATX"
-      ],
-      [
-        "Memoria",
-        "DDR5, 4 slots dual channel"
-      ],
-      [
-        "Memoria máxima",
-        "Hasta 192GB"
-      ],
-      [
-        "Ranuras M.2",
-        "2"
-      ],
-      [
-        "Puertos SATA",
-        "4"
-      ],
-      [
-        "PCIe principal",
-        "PCIe 4.0 x16"
-      ],
-      [
-        "Video/salidas",
-        "HDMI + DisplayPort"
-      ],
-      [
-        "Red",
-        "LAN Realtek 2.5GbE"
-      ],
-      [
-        "WiFi",
-        "WiFi 6E"
-      ],
-      [
-        "USB traseros",
-        "1x USB 3.2 Gen2 · 1x USB 3.2 Gen1 · 1x USB-C 3.2 Gen1 · 2x USB 2.0"
-      ],
-      [
-        "USB frontales (conectores internos)",
-        "2x USB 3.2 Gen1 · 1x USB-C 3.2 Gen1 · 2x USB 2.0"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/gigabyte-b840m-gaming-p-wifi6e-ddr5-am5.webp",
-    "attrs": {
-      "socket": "AM5",
-      "ddr": "DDR5",
-      "formato": "Micro-ATX",
-      "slots": 4,
-      "m2": 2,
-      "sata": 4,
-      "wifi": true
     }
   },
   {
@@ -10724,87 +10342,6 @@
     }
   },
   {
-    "id": "asus-prime-b650em-a-wifi-ddr5-am5",
-    "nombre": "ASUS PRIME B650EM-A WIFI DDR5 AM5",
-    "origen": "MOTHER ASUS PRIME B650EM-A WIFI DDR5 AM5",
-    "marca": "ASUS",
-    "categoria": "Motherboards",
-    "sub": "AMD AM5",
-    "precio": 298295,
-    "stock": "disponible",
-    "specs": [
-      "Chipset B650, socket AM5, con WiFi",
-      "2 slots DDR5, Micro-ATX compacta",
-      "2 M.2, versión con WiFi"
-    ],
-    "desc": "Misma placa compacta B650EM-A pero con WiFi integrado, para un armado gamer prolijo en formato reducido sin depender de cable de red. Buena base confiable de la línea PRIME.",
-    "ficha": [
-      [
-        "Socket",
-        "AM5"
-      ],
-      [
-        "Chipset",
-        "AMD B650"
-      ],
-      [
-        "Formato",
-        "Micro-ATX"
-      ],
-      [
-        "Memoria",
-        "DDR5, 2 slots dual channel"
-      ],
-      [
-        "Memoria máxima",
-        "Hasta 96GB"
-      ],
-      [
-        "Ranuras M.2",
-        "2"
-      ],
-      [
-        "Puertos SATA",
-        "4"
-      ],
-      [
-        "PCIe principal",
-        "PCIe 4.0 x16"
-      ],
-      [
-        "Video/salidas",
-        "HDMI + DisplayPort"
-      ],
-      [
-        "Red",
-        "LAN Realtek 2.5GbE"
-      ],
-      [
-        "WiFi",
-        "WiFi 6"
-      ],
-      [
-        "USB traseros",
-        "4x USB 2.0 · 2x USB 3.2 Gen1 · 2x USB 3.2 Gen2"
-      ],
-      [
-        "USB frontales (conectores internos)",
-        "4x USB 2.0 · 2x USB 3.2 Gen1 · 1x USB-C 3.2 Gen1"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/asus-prime-b650em-a-wifi-ddr5-am5.webp",
-    "attrs": {
-      "socket": "AM5",
-      "ddr": "DDR5",
-      "formato": "Micro-ATX",
-      "slots": 2,
-      "m2": 2,
-      "sata": 4,
-      "wifi": true
-    }
-  },
-  {
     "id": "asus-prime-b850m-a-ddr5-am5",
     "nombre": "ASUS PRIME B850M-A DDR5 AM5",
     "origen": "Motherboard AM5 - Asus Prime B850M-A",
@@ -11939,168 +11476,6 @@
     }
   },
   {
-    "id": "gigabyte-b850m-aorus-elite-wifi6e",
-    "nombre": "Gigabyte B850M AORUS ELITE WIFI6E",
-    "origen": "MOTHER GIGABYTE B850M AORUS ELITE WIFI6E DDR5 AM5",
-    "marca": "Gigabyte",
-    "categoria": "Motherboards",
-    "sub": "AMD AM5",
-    "precio": 457217,
-    "stock": "disponible",
-    "specs": [
-      "Chipset B850, Micro-ATX gama media-alta",
-      "PCIe 5.0 x16 principal",
-      "WiFi 6E integrado"
-    ],
-    "desc": "Mother Micro-ATX de la línea Aorus Elite, un escalón por encima de las Eagle en cuanto a fases de alimentación y disipación. Slot principal PCIe 5.0, tres M.2 y WiFi 6E, para un armado gamer de gama media-alta en formato compacto.",
-    "ficha": [
-      [
-        "Socket",
-        "AM5"
-      ],
-      [
-        "Chipset",
-        "AMD B850"
-      ],
-      [
-        "Formato",
-        "Micro-ATX"
-      ],
-      [
-        "Memoria",
-        "4x DIMM DDR5, dual channel"
-      ],
-      [
-        "Memoria máxima",
-        "256GB"
-      ],
-      [
-        "Ranuras M.2",
-        "3 (M.2_1 PCIe 5.0 x4)"
-      ],
-      [
-        "Puertos SATA",
-        "4x SATA 6Gb/s"
-      ],
-      [
-        "PCIe",
-        "1x PCIe 5.0 x16"
-      ],
-      [
-        "Video/salidas",
-        "HDMI + DisplayPort"
-      ],
-      [
-        "Red",
-        "LAN 2.5 Gigabit"
-      ],
-      [
-        "WiFi",
-        "WiFi 6E (802.11ax)"
-      ],
-      [
-        "USB traseros",
-        "4x USB 2.0 · 5x USB 3.2 Gen1 · 2x USB 3.2 Gen2 · 1x USB-C 3.2 Gen2"
-      ],
-      [
-        "USB frontales (conectores internos)",
-        "4x USB 2.0 · 2x USB 3.2 Gen1 · 1x USB-C 3.2 Gen2x2"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/gigabyte-b850m-aorus-elite-wifi6e.webp",
-    "attrs": {
-      "socket": "AM5",
-      "ddr": "DDR5",
-      "formato": "Micro-ATX",
-      "slots": 4,
-      "m2": 3,
-      "sata": 4,
-      "wifi": true
-    }
-  },
-  {
-    "id": "asus-tuf-gaming-b850-e-wifi",
-    "nombre": "ASUS TUF Gaming B850-E WiFi",
-    "origen": "MOTHER ASUS TUF GAMING B850-E WIFI DDR5 AM5",
-    "marca": "ASUS",
-    "categoria": "Motherboards",
-    "sub": "AMD AM5",
-    "precio": 458436,
-    "stock": "disponible",
-    "specs": [
-      "Chipset B850, formato ATX",
-      "PCIe 5.0 x16 y M.2 Gen5",
-      "WiFi 6E integrado"
-    ],
-    "desc": "Mother ATX de la línea TUF Gaming, robusta y con buena vida útil, pensada para un armado gamer completo con Ryzen AM5. Slot principal PCIe 5.0, tres M.2 y WiFi 6E integrado, ideal para gama media-alta.",
-    "ficha": [
-      [
-        "Socket",
-        "AM5"
-      ],
-      [
-        "Chipset",
-        "AMD B850"
-      ],
-      [
-        "Formato",
-        "ATX"
-      ],
-      [
-        "Memoria",
-        "4x DIMM DDR5, dual channel"
-      ],
-      [
-        "Memoria máxima",
-        "256GB"
-      ],
-      [
-        "Ranuras M.2",
-        "3 (M.2_1 PCIe 5.0 x4)"
-      ],
-      [
-        "Puertos SATA",
-        "4x SATA 6Gb/s"
-      ],
-      [
-        "PCIe",
-        "1x PCIe 5.0 x16"
-      ],
-      [
-        "Video/salidas",
-        "HDMI + DisplayPort"
-      ],
-      [
-        "Red",
-        "LAN 2.5 Gigabit"
-      ],
-      [
-        "WiFi",
-        "WiFi 6E 2x2 (802.11ax) + Bluetooth 5.3"
-      ],
-      [
-        "USB traseros",
-        "3x USB 2.0 · 3x USB 3.2 Gen1 · 1x USB 3.2 Gen2 · 1x USB-C 3.2 Gen2"
-      ],
-      [
-        "USB frontales (conectores internos)",
-        "4x USB 2.0 · 2x USB 3.2 Gen1 · 1x USB-C 3.2 Gen2x2"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/asus-tuf-gaming-b850-e-wifi.webp",
-    "attrs": {
-      "socket": "AM5",
-      "ddr": "DDR5",
-      "formato": "ATX",
-      "slots": 4,
-      "m2": 3,
-      "sata": 4,
-      "wifi": true
-    }
-  },
-  {
     "id": "asus-prime-b850-plus",
     "nombre": "ASUS Prime B850-Plus",
     "origen": "MOTHER ASUS PRIME B850-PLUS DDR5 AM5",
@@ -12425,87 +11800,6 @@
     }
   },
   {
-    "id": "gigabyte-x870-eagle-wifi7",
-    "nombre": "Gigabyte X870 EAGLE WIFI7",
-    "origen": "Motherboard AM5 - Gigabyte X870 EAGLE WIFI7",
-    "marca": "Gigabyte",
-    "categoria": "Motherboards",
-    "sub": "AMD AM5",
-    "precio": 523931,
-    "stock": "disponible",
-    "specs": [
-      "Chipset X870, formato ATX",
-      "PCIe 5.0 x16 principal",
-      "WiFi 7 integrado"
-    ],
-    "desc": "Mother ATX de la línea Eagle sobre chipset X870, con buena base de conectividad y overclock para un armado gamer de gama alta. Slot principal PCIe 5.0, varios M.2 y WiFi 7 de última generación integrado de fábrica.",
-    "ficha": [
-      [
-        "Socket",
-        "AM5"
-      ],
-      [
-        "Chipset",
-        "AMD X870"
-      ],
-      [
-        "Formato",
-        "ATX"
-      ],
-      [
-        "Memoria",
-        "4x DIMM DDR5, dual channel"
-      ],
-      [
-        "Memoria máxima",
-        "256GB"
-      ],
-      [
-        "Ranuras M.2",
-        "3 (M.2_1 PCIe 5.0 x4)"
-      ],
-      [
-        "Puertos SATA",
-        "4x SATA 6Gb/s"
-      ],
-      [
-        "PCIe",
-        "1x PCIe 5.0 x16"
-      ],
-      [
-        "Video/salidas",
-        "HDMI + DisplayPort"
-      ],
-      [
-        "Red",
-        "LAN 2.5 Gigabit"
-      ],
-      [
-        "WiFi",
-        "WiFi 7 (802.11be)"
-      ],
-      [
-        "USB traseros",
-        "4x USB 2.0 · 3x USB 3.2 Gen1 · 1x USB 3.2 Gen2 · 2x USB4 Tipo C (40 Gbps)"
-      ],
-      [
-        "USB frontales (conectores internos)",
-        "4x USB 2.0 · 2x USB 3.2 Gen1 · 1x USB-C 3.2 Gen2x2"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/gigabyte-x870-eagle-wifi7.webp",
-    "attrs": {
-      "socket": "AM5",
-      "ddr": "DDR5",
-      "formato": "ATX",
-      "slots": 4,
-      "m2": 3,
-      "sata": 4,
-      "wifi": true
-    }
-  },
-  {
     "id": "msi-b850-gaming-plus-wifi-pz",
     "nombre": "MSI B850 GAMING PLUS WIFI PZ",
     "origen": "MOTHER MSI B850 GAMING PLUS WIFI PZ DDR5 AM5",
@@ -12576,172 +11870,6 @@
     ],
     "destacado": false,
     "imagen": "img/productos/msi-b850-gaming-plus-wifi-pz.webp",
-    "attrs": {
-      "socket": "AM5",
-      "ddr": "DDR5",
-      "formato": "ATX",
-      "slots": 4,
-      "m2": 3,
-      "sata": 4,
-      "wifi": true
-    }
-  },
-  {
-    "id": "asus-proart-b650-creator",
-    "nombre": "ASUS ProArt B650-Creator",
-    "origen": "MOTHER ASUS PROART B650-CREATOR DDR5 AM5",
-    "marca": "ASUS",
-    "categoria": "Motherboards",
-    "sub": "AMD AM5",
-    "precio": 568062,
-    "stock": "disponible",
-    "specs": [
-      "Chipset B650, orientada a creadores de contenido",
-      "Doble PCIe 4.0 x16 (x8/x8)",
-      "Sin WiFi integrado (módulo aparte)"
-    ],
-    "desc": "Placa ATX de la línea ProArt, pensada para estaciones de trabajo y edición: doble slot PCIe 4.0 x16 en modo x8/x8 para combinar placa de video y capturadora u otra tarjeta, tres M.2 y salida de video profesional. No trae WiFi de fábrica, el módulo se agrega por separado.",
-    "ficha": [
-      [
-        "Socket",
-        "AM5"
-      ],
-      [
-        "Chipset",
-        "AMD B650"
-      ],
-      [
-        "Formato",
-        "ATX"
-      ],
-      [
-        "Memoria",
-        "4x DIMM DDR5, dual channel"
-      ],
-      [
-        "Memoria máxima",
-        "192GB"
-      ],
-      [
-        "Ranuras M.2",
-        "3 (M.2_1 PCIe 5.0 x4)"
-      ],
-      [
-        "Puertos SATA",
-        "4x SATA 6Gb/s"
-      ],
-      [
-        "PCIe",
-        "2x PCIe 4.0 x16 (x16 o x8/x8)"
-      ],
-      [
-        "Video/salidas",
-        "DisplayPort de alta resolución"
-      ],
-      [
-        "Red",
-        "LAN 2.5 Gigabit"
-      ],
-      [
-        "WiFi",
-        "No incluye (slot para módulo M.2 Key E)"
-      ],
-      [
-        "USB traseros",
-        "2x USB 2.0 · 3x USB 3.2 Gen2 · 2x USB-C 3.2 Gen2"
-      ],
-      [
-        "USB frontales (conectores internos)",
-        "4x USB 2.0 · 2x USB 3.2 Gen1 · 1x USB-C 3.2 Gen2x2"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/asus-proart-b650-creator.webp",
-    "attrs": {
-      "socket": "AM5",
-      "ddr": "DDR5",
-      "formato": "ATX",
-      "slots": 4,
-      "m2": 3,
-      "sata": 4,
-      "wifi": false
-    }
-  },
-  {
-    "id": "asus-rog-strix-b650e-f-gaming-wifi",
-    "nombre": "ASUS ROG Strix B650E-F Gaming WiFi",
-    "origen": "MOTHER ASUS ROG STRIX B650E-F GAMING WIFI DDR5 AM5",
-    "marca": "ASUS",
-    "categoria": "Motherboards",
-    "sub": "AMD AM5",
-    "precio": 580272,
-    "stock": "disponible",
-    "specs": [
-      "Chipset B650E (PCIe 5.0 completo), formato ATX",
-      "3 M.2, uno a PCIe 5.0",
-      "WiFi 6E integrado"
-    ],
-    "desc": "Mother ATX gamer de la línea ROG Strix, con estética agresiva e iluminación RGB Aura Sync. El chipset B650E garantiza PCIe 5.0 tanto en el slot de video como en el M.2 principal, apuntando a un armado gamer de gama media-alta con buen respaldo de marca.",
-    "ficha": [
-      [
-        "Socket",
-        "AM5"
-      ],
-      [
-        "Chipset",
-        "AMD B650E"
-      ],
-      [
-        "Formato",
-        "ATX"
-      ],
-      [
-        "Memoria",
-        "4x DIMM DDR5, dual channel"
-      ],
-      [
-        "Memoria máxima",
-        "192GB"
-      ],
-      [
-        "Ranuras M.2",
-        "3 (M.2_1 PCIe 5.0 x4)"
-      ],
-      [
-        "Puertos SATA",
-        "4x SATA 6Gb/s"
-      ],
-      [
-        "PCIe",
-        "1x PCIe 5.0 x16"
-      ],
-      [
-        "Video/salidas",
-        "HDMI + DisplayPort"
-      ],
-      [
-        "Red",
-        "LAN 2.5 Gigabit"
-      ],
-      [
-        "WiFi",
-        "WiFi 6E 2x2 (802.11ax) + Bluetooth 5.2"
-      ],
-      [
-        "RGB",
-        "Aura Sync RGB integrado"
-      ],
-      [
-        "USB traseros",
-        "4x USB 2.0 · 4x USB 3.2 Gen1 · 2x USB 3.2 Gen2 · 1x USB-C 3.2 Gen2 · 1x USB-C 3.2 Gen2x2"
-      ],
-      [
-        "USB frontales (conectores internos)",
-        "4x USB 2.0 · 2x USB 3.2 Gen1 · 1x USB-C 3.2 Gen2"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/asus-rog-strix-b650e-f-gaming-wifi.webp",
     "attrs": {
       "socket": "AM5",
       "ddr": "DDR5",
@@ -13498,91 +12626,6 @@
     }
   },
   {
-    "id": "asus-rog-strix-b850-f-gaming-wifi7-neo",
-    "nombre": "ASUS ROG Strix B850-F Gaming WiFi7 NEO",
-    "origen": "MOTHER ASUS ROG STRIX B850-F GAMING WIFI7 NEO AM5",
-    "marca": "ASUS",
-    "categoria": "Motherboards",
-    "sub": "AMD AM5",
-    "precio": 701866,
-    "stock": "disponible",
-    "specs": [
-      "Chipset B850, formato ATX gamer premium",
-      "PCIe 5.0 x16, 4 M.2",
-      "WiFi 7 y LAN 5G integrados"
-    ],
-    "desc": "Refresh NEO de la ROG Strix B850-F, con LAN de 5 Gigabit y módulo WiFi 7 actualizado sobre la base de la B850-F original. Slot principal PCIe 5.0 y cuatro M.2, para un armado gamer de gama alta con la conectividad más actual de la serie.",
-    "ficha": [
-      [
-        "Socket",
-        "AM5"
-      ],
-      [
-        "Chipset",
-        "AMD B850"
-      ],
-      [
-        "Formato",
-        "ATX"
-      ],
-      [
-        "Memoria",
-        "4x DIMM DDR5, dual channel"
-      ],
-      [
-        "Memoria máxima",
-        "256GB"
-      ],
-      [
-        "Ranuras M.2",
-        "4 (M.2_1 PCIe 5.0 x4)"
-      ],
-      [
-        "Puertos SATA",
-        "2x SATA 6Gb/s"
-      ],
-      [
-        "PCIe",
-        "1x PCIe 5.0 x16"
-      ],
-      [
-        "Video/salidas",
-        "HDMI + DisplayPort"
-      ],
-      [
-        "Red",
-        "LAN 5 Gigabit"
-      ],
-      [
-        "WiFi",
-        "WiFi 7 2x2 (MediaTek MT7925, 802.11be)"
-      ],
-      [
-        "RGB",
-        "Aura Sync RGB integrado"
-      ],
-      [
-        "USB traseros",
-        "2x USB 2.0 · 5x USB 3.2 Gen1 · 2x USB 3.2 Gen2 · 1x USB-C 3.2 Gen1 · 2x USB-C 3.2 Gen2"
-      ],
-      [
-        "USB frontales (conectores internos)",
-        "6x USB 2.0 · 4x USB 3.2 Gen1 · 1x USB-C 3.2 Gen2x2"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/asus-rog-strix-b850-f-gaming-wifi7-neo.webp",
-    "attrs": {
-      "socket": "AM5",
-      "ddr": "DDR5",
-      "formato": "ATX",
-      "slots": 4,
-      "m2": 4,
-      "sata": 2,
-      "wifi": true
-    }
-  },
-  {
     "id": "asus-rog-strix-b850-f-gaming-neo",
     "nombre": "ASUS ROG Strix B850-F Gaming NEO",
     "origen": "Motherboard AM5 - Asus Rog Strix B850-F GAMING NEO",
@@ -14089,91 +13132,6 @@
     }
   },
   {
-    "id": "asus-rog-crosshair-x870e-hero",
-    "nombre": "ASUS ROG Crosshair X870E Hero",
-    "origen": "MOTHER ASUS ROG CROSSHAIR X870E HERO DDR5 AM5",
-    "marca": "ASUS",
-    "categoria": "Motherboards",
-    "sub": "AMD AM5",
-    "precio": 1549047,
-    "stock": "disponible",
-    "specs": [
-      "Chipset X870E, placa insignia de la serie Crosshair",
-      "Doble PCIe 5.0 x16, 5 M.2 + SlimSAS",
-      "WiFi 7 y LAN 10G+5G"
-    ],
-    "desc": "La placa insignia de ASUS para AM5, con VRM de altísima calidad, doble slot PCIe 5.0 x16 con Q-Release Slim, cinco M.2 más un conector SlimSAS para expandir almacenamiento, y conectividad de punta: LAN de 10 Gigabit combinada con 5 Gigabit y WiFi 7. Pensada para el armado gamer/entusiasta más exigente, sin límites de presupuesto.",
-    "ficha": [
-      [
-        "Socket",
-        "AM5"
-      ],
-      [
-        "Chipset",
-        "AMD X870E"
-      ],
-      [
-        "Formato",
-        "ATX"
-      ],
-      [
-        "Memoria",
-        "4x DIMM DDR5, dual channel"
-      ],
-      [
-        "Memoria máxima",
-        "256GB"
-      ],
-      [
-        "Ranuras M.2",
-        "5 + 1x SlimSAS (M.2_1 PCIe 5.0 x4)"
-      ],
-      [
-        "Puertos SATA",
-        "4x SATA 6Gb/s"
-      ],
-      [
-        "PCIe",
-        "2x PCIe 5.0 x16 con Q-Release Slim (x16 o x8/x8)"
-      ],
-      [
-        "Video/salidas",
-        "HDMI + DisplayPort"
-      ],
-      [
-        "Red",
-        "LAN 10 Gigabit + 5 Gigabit"
-      ],
-      [
-        "WiFi",
-        "WiFi 7 2x2, 320MHz (802.11be)"
-      ],
-      [
-        "RGB",
-        "Aura Sync RGB integrado"
-      ],
-      [
-        "USB traseros",
-        "6x USB 3.2 Gen2 · 2x USB-C 3.2 Gen2 · 2x USB4 Tipo C (40 Gbps)"
-      ],
-      [
-        "USB frontales (conectores internos)",
-        "4x USB 2.0 · 4x USB 3.2 Gen1 · 2x USB-C 3.2 Gen2x2"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/asus-rog-crosshair-x870e-hero.webp",
-    "attrs": {
-      "socket": "AM5",
-      "ddr": "DDR5",
-      "formato": "ATX",
-      "slots": 4,
-      "m2": 5,
-      "sata": 4,
-      "wifi": true
-    }
-  },
-  {
     "id": "msi-pro-b760m-e-ddr5-s1700",
     "nombre": "MSI PRO B760M-E DDR5 S1700",
     "origen": "MOTHER MSI PRO B760M-E DDR5 S1700",
@@ -14399,83 +13357,6 @@
       "formato": "Micro-ATX",
       "slots": 2,
       "m2": 1,
-      "sata": 4,
-      "wifi": false
-    }
-  },
-  {
-    "id": "msi-pro-b760m-p-ddr5-s1700",
-    "nombre": "MSI PRO B760M-P DDR5 S1700",
-    "origen": "Motherboard 1700 14°Gen - Msi B760M-P PRO DDR5",
-    "marca": "MSI",
-    "categoria": "Motherboards",
-    "sub": "Intel LGA 1700",
-    "precio": 186539,
-    "stock": "disponible",
-    "specs": [
-      "4 slots DDR5 hasta 256GB",
-      "2 M.2 PCIe 4.0",
-      "USB-C 10Gbps trasero"
-    ],
-    "desc": "Motherboard Micro-ATX con chipset Intel B760 para procesadores Core de 12ª a 14ª generación y memoria DDR5. Con cuatro slots de memoria y dos M.2 PCIe 4.0 es una base muy completa para PCs de trabajo o gaming de gama media. Ofrece salidas HDMI, DisplayPort y VGA y un USB Type-C de 10Gbps trasero.",
-    "ficha": [
-      [
-        "Socket",
-        "LGA 1700 (Intel Core 12ª/13ª/14ª gen)"
-      ],
-      [
-        "Chipset",
-        "Intel B760"
-      ],
-      [
-        "Formato",
-        "Micro-ATX (24,4 x 24,4 cm)"
-      ],
-      [
-        "Memoria",
-        "4x DIMM DDR5, hasta 256GB, 5600 MHz JEDEC (6800+ OC)"
-      ],
-      [
-        "Slots M.2",
-        "2x M.2 PCIe 4.0 x4 (uno con modo SATA)"
-      ],
-      [
-        "SATA",
-        "4x SATA 6Gb/s"
-      ],
-      [
-        "PCIe",
-        "1x PCIe 4.0 x16 + 2x PCIe 4.0 x1"
-      ],
-      [
-        "Video integrado",
-        "HDMI 1.4, DisplayPort 1.4, VGA"
-      ],
-      [
-        "Red",
-        "Realtek RTL8111H Gigabit"
-      ],
-      [
-        "WiFi",
-        "No incluye"
-      ],
-      [
-        "USB traseros",
-        "4x USB 2.0 · 1x USB 3.2 Gen1 · 1x USB-C 3.2 Gen2"
-      ],
-      [
-        "USB frontales (conectores internos)",
-        "4x USB 2.0 · 2x USB 3.2 Gen1"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/msi-pro-b760m-p-ddr5-s1700.webp",
-    "attrs": {
-      "socket": "LGA 1700",
-      "ddr": "DDR5",
-      "formato": "Micro-ATX",
-      "slots": 4,
-      "m2": 2,
       "sata": 4,
       "wifi": false
     }
@@ -15020,83 +13901,6 @@
     }
   },
   {
-    "id": "asus-prime-b760m-a-ddr5-s1700",
-    "nombre": "ASUS PRIME B760M-A DDR5 S1700",
-    "origen": "MOTHER ASUS PRIME B760M-A DDR5 S1700",
-    "marca": "ASUS",
-    "categoria": "Motherboards",
-    "sub": "Intel LGA 1700",
-    "precio": 256316,
-    "stock": "disponible",
-    "specs": [
-      "4 slots DDR5 hasta 256GB",
-      "2 M.2 PCIe 4.0",
-      "Red 2.5Gb, DisplayPort y 2 HDMI"
-    ],
-    "desc": "Motherboard Micro-ATX de ASUS con chipset B760 y cuatro slots DDR5 para procesadores Intel Core de 12ª a 14ª generación. Es una base equilibrada para PCs gamer o de trabajo, con dos M.2 PCIe 4.0, red de 2.5Gb, USB de 10Gbps y tres salidas de video.",
-    "ficha": [
-      [
-        "Socket",
-        "LGA 1700 (Intel Core 12ª/13ª/14ª gen)"
-      ],
-      [
-        "Chipset",
-        "Intel B760"
-      ],
-      [
-        "Formato",
-        "Micro-ATX"
-      ],
-      [
-        "Memoria",
-        "4x DIMM DDR5, hasta 256GB"
-      ],
-      [
-        "Slots M.2",
-        "2x M.2 PCIe 4.0 x4"
-      ],
-      [
-        "SATA",
-        "4x SATA 6Gb/s"
-      ],
-      [
-        "PCIe",
-        "1x PCIe 4.0 x16 + 1x PCIe 4.0 (x4) + 1x PCIe 4.0 (x1)"
-      ],
-      [
-        "Video integrado",
-        "1x DisplayPort, 2x HDMI"
-      ],
-      [
-        "Red",
-        "Realtek 2.5Gb"
-      ],
-      [
-        "WiFi",
-        "No incluye"
-      ],
-      [
-        "USB traseros",
-        "4x USB 2.0 · 2x USB 3.2 Gen2"
-      ],
-      [
-        "USB frontales (conectores internos)",
-        "5x USB 2.0 · 4x USB 3.2 Gen1 · 1x USB-C 3.2 Gen1"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/asus-prime-b760m-a-ddr5-s1700.webp",
-    "attrs": {
-      "socket": "LGA 1700",
-      "ddr": "DDR5",
-      "formato": "Micro-ATX",
-      "slots": 4,
-      "m2": 2,
-      "sata": 4,
-      "wifi": false
-    }
-  },
-  {
     "id": "gigabyte-b760-ds3h-ax-v2-ddr5-s1700",
     "nombre": "Gigabyte B760 DS3H AX V2 DDR5 S1700",
     "origen": "MOTHER GIGABYTE B760 DS3H AX V2 DDR5 S1700",
@@ -15477,83 +14281,6 @@
       "formato": "Micro-ATX",
       "slots": 2,
       "m2": 1,
-      "sata": 4,
-      "wifi": false
-    }
-  },
-  {
-    "id": "asus-prime-h810m-e-ddr5-s1851",
-    "nombre": "ASUS PRIME H810M-E DDR5 S1851",
-    "origen": "Motherboard Intel Socket LGA1851- Asus Prime H810M-E",
-    "marca": "ASUS",
-    "categoria": "Motherboards",
-    "sub": "Intel LGA 1851",
-    "precio": 179999,
-    "stock": "disponible",
-    "specs": [
-      "Chipset H810 para Core Ultra Serie 2",
-      "2 M.2 PCIe 4.0",
-      "2 DisplayPort y HDMI"
-    ],
-    "desc": "Motherboard Micro-ATX de ASUS con chipset H810 para procesadores Intel Core Ultra Serie 2 y memoria DDR5 hasta 128GB. Pensada para PCs de oficina y hogar, se destaca por ofrecer dos M.2 PCIe 4.0 y tres salidas de video (dos DisplayPort y un HDMI) para trabajar con varios monitores.",
-    "ficha": [
-      [
-        "Socket",
-        "LGA 1851 (Intel Core Ultra Serie 2)"
-      ],
-      [
-        "Chipset",
-        "Intel H810"
-      ],
-      [
-        "Formato",
-        "Micro-ATX"
-      ],
-      [
-        "Memoria",
-        "2x DIMM DDR5, hasta 128GB, hasta 6400 MT/s"
-      ],
-      [
-        "Slots M.2",
-        "1x M.2 PCIe 4.0 x4 + 1x M.2 PCIe 4.0 x2"
-      ],
-      [
-        "SATA",
-        "4x SATA 6Gb/s"
-      ],
-      [
-        "PCIe",
-        "1x PCIe 4.0 x16 + 1x PCIe 4.0 x1"
-      ],
-      [
-        "Video integrado",
-        "2x DisplayPort, 1x HDMI"
-      ],
-      [
-        "Red",
-        "Realtek 1Gb"
-      ],
-      [
-        "WiFi",
-        "No incluye"
-      ],
-      [
-        "USB traseros",
-        "4x USB 2.0 · 2x USB 3.2 Gen1"
-      ],
-      [
-        "USB frontales (conectores internos)",
-        "2x USB 2.0 · 2x USB 3.2 Gen1 · 1x USB-C 3.2 Gen1"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/asus-prime-h810m-e-ddr5-s1851.webp",
-    "attrs": {
-      "socket": "LGA 1851",
-      "ddr": "DDR5",
-      "formato": "Micro-ATX",
-      "slots": 2,
-      "m2": 2,
       "sata": 4,
       "wifi": false
     }
@@ -18309,7 +17036,7 @@
     "marca": "AMD",
     "categoria": "Procesadores",
     "sub": "AMD AM4",
-    "precio": 327528,
+    "precio": 332924,
     "stock": "disponible",
     "specs": [
       "6 núcleos / 12 hilos",
@@ -18431,7 +17158,7 @@
     "marca": "AMD",
     "categoria": "Procesadores",
     "sub": "AMD AM4",
-    "precio": 397403,
+    "precio": 430490,
     "stock": "disponible",
     "specs": [
       "8 núcleos / 16 hilos",
@@ -19041,7 +17768,7 @@
     "marca": "AMD",
     "categoria": "Procesadores",
     "sub": "AMD AM5",
-    "precio": 485400,
+    "precio": 553978,
     "stock": "disponible",
     "specs": [
       "8 núcleos / 16 hilos",
@@ -19468,7 +18195,7 @@
     "marca": "AMD",
     "categoria": "Procesadores",
     "sub": "AMD AM5",
-    "precio": 747402,
+    "precio": 779265,
     "stock": "disponible",
     "specs": [
       "12 núcleos / 24 hilos",
@@ -21363,7 +20090,7 @@
     "marca": "Intel",
     "categoria": "Procesadores",
     "sub": "Intel LGA 1851",
-    "precio": 485275,
+    "precio": 499864,
     "stock": "disponible",
     "specs": [
       "14 núcleos (6P+8E) / 14 hilos",
@@ -21546,7 +20273,7 @@
     "marca": "Intel",
     "categoria": "Procesadores",
     "sub": "Intel LGA 1851",
-    "precio": 518603,
+    "precio": 893552,
     "stock": "disponible",
     "specs": [
       "20 núcleos (8P+12E) / 20 hilos",
@@ -21668,7 +20395,7 @@
     "marca": "Intel",
     "categoria": "Procesadores",
     "sub": "Intel LGA 1851",
-    "precio": 705119,
+    "precio": 1358914,
     "stock": "disponible",
     "specs": [
       "24 núcleos (8P+16E) / 24 hilos",
@@ -21720,67 +20447,6 @@
       "tdp": 125,
       "nucleos": 24,
       "hilos": 24
-    }
-  },
-  {
-    "id": "intel-core-ultra-7-265k-con-video-y-cooler-lga1851",
-    "nombre": "Intel Core Ultra 7 265K con video y cooler LGA1851",
-    "origen": "MICRO INTEL CORE ULTRA 7 265K C/VIDEO C/COOLER S1851",
-    "marca": "Intel",
-    "categoria": "Procesadores",
-    "sub": "Intel LGA 1851",
-    "precio": 828144,
-    "stock": "disponible",
-    "specs": [
-      "20 núcleos (8P+12E) / 20 hilos",
-      "Gráficos Intel Arc integrados",
-      "Desbloqueado"
-    ],
-    "desc": "El Core Ultra 7 265K es un procesador desbloqueado de gama alta con 20 núcleos y gráficos Intel Arc integrados, buena opción para gaming de alto nivel y creación de contenido con posibilidad de overclock.",
-    "ficha": [
-      [
-        "Socket",
-        "LGA 1851"
-      ],
-      [
-        "Núcleos (P+E) / hilos",
-        "8+12 = 20 / 20"
-      ],
-      [
-        "Frecuencia base / turbo máx",
-        "3,9 / 5,5 GHz"
-      ],
-      [
-        "Caché total",
-        "30 MB"
-      ],
-      [
-        "TDP base / máximo",
-        "125 / 250 W"
-      ],
-      [
-        "Gráficos integrados",
-        "Intel Arc (integrados)"
-      ],
-      [
-        "Cooler incluido",
-        "No (Intel no incluye cooler en los modelos K; el proveedor lo puede sumar aparte)"
-      ],
-      [
-        "Arquitectura",
-        "Arrow Lake (Core Ultra Serie 2)"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/stock/chip-intel-ultra2.webp",
-    "attrs": {
-      "socket": "LGA 1851",
-      "plataforma": "Intel",
-      "video": true,
-      "cooler": false,
-      "tdp": 125,
-      "nucleos": 20,
-      "hilos": 20
     }
   },
   {
@@ -21978,61 +20644,6 @@
       ],
       "maxTdp": 145,
       "altura": 135
-    }
-  },
-  {
-    "id": "cooler-master-hyper-212-pro-argb",
-    "nombre": "Cooler Master Hyper 212 Pro ARGB",
-    "origen": "Cooler Cpu Cooler Master Hyper 212 Pro Rgb 150W",
-    "marca": "Cooler Master",
-    "categoria": "Coolers",
-    "sub": "Coolers de aire",
-    "precio": 79199,
-    "stock": "disponible",
-    "specs": [
-      "Hasta 230W",
-      "4 heatpipes",
-      "Ventilador ARGB"
-    ],
-    "desc": "Versión Pro del Hyper 212, con nuevo diseño de heatpipes asimétrico que da más espacio a la memoria RAM y mayor capacidad de disipación. Buena opción de torre simple para gama media/alta.",
-    "ficha": [
-      [
-        "Tipo",
-        "Aire"
-      ],
-      [
-        "TDP máximo",
-        "230 W"
-      ],
-      [
-        "Heatpipes",
-        "4"
-      ],
-      [
-        "Ventilador",
-        "120 mm ARGB"
-      ],
-      [
-        "Sockets",
-        "AM4, AM5, LGA 1700, LGA 1851"
-      ],
-      [
-        "Altura",
-        "152 mm"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/cooler-master-hyper-212-pro-argb.webp",
-    "attrs": {
-      "tipo": "Aire",
-      "sockets": [
-        "AM4",
-        "AM5",
-        "LGA 1700",
-        "LGA 1851"
-      ],
-      "maxTdp": 230,
-      "altura": 152
     }
   },
   {
@@ -22653,68 +21264,13 @@
     ]
   },
   {
-    "id": "thermaltake-th420-v2-argb-sync-snow-edition",
-    "nombre": "Thermaltake TH420 V2 ARGB Sync Snow Edition",
-    "origen": "WATERCOOLER 420MM THERMALTAKE TH420 V2 ARGB SYNC SNOW EDITION 420 OFERTA $ 360",
-    "marca": "Thermaltake",
-    "categoria": "Coolers",
-    "sub": "Watercoolers",
-    "precio": 149367,
-    "stock": "disponible",
-    "specs": [
-      "Radiador 420mm",
-      "3 ventiladores ARGB",
-      "Color blanco"
-    ],
-    "desc": "Watercooler de gran formato con radiador de 420 mm y tres ventiladores ARGB, en la edición Snow (blanca). Pensado para procesadores de alto consumo que necesitan la mejor disipación posible.",
-    "ficha": [
-      [
-        "Tipo",
-        "Watercooler"
-      ],
-      [
-        "Radiador",
-        "456 x 139 x 27 mm"
-      ],
-      [
-        "Ventiladores",
-        "3 x 140 mm ARGB"
-      ],
-      [
-        "Color",
-        "Blanco"
-      ],
-      [
-        "Sockets",
-        "AM4, AM5, LGA 1200, LGA 1700, LGA 1851"
-      ],
-      [
-        "Part number",
-        "CL-W378-PL14SW-A"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/thermaltake-th420-v2-argb-sync-snow-edition.webp",
-    "attrs": {
-      "tipo": "Watercooler",
-      "sockets": [
-        "AM4",
-        "AM5",
-        "LGA 1200",
-        "LGA 1700",
-        "LGA 1851"
-      ],
-      "radiador": 420
-    }
-  },
-  {
     "id": "thermaltake-la240-argb-sync",
     "nombre": "Thermaltake LA240 ARGB Sync",
     "origen": "Cooler Cpu Watercooler Thermaltake LA240 Argb SYNC 130W",
     "marca": "Thermaltake",
     "categoria": "Coolers",
     "sub": "Watercoolers",
-    "precio": 149999,
+    "precio": 170097,
     "stock": "disponible",
     "specs": [
       "Radiador 240mm",
@@ -22759,7 +21315,7 @@
     "marca": "Cooler Master",
     "categoria": "Coolers",
     "sub": "Watercoolers",
-    "precio": 150888,
+    "precio": 150534,
     "stock": "disponible",
     "specs": [
       "Radiador 240mm",
@@ -23050,7 +21606,7 @@
     "marca": "Cooler Master",
     "categoria": "Coolers",
     "sub": "Watercoolers",
-    "precio": 173292,
+    "precio": 169602,
     "stock": "disponible",
     "specs": [
       "Radiador 240mm",
@@ -24621,7 +23177,7 @@
     "marca": "Cooler Master",
     "categoria": "Coolers",
     "sub": "Watercoolers",
-    "precio": 335893,
+    "precio": 343643,
     "stock": "disponible",
     "specs": [
       "Radiador 240 mm",
@@ -24845,7 +23401,7 @@
     "marca": "Cooler Master",
     "categoria": "Coolers",
     "sub": "Watercoolers",
-    "precio": 380301,
+    "precio": 389079,
     "stock": "disponible",
     "specs": [
       "Radiador 360mm",
@@ -26245,56 +24801,6 @@
     }
   },
   {
-    "id": "corsair-vengeance-8gb-ddr4-3200mhz-sodimm",
-    "nombre": "Corsair Vengeance 8GB DDR4 3200MHz SODIMM",
-    "origen": "MEMORIA SODIMM 8GB DDR4 3200 CORSAIR VENGANCE",
-    "marca": "Corsair",
-    "categoria": "Memorias RAM",
-    "sub": "DDR4",
-    "precio": 167165,
-    "stock": "disponible",
-    "specs": [
-      "8GB DDR4 3200MHz para notebook",
-      "Línea Vengeance"
-    ],
-    "desc": "Memoria RAM SO-DIMM DDR4 de Corsair línea Vengeance, pensada para ampliar la memoria de una notebook con una marca de referencia en el mercado. Con 8GB a 3200MHz mejora la fluidez del sistema.",
-    "ficha": [
-      [
-        "Tipo",
-        "DDR4"
-      ],
-      [
-        "Capacidad",
-        "8 GB"
-      ],
-      [
-        "Módulos",
-        "1 módulo de 8GB"
-      ],
-      [
-        "Frecuencia",
-        "3200 MHz"
-      ],
-      [
-        "Formato",
-        "SO-DIMM (notebook)"
-      ],
-      [
-        "Compatibilidad",
-        "Notebooks con slot SO-DIMM DDR4 libre"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/corsair-vengeance-8gb-ddr4-3200mhz-sodimm.webp",
-    "attrs": {
-      "ddr": "DDR4",
-      "gb": 8,
-      "modulos": 1,
-      "mhz": 3200,
-      "sodimm": true
-    }
-  },
-  {
     "id": "kingston-valueram-kvr-8gb-ddr4-3200mhz-sodimm",
     "nombre": "Kingston ValueRAM KVR 8GB DDR4 3200MHz SODIMM",
     "origen": "MEMORIA SODIMM 8GB DDR4 3200 KINGSTON VALUE RAM KVR",
@@ -26342,110 +24848,6 @@
       "modulos": 1,
       "mhz": 3200,
       "sodimm": true
-    }
-  },
-  {
-    "id": "raptor-value-16gb-ddr4-3200mhz",
-    "nombre": "Raptor Value 16GB DDR4 3200MHz",
-    "origen": "Memoria Ram DDR4 - 16Gb 3200 Mhz Raptor Value",
-    "marca": "Raptor",
-    "categoria": "Memorias RAM",
-    "sub": "DDR4",
-    "precio": 239999,
-    "stock": "disponible",
-    "specs": [
-      "16GB DDR4 3200MHz",
-      "Línea económica sin disipador"
-    ],
-    "desc": "Memoria RAM DDR4 de la línea Value de Raptor, una opción económica para ampliar la memoria de una PC de uso general. Con 16GB a 3200MHz mejora bastante el multitasking cotidiano.",
-    "ficha": [
-      [
-        "Tipo",
-        "DDR4"
-      ],
-      [
-        "Capacidad",
-        "16 GB"
-      ],
-      [
-        "Módulos",
-        "1 módulo de 16GB"
-      ],
-      [
-        "Frecuencia",
-        "3200 MHz"
-      ],
-      [
-        "Formato",
-        "DIMM (PC de escritorio)"
-      ],
-      [
-        "Disipador",
-        "No"
-      ],
-      [
-        "Compatibilidad",
-        "Motherboards con soporte DDR4 (socket AM4, LGA1200 o LGA1700 según el resto del equipo)"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/raptor-value-16gb-ddr4-3200mhz.webp",
-    "attrs": {
-      "ddr": "DDR4",
-      "gb": 16,
-      "modulos": 1,
-      "mhz": 3200,
-      "sodimm": false
-    }
-  },
-  {
-    "id": "value-tech-16gb-ddr4-3200mhz",
-    "nombre": "Value Tech 16GB DDR4 3200MHz",
-    "origen": "Memoria Ram DDR4 - 16Gb 3200 Mhz Value Tech",
-    "marca": "Value Tech",
-    "categoria": "Memorias RAM",
-    "sub": "DDR4",
-    "precio": 239999,
-    "stock": "disponible",
-    "specs": [
-      "16GB DDR4 3200MHz",
-      "Línea económica"
-    ],
-    "desc": "Memoria RAM DDR4 de Value Tech, una opción económica para ampliar la memoria de una PC de uso general u oficina. Con 16GB a 3200MHz mejora bastante el multitasking cotidiano.",
-    "ficha": [
-      [
-        "Tipo",
-        "DDR4"
-      ],
-      [
-        "Capacidad",
-        "16 GB"
-      ],
-      [
-        "Módulos",
-        "1 módulo de 16GB"
-      ],
-      [
-        "Frecuencia",
-        "3200 MHz"
-      ],
-      [
-        "Formato",
-        "DIMM (PC de escritorio)"
-      ],
-      [
-        "Compatibilidad",
-        "Motherboards con soporte DDR4 (socket AM4, LGA1200 o LGA1700 según el resto del equipo)"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/value-tech-16gb-ddr4-3200mhz.webp",
-    "attrs": {
-      "ddr": "DDR4",
-      "gb": 16,
-      "modulos": 1,
-      "mhz": 3200,
-      "sodimm": false
     }
   },
   {
@@ -26865,60 +25267,6 @@
     }
   },
   {
-    "id": "patriot-viper-elite-2-16gb-ddr4-3200mhz-red-black",
-    "nombre": "Patriot Viper Elite 2 16GB DDR4 3200MHz Red/Black",
-    "origen": "MEMORIA 16GB DDR4 3200 PATRIOT VIPER ELITE 2 RED/BLACK",
-    "marca": "Patriot",
-    "categoria": "Memorias RAM",
-    "sub": "DDR4",
-    "precio": 323209,
-    "stock": "disponible",
-    "specs": [
-      "16GB DDR4 3200MHz",
-      "Disipador rojo y negro, línea gamer Viper"
-    ],
-    "desc": "Memoria RAM DDR4 gamer de Patriot, línea Viper Elite 2, con disipador de aluminio en rojo y negro. Pensada para equipos gamer de entrada/gama media. Con 16GB a 3200MHz mejora bastante juegos y multitasking.",
-    "ficha": [
-      [
-        "Tipo",
-        "DDR4"
-      ],
-      [
-        "Capacidad",
-        "16 GB"
-      ],
-      [
-        "Módulos",
-        "1 módulo de 16GB"
-      ],
-      [
-        "Frecuencia",
-        "3200 MHz"
-      ],
-      [
-        "Formato",
-        "DIMM (PC de escritorio)"
-      ],
-      [
-        "Disipador",
-        "Sí, rojo y negro"
-      ],
-      [
-        "Compatibilidad",
-        "Motherboards con soporte DDR4 (socket AM4, LGA1200 o LGA1700 según el resto del equipo)"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/patriot-viper-elite-2-16gb-ddr4-3200mhz-red-black.webp",
-    "attrs": {
-      "ddr": "DDR4",
-      "gb": 16,
-      "modulos": 1,
-      "mhz": 3200,
-      "sodimm": false
-    }
-  },
-  {
     "id": "hiksemi-armor-white-16gb-ddr4-3200mhz-con-disipador",
     "nombre": "Hiksemi Armor White 16GB DDR4 3200MHz con disipador",
     "origen": "MEMORIA 16GB DDR4 3200 HIKSEMI ARMOR WHITE C/DISIPADOR",
@@ -26964,56 +25312,6 @@
     ],
     "destacado": false,
     "imagen": "img/productos/hiksemi-armor-white-16gb-ddr4-3200mhz-con-disipador.webp",
-    "attrs": {
-      "ddr": "DDR4",
-      "gb": 16,
-      "modulos": 1,
-      "mhz": 3200,
-      "sodimm": false
-    }
-  },
-  {
-    "id": "adata-16gb-ddr4-3200mhz",
-    "nombre": "ADATA 16GB DDR4 3200MHz",
-    "origen": "MEMORIA 16GB DDR4 3200 ADATA",
-    "marca": "ADATA",
-    "categoria": "Memorias RAM",
-    "sub": "DDR4",
-    "precio": 330084,
-    "stock": "disponible",
-    "specs": [
-      "16GB DDR4 3200MHz",
-      "Formato estándar"
-    ],
-    "desc": "Memoria RAM DDR4 de ADATA, una opción confiable de buena relación precio-rendimiento para ampliar la memoria de una PC. Con 16GB a 3200MHz mejora bastante el multitasking.",
-    "ficha": [
-      [
-        "Tipo",
-        "DDR4"
-      ],
-      [
-        "Capacidad",
-        "16 GB"
-      ],
-      [
-        "Módulos",
-        "1 módulo de 16GB"
-      ],
-      [
-        "Frecuencia",
-        "3200 MHz"
-      ],
-      [
-        "Formato",
-        "DIMM (PC de escritorio)"
-      ],
-      [
-        "Compatibilidad",
-        "Motherboards con soporte DDR4 (socket AM4, LGA1200 o LGA1700 según el resto del equipo)"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/adata-16gb-ddr4-3200mhz.webp",
     "attrs": {
       "ddr": "DDR4",
       "gb": 16,
@@ -27070,56 +25368,6 @@
       "modulos": 1,
       "mhz": 3200,
       "sodimm": false
-    }
-  },
-  {
-    "id": "adata-premier-16gb-ddr4-3200mhz-sodimm",
-    "nombre": "ADATA Premier 16GB DDR4 3200MHz SODIMM",
-    "origen": "MEMORIA SODIMM 16GB DDR4 3200 ADATA PREMIER",
-    "marca": "ADATA",
-    "categoria": "Memorias RAM",
-    "sub": "DDR4",
-    "precio": 339240,
-    "stock": "disponible",
-    "specs": [
-      "16GB DDR4 3200MHz para notebook",
-      "Línea Premier"
-    ],
-    "desc": "Memoria RAM SO-DIMM DDR4 de ADATA línea Premier, pensada para ampliar la memoria de una notebook a buen precio. Con 16GB a 3200MHz mejora bastante el multitasking.",
-    "ficha": [
-      [
-        "Tipo",
-        "DDR4"
-      ],
-      [
-        "Capacidad",
-        "16 GB"
-      ],
-      [
-        "Módulos",
-        "1 módulo de 16GB"
-      ],
-      [
-        "Frecuencia",
-        "3200 MHz"
-      ],
-      [
-        "Formato",
-        "SO-DIMM (notebook)"
-      ],
-      [
-        "Compatibilidad",
-        "Notebooks con slot SO-DIMM DDR4 libre"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/adata-premier-16gb-ddr4-3200mhz-sodimm.webp",
-    "attrs": {
-      "ddr": "DDR4",
-      "gb": 16,
-      "modulos": 1,
-      "mhz": 3200,
-      "sodimm": true
     }
   },
   {
@@ -27235,60 +25483,6 @@
     }
   },
   {
-    "id": "corsair-vengeance-lpx-16gb-ddr4-3200mhz",
-    "nombre": "Corsair Vengeance LPX 16GB DDR4 3200MHz",
-    "origen": "MEMORIA 16GB DDR4 3200 CORSAIR VENGEANCE LPX",
-    "marca": "Corsair",
-    "categoria": "Memorias RAM",
-    "sub": "DDR4",
-    "precio": 365784,
-    "stock": "disponible",
-    "specs": [
-      "16GB DDR4 3200MHz",
-      "Disipador bajo perfil, sin RGB"
-    ],
-    "desc": "Memoria RAM DDR4 de Corsair, línea Vengeance LPX, con disipador de bajo perfil para máxima compatibilidad con coolers grandes. Con 16GB a 3200MHz mejora bastante juegos y multitasking.",
-    "ficha": [
-      [
-        "Tipo",
-        "DDR4"
-      ],
-      [
-        "Capacidad",
-        "16 GB"
-      ],
-      [
-        "Módulos",
-        "1 módulo de 16GB"
-      ],
-      [
-        "Frecuencia",
-        "3200 MHz"
-      ],
-      [
-        "Formato",
-        "DIMM (PC de escritorio)"
-      ],
-      [
-        "Disipador",
-        "Sí, bajo perfil"
-      ],
-      [
-        "Compatibilidad",
-        "Motherboards con soporte DDR4 (socket AM4, LGA1200 o LGA1700 según el resto del equipo)"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/corsair-vengeance-lpx-16gb-ddr4-3200mhz.webp",
-    "attrs": {
-      "ddr": "DDR4",
-      "gb": 16,
-      "modulos": 1,
-      "mhz": 3200,
-      "sodimm": false
-    }
-  },
-  {
     "id": "kingston-fury-beast-16gb-ddr4-3600mhz",
     "nombre": "Kingston Fury Beast 16GB DDR4 3600MHz",
     "origen": "MEMORIA 16GB DDR4 3600 KINGSTON FURY BEAST",
@@ -27343,63 +25537,13 @@
     }
   },
   {
-    "id": "adata-value-16gb-ddr4-3200mhz",
-    "nombre": "ADATA Value 16GB DDR4 3200MHz",
-    "origen": "Memoria Ram DDR4 - 16Gb 3200 Mhz Adata Value",
-    "marca": "ADATA",
-    "categoria": "Memorias RAM",
-    "sub": "DDR4",
-    "precio": 366023,
-    "stock": "disponible",
-    "specs": [
-      "16GB DDR4 3200MHz",
-      "Línea económica"
-    ],
-    "desc": "Memoria RAM DDR4 de ADATA, línea económica Value, pensada para ampliar la memoria de una PC de uso general sin gastar de más. Con 16GB a 3200MHz mejora bastante el multitasking.",
-    "ficha": [
-      [
-        "Tipo",
-        "DDR4"
-      ],
-      [
-        "Capacidad",
-        "16 GB"
-      ],
-      [
-        "Módulos",
-        "1 módulo de 16GB"
-      ],
-      [
-        "Frecuencia",
-        "3200 MHz"
-      ],
-      [
-        "Formato",
-        "DIMM (PC de escritorio)"
-      ],
-      [
-        "Compatibilidad",
-        "Motherboards con soporte DDR4 (socket AM4, LGA1200 o LGA1700 según el resto del equipo)"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/adata-value-16gb-ddr4-3200mhz.webp",
-    "attrs": {
-      "ddr": "DDR4",
-      "gb": 16,
-      "modulos": 1,
-      "mhz": 3200,
-      "sodimm": false
-    }
-  },
-  {
     "id": "kingston-valueram-kvr-16gb-ddr4-3200mhz-sodimm",
     "nombre": "Kingston ValueRAM KVR 16GB DDR4 3200MHz SODIMM",
     "origen": "MEMORIA SODIMM 16GB DDR4 3200 KINGSTON VALUE RAM KVR",
     "marca": "Kingston",
     "categoria": "Memorias RAM",
     "sub": "DDR4",
-    "precio": 368948,
+    "precio": 376643,
     "stock": "disponible",
     "specs": [
       "16GB DDR4 3200MHz para notebook",
@@ -27449,7 +25593,7 @@
     "marca": "Kingston",
     "categoria": "Memorias RAM",
     "sub": "DDR4",
-    "precio": 391884,
+    "precio": 457044,
     "stock": "disponible",
     "specs": [
       "16GB DDR4 3200MHz",
@@ -27611,7 +25755,7 @@
     "marca": "ADATA",
     "categoria": "Memorias RAM",
     "sub": "DDR4",
-    "precio": 525671,
+    "precio": 560250,
     "stock": "disponible",
     "specs": [
       "32GB DDR4 3200MHz para notebook",
@@ -27769,7 +25913,7 @@
     "marca": "ADATA",
     "categoria": "Memorias RAM",
     "sub": "DDR4",
-    "precio": 635999,
+    "precio": 714579,
     "stock": "disponible",
     "specs": [
       "32GB DDR4 3200MHz",
@@ -28771,7 +26915,7 @@
     "marca": "Kingston",
     "categoria": "Memorias RAM",
     "sub": "DDR5",
-    "precio": 349511,
+    "precio": 392764,
     "stock": "disponible",
     "specs": [
       "8GB DDR5 5600MHz para notebook",
@@ -29029,7 +27173,7 @@
     "marca": "Patriot",
     "categoria": "Memorias RAM",
     "sub": "DDR5",
-    "precio": 506787,
+    "precio": 592365,
     "stock": "disponible",
     "specs": [
       "16GB DDR5 5600MHz para notebook",
@@ -29079,7 +27223,7 @@
     "marca": "Kingston Fury",
     "categoria": "Memorias RAM",
     "sub": "DDR5",
-    "precio": 525671,
+    "precio": 965019,
     "stock": "disponible",
     "specs": [
       "16GB DDR5 6400MHz",
@@ -29178,160 +27322,6 @@
       "modulos": 1,
       "mhz": 5600,
       "sodimm": false
-    }
-  },
-  {
-    "id": "adata-16gb-ddr5-5600mhz-sodimm",
-    "nombre": "ADATA 16GB DDR5 5600MHz SODIMM",
-    "origen": "Memoria Ram SODIMM DDR5 - 16Gb 5600 Mhz Adata",
-    "marca": "ADATA",
-    "categoria": "Memorias RAM",
-    "sub": "DDR5",
-    "precio": 567695,
-    "stock": "disponible",
-    "specs": [
-      "16GB DDR5 5600MHz para notebook",
-      "Formato SO-DIMM"
-    ],
-    "desc": "Memoria RAM SO-DIMM DDR5 de ADATA, pensada para ampliar la memoria de una notebook moderna. Con 16GB a 5600MHz mejora bastante el multitasking.",
-    "ficha": [
-      [
-        "Tipo",
-        "DDR5"
-      ],
-      [
-        "Capacidad",
-        "16 GB"
-      ],
-      [
-        "Módulos",
-        "1 módulo de 16GB"
-      ],
-      [
-        "Frecuencia",
-        "5600 MHz"
-      ],
-      [
-        "Formato",
-        "SO-DIMM (notebook)"
-      ],
-      [
-        "Compatibilidad",
-        "Notebooks con slot SO-DIMM DDR5 libre"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/adata-16gb-ddr5-5600mhz-sodimm.webp",
-    "attrs": {
-      "ddr": "DDR5",
-      "gb": 16,
-      "modulos": 1,
-      "mhz": 5600,
-      "sodimm": true
-    }
-  },
-  {
-    "id": "memox-16gb-ddr5-5600mhz-sodimm",
-    "nombre": "Memox 16GB DDR5 5600MHz SODIMM",
-    "origen": "MEMORIA SODIMM 16GB DDR5 5600 MEMOX",
-    "marca": "Memox",
-    "categoria": "Memorias RAM",
-    "sub": "DDR5",
-    "precio": 567976,
-    "stock": "disponible",
-    "specs": [
-      "16GB DDR5 5600MHz para notebook",
-      "Formato SO-DIMM"
-    ],
-    "desc": "Memoria RAM SO-DIMM DDR5 de Memox, pensada para ampliar la memoria de una notebook moderna. Con 16GB a 5600MHz mejora bastante el multitasking.",
-    "ficha": [
-      [
-        "Tipo",
-        "DDR5"
-      ],
-      [
-        "Capacidad",
-        "16 GB"
-      ],
-      [
-        "Módulos",
-        "1 módulo de 16GB"
-      ],
-      [
-        "Frecuencia",
-        "5600 MHz"
-      ],
-      [
-        "Formato",
-        "SO-DIMM (notebook)"
-      ],
-      [
-        "Compatibilidad",
-        "Notebooks con slot SO-DIMM DDR5 libre"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/memox-16gb-ddr5-5600mhz-sodimm.webp",
-    "attrs": {
-      "ddr": "DDR5",
-      "gb": 16,
-      "modulos": 1,
-      "mhz": 5600,
-      "sodimm": true
-    }
-  },
-  {
-    "id": "kingston-fury-beast-rgb-16gb-ddr5-6400mhz-sodimm",
-    "nombre": "Kingston Fury Beast RGB 16GB DDR5 6400MHz SODIMM",
-    "origen": "Memoria Ram SODIMM DDR5 - 16Gb 6400 Mhz Kingston Fury Beast Rgb",
-    "marca": "Kingston Fury",
-    "categoria": "Memorias RAM",
-    "sub": "DDR5",
-    "precio": 578891,
-    "stock": "disponible",
-    "specs": [
-      "16GB DDR5 6400MHz para notebook",
-      "Con iluminación RGB"
-    ],
-    "desc": "Memoria RAM SO-DIMM DDR5 gamer de Kingston, línea Fury Beast RGB, pensada para notebooks de alto rendimiento. Con 16GB a 6400MHz mejora bastante juegos y multitasking exigente.",
-    "ficha": [
-      [
-        "Tipo",
-        "DDR5"
-      ],
-      [
-        "Capacidad",
-        "16 GB"
-      ],
-      [
-        "Módulos",
-        "1 módulo de 16GB"
-      ],
-      [
-        "Frecuencia",
-        "6400 MHz"
-      ],
-      [
-        "Formato",
-        "SO-DIMM (notebook)"
-      ],
-      [
-        "Iluminación",
-        "RGB"
-      ],
-      [
-        "Compatibilidad",
-        "Notebooks con slot SO-DIMM DDR5 libre"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/kingston-fury-beast-rgb-16gb-ddr5-6400mhz-sodimm.webp",
-    "attrs": {
-      "ddr": "DDR5",
-      "gb": 16,
-      "modulos": 1,
-      "mhz": 6400,
-      "sodimm": true
     }
   },
   {
@@ -30029,7 +28019,7 @@
     "marca": "Kingston Fury",
     "categoria": "Memorias RAM",
     "sub": "DDR5",
-    "precio": 755066,
+    "precio": 820955,
     "stock": "disponible",
     "specs": [
       "16GB DDR5 5600MHz",
@@ -30148,7 +28138,7 @@
     "marca": "Kingston Fury",
     "categoria": "Memorias RAM",
     "sub": "DDR5",
-    "precio": 788371,
+    "precio": 874247,
     "stock": "disponible",
     "specs": [
       "16GB DDR5 6800MHz",
@@ -30625,7 +28615,7 @@
     "marca": "Kingston Fury",
     "categoria": "Memorias RAM",
     "sub": "DDR5",
-    "precio": 1533188,
+    "precio": 1719025,
     "stock": "disponible",
     "specs": [
       "32GB DDR5 6400MHz",
@@ -30959,7 +28949,7 @@
     "marca": "Kingston",
     "categoria": "Almacenamientos",
     "sub": "SSD",
-    "precio": 203999,
+    "precio": 744904,
     "stock": "disponible",
     "specs": [
       "1 TB",
@@ -31083,7 +29073,7 @@
     "marca": "Memox",
     "categoria": "Almacenamientos",
     "sub": "SSD",
-    "precio": 209959,
+    "precio": 203621,
     "stock": "disponible",
     "specs": [
       "512 GB (real 500 GB)",
@@ -31203,7 +29193,7 @@
     "marca": "Kingston",
     "categoria": "Almacenamientos",
     "sub": "SSD",
-    "precio": 259595,
+    "precio": 3266567,
     "stock": "disponible",
     "specs": [
       "2 TB",
@@ -31361,46 +29351,6 @@
     ]
   },
   {
-    "id": "ssd-aimerican-agility-1tb-m-2-nvme",
-    "nombre": "SSD Aimerican Agility 1TB M.2 NVMe",
-    "origen": "Disco Solido Ssd M2 Pci-E Nvme 1Tb Aimerican Agility",
-    "marca": "Aimerican",
-    "categoria": "Almacenamientos",
-    "sub": "SSD",
-    "precio": 299999,
-    "stock": "disponible",
-    "specs": [
-      "1 TB",
-      "M.2 NVMe"
-    ],
-    "desc": "SSD M.2 NVMe de la línea Agility, de 1 TB, más rápido que un SSD SATA tradicional. Pensado para sistema operativo y juegos en equipos con slot M.2 disponible.",
-    "ficha": [
-      [
-        "Capacidad",
-        "1 TB"
-      ],
-      [
-        "Interfaz",
-        "M.2 NVMe"
-      ],
-      [
-        "Formato",
-        "M.2 2280"
-      ],
-      [
-        "Uso recomendado",
-        "Sistema operativo / juegos"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/ssd-aimerican-agility-1tb-m-2-nvme.webp",
-    "attrs": {
-      "tipo": "SSD",
-      "interfaz": "M.2 NVMe",
-      "gb": 1000
-    }
-  },
-  {
     "id": "ssd-hiksemi-wave-1tb-m-2-nvme-pcie-gen3",
     "nombre": "SSD Hiksemi Wave 1TB M.2 NVMe PCIe Gen3",
     "origen": "HD SSD 1TB HIKSEMI WAVE M.2 NVME GEN3 2450MB/S 2280",
@@ -31527,7 +29477,7 @@
     "marca": "Kingston",
     "categoria": "Almacenamientos",
     "sub": "SSD",
-    "precio": 333443,
+    "precio": 351176,
     "stock": "disponible",
     "specs": [
       "1 TB",
@@ -31689,46 +29639,6 @@
     }
   },
   {
-    "id": "ssd-sandisk-plus-1tb-sata-iii-2-5",
-    "nombre": "SSD SanDisk Plus 1TB SATA III 2.5\"",
-    "origen": "HD SSD 1TB SANDISK PLUS SATA III 2.5\"",
-    "marca": "SanDisk",
-    "categoria": "Almacenamientos",
-    "sub": "SSD",
-    "precio": 386667,
-    "stock": "disponible",
-    "specs": [
-      "1 TB",
-      "SATA III 2.5\""
-    ],
-    "desc": "SSD SATA de la línea Plus de SanDisk, de 1 TB, pensado para reemplazar un disco rígido y acelerar el arranque y la carga de programas en una PC de uso general.",
-    "ficha": [
-      [
-        "Capacidad",
-        "1 TB"
-      ],
-      [
-        "Interfaz",
-        "SATA III 6 Gb/s"
-      ],
-      [
-        "Formato",
-        "2.5\""
-      ],
-      [
-        "Uso recomendado",
-        "PC de escritorio / notebook"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/ssd-sandisk-plus-1tb-sata-iii-2-5.webp",
-    "attrs": {
-      "tipo": "SSD",
-      "interfaz": "SATA",
-      "gb": 1000
-    }
-  },
-  {
     "id": "ssd-lexar-nq780-1tb-m-2-nvme-pcie-gen4",
     "nombre": "SSD Lexar NQ780 1TB M.2 NVMe PCIe Gen4",
     "origen": "HD SSD 1TB LEXAR NQ780 M.2 NVME GEN4 6500MB/S 2280",
@@ -31775,7 +29685,7 @@
     "marca": "Kingston",
     "categoria": "Almacenamientos",
     "sub": "SSD",
-    "precio": 419243,
+    "precio": 522801,
     "stock": "disponible",
     "specs": [
       "1 TB",
@@ -32707,86 +30617,6 @@
     }
   },
   {
-    "id": "disco-externo-seagate-expansion-4tb-usb",
-    "nombre": "Disco Externo Seagate Expansion 4TB USB",
-    "origen": "Disco Externo 4Tb Seagate Expansion STGX",
-    "marca": "Seagate",
-    "categoria": "Almacenamientos",
-    "sub": "HDD",
-    "precio": 377999,
-    "stock": "disponible",
-    "specs": [
-      "4 TB",
-      "Externo USB"
-    ],
-    "desc": "Disco rígido externo portátil de la línea Expansion de Seagate, de 4 TB. Buena opción para tener mucho espacio de backup a buen precio.",
-    "ficha": [
-      [
-        "Capacidad",
-        "4 TB"
-      ],
-      [
-        "Interfaz",
-        "USB 3.0"
-      ],
-      [
-        "Formato",
-        "Externo portátil"
-      ],
-      [
-        "Uso recomendado",
-        "Backup / almacenamiento portátil"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/disco-externo-seagate-expansion-4tb-usb.webp",
-    "attrs": {
-      "tipo": "HDD",
-      "interfaz": "Externo",
-      "gb": 4000
-    }
-  },
-  {
-    "id": "hdd-externo-seagate-portable-4tb-usb-3-0",
-    "nombre": "HDD Externo Seagate Portable 4TB USB 3.0",
-    "origen": "HD HDD EXTERNO 4TB SEAGATE PORTABLE USB 3.0",
-    "marca": "Seagate",
-    "categoria": "Almacenamientos",
-    "sub": "HDD",
-    "precio": 424521,
-    "stock": "disponible",
-    "specs": [
-      "4 TB",
-      "Externo USB 3.0"
-    ],
-    "desc": "Disco rígido externo portátil de la línea Portable de Seagate, de 4 TB, con conexión USB 3.0. Buena opción para tener mucho espacio de backup a buen precio.",
-    "ficha": [
-      [
-        "Capacidad",
-        "4 TB"
-      ],
-      [
-        "Interfaz",
-        "USB 3.0"
-      ],
-      [
-        "Formato",
-        "Externo portátil"
-      ],
-      [
-        "Uso recomendado",
-        "Backup / almacenamiento portátil"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/hdd-externo-seagate-portable-4tb-usb-3-0.webp",
-    "attrs": {
-      "tipo": "HDD",
-      "interfaz": "Externo",
-      "gb": 4000
-    }
-  },
-  {
     "id": "hdd-wd-blue-4tb-sata-iii-3-5",
     "nombre": "HDD WD Blue 4TB SATA III 3.5\"",
     "origen": "HD HDD 4TB WD BLUE SATA III 3.5\"",
@@ -32830,58 +30660,13 @@
     ]
   },
   {
-    "id": "disco-externo-wd-my-passport-4tb-usb-3-2-rojo",
-    "nombre": "Disco Externo WD My Passport 4TB USB 3.2 Rojo",
-    "origen": "Disco Externo 4Tb Western Digital MyPassport Usb 3.2 Rojo",
-    "marca": "Western Digital",
-    "categoria": "Almacenamientos",
-    "sub": "HDD",
-    "precio": 448799,
-    "stock": "disponible",
-    "specs": [
-      "4 TB",
-      "Externo USB 3.2",
-      "Color rojo"
-    ],
-    "desc": "Disco rígido externo portátil de la línea WD My Passport, de 4 TB, con conexión USB 3.2 y color rojo. Buena opción para tener mucho espacio de backup en un diseño compacto.",
-    "ficha": [
-      [
-        "Capacidad",
-        "4 TB"
-      ],
-      [
-        "Interfaz",
-        "USB 3.2"
-      ],
-      [
-        "Formato",
-        "Externo portátil 2.5\""
-      ],
-      [
-        "Color",
-        "Rojo"
-      ],
-      [
-        "Uso recomendado",
-        "Backup / almacenamiento portátil"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/disco-externo-wd-my-passport-4tb-usb-3-2-rojo.webp",
-    "attrs": {
-      "tipo": "HDD",
-      "interfaz": "Externo",
-      "gb": 4000
-    }
-  },
-  {
     "id": "hdd-wd-purple-4tb-sata-iii-3-5-videovigilancia",
     "nombre": "HDD WD Purple 4TB SATA III 3.5\" Videovigilancia",
     "origen": "HD HDD 4TB WD PURPLE SATA III 3.5\" VIDEOVIGILANCIA DVR NVR",
     "marca": "Western Digital",
     "categoria": "Almacenamientos",
     "sub": "HDD",
-    "precio": 506739,
+    "precio": 500191,
     "stock": "disponible",
     "specs": [
       "4 TB",
@@ -32957,46 +30742,6 @@
     }
   },
   {
-    "id": "hdd-externo-wd-elements-4tb-usb-3-0",
-    "nombre": "HDD Externo WD Elements 4TB USB 3.0",
-    "origen": "HD HDD EXTERNO 4TB WD ELEMENTS USB 3.0",
-    "marca": "Western Digital",
-    "categoria": "Almacenamientos",
-    "sub": "HDD",
-    "precio": 623827,
-    "stock": "disponible",
-    "specs": [
-      "4 TB",
-      "Externo USB 3.0"
-    ],
-    "desc": "Disco rígido externo portátil de la línea WD Elements, de 4 TB, con conexión USB 3.0. Buena opción para tener mucho espacio de backup a buen precio.",
-    "ficha": [
-      [
-        "Capacidad",
-        "4 TB"
-      ],
-      [
-        "Interfaz",
-        "USB 3.0"
-      ],
-      [
-        "Formato",
-        "Externo portátil"
-      ],
-      [
-        "Uso recomendado",
-        "Backup / almacenamiento portátil"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/hdd-externo-wd-elements-4tb-usb-3-0.webp",
-    "attrs": {
-      "tipo": "HDD",
-      "interfaz": "Externo",
-      "gb": 4000
-    }
-  },
-  {
     "id": "hdd-wd-purple-8tb-sata-iii-3-5",
     "nombre": "HDD WD Purple 8TB SATA III 3.5\"",
     "origen": "Disco Rigido 8Tb Western Digital Wd Purple",
@@ -33035,47 +30780,6 @@
       "tipo": "HDD",
       "interfaz": "SATA",
       "gb": 8000
-    }
-  },
-  {
-    "id": "hdd-wd-purple-10tb-sata-iii-3-5",
-    "nombre": "HDD WD Purple 10TB SATA III 3.5\"",
-    "origen": "Disco Rigido 10Tb Western Digital WD Purple",
-    "marca": "Western Digital",
-    "categoria": "Almacenamientos",
-    "sub": "HDD",
-    "precio": 1109555,
-    "stock": "disponible",
-    "specs": [
-      "10 TB",
-      "SATA III 3.5\"",
-      "Uso videovigilancia / NAS"
-    ],
-    "desc": "Disco rígido de la línea WD Purple, de 10 TB, pensado para sistemas de videovigilancia y grabación continua las 24 horas, con gran capacidad para muchas cámaras o largos períodos de grabación.",
-    "ficha": [
-      [
-        "Capacidad",
-        "10 TB"
-      ],
-      [
-        "Interfaz",
-        "SATA III 6 Gb/s"
-      ],
-      [
-        "Formato",
-        "3.5\""
-      ],
-      [
-        "Uso recomendado",
-        "Videovigilancia DVR/NVR"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/hdd-wd-purple-10tb-sata-iii-3-5.webp",
-    "attrs": {
-      "tipo": "HDD",
-      "interfaz": "SATA",
-      "gb": 10000
     }
   },
   {
@@ -33152,7 +30856,7 @@
     "marca": "Arktek",
     "categoria": "Placas de video",
     "sub": "AMD",
-    "precio": 353999,
+    "precio": 373957,
     "stock": "disponible",
     "specs": [
       "8GB GDDR5",
@@ -33410,7 +31114,7 @@
     "marca": "Gigabyte",
     "categoria": "Placas de video",
     "sub": "NVIDIA",
-    "precio": 909349,
+    "precio": 964712,
     "stock": "disponible",
     "specs": [
       "8GB GDDR6",
@@ -33538,7 +31242,7 @@
     "marca": "MSI",
     "categoria": "Placas de video",
     "sub": "NVIDIA",
-    "precio": 970799,
+    "precio": 1159194,
     "stock": "disponible",
     "specs": [
       "8GB GDDR7",
@@ -33724,7 +31428,7 @@
     "marca": "Gigabyte",
     "categoria": "Placas de video",
     "sub": "NVIDIA",
-    "precio": 1023095,
+    "precio": 1157598,
     "stock": "disponible",
     "specs": [
       "8GB GDDR7",
@@ -33848,7 +31552,7 @@
     "marca": "Gigabyte",
     "categoria": "Placas de video",
     "sub": "NVIDIA",
-    "precio": 1056923,
+    "precio": 1149645,
     "stock": "disponible",
     "specs": [
       "8GB GDDR7",
@@ -34595,7 +32299,7 @@
     "marca": "MSI",
     "categoria": "Placas de video",
     "sub": "NVIDIA",
-    "precio": 1165581,
+    "precio": 1258813,
     "stock": "disponible",
     "specs": [
       "8GB GDDR7",
@@ -35274,68 +32978,6 @@
     }
   },
   {
-    "id": "msi-geforce-rtx-5060-ti-8gb-ventus-2x-oc-white",
-    "nombre": "MSI GeForce RTX 5060 Ti 8GB Ventus 2X OC White",
-    "origen": "Placa De Video GeForce RTX 5060 Ti 8Gb Msi Ventus 2X Oc White",
-    "marca": "MSI",
-    "categoria": "Placas de video",
-    "sub": "NVIDIA",
-    "precio": 1259999,
-    "stock": "disponible",
-    "specs": [
-      "8GB GDDR7",
-      "Versión blanca, doble ventilador",
-      "Gaming en 1440p con DLSS 4"
-    ],
-    "desc": "Placa de video de gama media-alta de MSI con el chip GeForce RTX 5060 Ti, de la línea Ventus 2X en su edición blanca. Rinde muy bien en 1440p con ray tracing gracias a DLSS 4, ideal para armados con estética clara.",
-    "ficha": [
-      [
-        "Chip",
-        "NVIDIA GeForce RTX 5060 Ti"
-      ],
-      [
-        "Memoria",
-        "8 GB GDDR7"
-      ],
-      [
-        "Bus de memoria",
-        "128 bits"
-      ],
-      [
-        "Núcleos CUDA",
-        "4608"
-      ],
-      [
-        "Interfaz",
-        "PCI Express 5.0 x8"
-      ],
-      [
-        "Color",
-        "Blanco"
-      ],
-      [
-        "Alimentación",
-        "1x conector PCIe de 8 pines"
-      ],
-      [
-        "TDP",
-        "180 W"
-      ],
-      [
-        "Fuente recomendada",
-        "600 W"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/msi-geforce-rtx-5060-ti-8gb-ventus-2x-oc-white.webp",
-    "attrs": {
-      "tdp": 180,
-      "psuRec": 600,
-      "gb": 8,
-      "lowProfile": false
-    }
-  },
-  {
     "id": "gigabyte-geforce-rtx-5060-ti-8gb-gaming-oc-3x",
     "nombre": "Gigabyte GeForce RTX 5060 Ti 8GB Gaming OC 3X",
     "origen": "PLACA DE VIDEO GeForce RTX 5060 TI 8GB GIGABYTE GAMING OC 3X",
@@ -35784,7 +33426,7 @@
     "marca": "MSI",
     "categoria": "Placas de video",
     "sub": "NVIDIA",
-    "precio": 1349740,
+    "precio": 1195543,
     "stock": "disponible",
     "specs": [
       "8GB GDDR7",
@@ -35964,68 +33606,6 @@
     "alias": [
       "Placa De Video Radeon RX 9070 12Gb Asus Prime GRE Oc"
     ]
-  },
-  {
-    "id": "asus-tuf-gaming-geforce-rtx-5060-ti-8gb-oc",
-    "nombre": "ASUS TUF Gaming GeForce RTX 5060 Ti 8GB OC",
-    "origen": "PLACA DE VIDEO GeForce RTX 5060 TI 8GB ASUS TUF GAMING OC",
-    "marca": "ASUS",
-    "categoria": "Placas de video",
-    "sub": "NVIDIA",
-    "precio": 1481468,
-    "stock": "disponible",
-    "specs": [
-      "8GB GDDR7",
-      "Triple ventilador reforzado",
-      "Gaming en 1440p con DLSS 4"
-    ],
-    "desc": "Placa de video de gama media-alta de ASUS con el chip GeForce RTX 5060 Ti, de la línea TUF Gaming con triple ventilador y construcción reforzada. Rinde muy bien en 1440p con ray tracing gracias a DLSS 4.",
-    "ficha": [
-      [
-        "Chip",
-        "NVIDIA GeForce RTX 5060 Ti"
-      ],
-      [
-        "Memoria",
-        "8 GB GDDR7"
-      ],
-      [
-        "Bus de memoria",
-        "128 bits"
-      ],
-      [
-        "Núcleos CUDA",
-        "4608"
-      ],
-      [
-        "Interfaz",
-        "PCI Express 5.0 x8"
-      ],
-      [
-        "Alimentación",
-        "1x conector PCIe de 8 pines"
-      ],
-      [
-        "Refrigeración",
-        "TUF Gaming, triple ventilador"
-      ],
-      [
-        "TDP",
-        "180 W"
-      ],
-      [
-        "Fuente recomendada",
-        "600 W"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/asus-tuf-gaming-geforce-rtx-5060-ti-8gb-oc.webp",
-    "attrs": {
-      "tdp": 180,
-      "psuRec": 600,
-      "gb": 8,
-      "lowProfile": false
-    }
   },
   {
     "id": "gigabyte-radeon-rx-9070-16gb-gaming",
@@ -36402,7 +33982,7 @@
     "marca": "ASUS",
     "categoria": "Placas de video",
     "sub": "NVIDIA",
-    "precio": 1940400,
+    "precio": 2020733,
     "stock": "disponible",
     "specs": [
       "12GB GDDR7",
@@ -36526,7 +34106,7 @@
     "marca": "Gigabyte",
     "categoria": "Placas de video",
     "sub": "NVIDIA",
-    "precio": 1967999,
+    "precio": 2050105,
     "stock": "disponible",
     "specs": [
       "12GB GDDR7",
@@ -36698,68 +34278,6 @@
     ],
     "destacado": false,
     "imagen": "img/productos/asus-dual-geforce-rtx-5070-12gb-oc-edition.webp",
-    "attrs": {
-      "tdp": 250,
-      "psuRec": 650,
-      "gb": 12,
-      "lowProfile": false
-    }
-  },
-  {
-    "id": "msi-geforce-rtx-5070-12gb-world-of-warcraft-midnight-edition-oc",
-    "nombre": "MSI GeForce RTX 5070 12GB World of Warcraft Midnight Edition OC",
-    "origen": "Placa De Video GeForce RTX 5070 12Gb Msi World Of Warcraft Midnight Oc",
-    "marca": "MSI",
-    "categoria": "Placas de video",
-    "sub": "NVIDIA",
-    "precio": 1991999,
-    "stock": "disponible",
-    "specs": [
-      "12GB GDDR7",
-      "Edición especial World of Warcraft Midnight",
-      "Gaming en 1440p/4K con DLSS 4"
-    ],
-    "desc": "Placa de video de gama alta de MSI con el chip GeForce RTX 5070, en una edición especial con la temática de World of Warcraft: Midnight. Rinde muy bien en 1440p y se banca 4K en muchos juegos con DLSS 4 y ray tracing de cuarta generación.",
-    "ficha": [
-      [
-        "Chip",
-        "NVIDIA GeForce RTX 5070"
-      ],
-      [
-        "Memoria",
-        "12 GB GDDR7"
-      ],
-      [
-        "Bus de memoria",
-        "192 bits"
-      ],
-      [
-        "Núcleos CUDA",
-        "6144"
-      ],
-      [
-        "Interfaz",
-        "PCI Express 5.0 x16"
-      ],
-      [
-        "Edición",
-        "Especial World of Warcraft: Midnight"
-      ],
-      [
-        "Alimentación",
-        "1x conector 16 pines (12V-2x6)"
-      ],
-      [
-        "TDP",
-        "250 W"
-      ],
-      [
-        "Fuente recomendada",
-        "650 W"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/msi-geforce-rtx-5070-12gb-world-of-warcraft-midnight-edition-oc.webp",
     "attrs": {
       "tdp": 250,
       "psuRec": 650,
@@ -36953,72 +34471,6 @@
       "tdp": 180,
       "psuRec": 600,
       "gb": 16,
-      "lowProfile": false
-    }
-  },
-  {
-    "id": "gigabyte-geforce-rtx-5070-12gb-aero-oc",
-    "nombre": "Gigabyte GeForce RTX 5070 12GB Aero OC",
-    "origen": "PLACA DE VIDEO GeForce RTX 5070 12GB GIGABYTE AERO OC",
-    "marca": "Gigabyte",
-    "categoria": "Placas de video",
-    "sub": "NVIDIA",
-    "precio": 2045603,
-    "stock": "disponible",
-    "specs": [
-      "12GB GDDR7",
-      "Versión blanca Aero, triple ventilador",
-      "Gaming en 1440p/4K con DLSS 4"
-    ],
-    "desc": "Placa de video de gama alta de Gigabyte con el chip GeForce RTX 5070, de la línea Aero en color blanco. Rinde muy bien en 1440p y se banca 4K en muchos juegos con DLSS 4 y ray tracing de cuarta generación, ideal para armados con estética clara.",
-    "ficha": [
-      [
-        "Chip",
-        "NVIDIA GeForce RTX 5070"
-      ],
-      [
-        "Memoria",
-        "12 GB GDDR7"
-      ],
-      [
-        "Bus de memoria",
-        "192 bits"
-      ],
-      [
-        "Núcleos CUDA",
-        "6144"
-      ],
-      [
-        "Interfaz",
-        "PCI Express 5.0 x16"
-      ],
-      [
-        "Color",
-        "Blanco"
-      ],
-      [
-        "Alimentación",
-        "1x conector 16 pines (12V-2x6)"
-      ],
-      [
-        "Refrigeración",
-        "Aero, triple ventilador"
-      ],
-      [
-        "TDP",
-        "250 W"
-      ],
-      [
-        "Fuente recomendada",
-        "650 W"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/gigabyte-geforce-rtx-5070-12gb-aero-oc.webp",
-    "attrs": {
-      "tdp": 250,
-      "psuRec": 650,
-      "gb": 12,
       "lowProfile": false
     }
   },
@@ -37263,68 +34715,6 @@
     }
   },
   {
-    "id": "msi-geforce-rtx-5070-ti-16gb-frieren-edition-oc",
-    "nombre": "MSI GeForce RTX 5070 Ti 16GB Frieren Edition OC",
-    "origen": "PLACA DE VIDEO GeForce RTX 5070 TI 16GB MSI FRIEREN EDITION OC",
-    "marca": "MSI",
-    "categoria": "Placas de video",
-    "sub": "NVIDIA",
-    "precio": 2791036,
-    "stock": "disponible",
-    "specs": [
-      "16GB GDDR7",
-      "Edición especial Frieren",
-      "Gaming en 1440p/4K con DLSS 4"
-    ],
-    "desc": "Placa de video de gama alta de MSI con el chip GeForce RTX 5070 Ti, en una edición especial con la temática del anime Frieren. Rinde muy bien en 1440p y 4K con DLSS 4 y ray tracing de cuarta generación.",
-    "ficha": [
-      [
-        "Chip",
-        "NVIDIA GeForce RTX 5070 Ti"
-      ],
-      [
-        "Memoria",
-        "16 GB GDDR7"
-      ],
-      [
-        "Bus de memoria",
-        "256 bits"
-      ],
-      [
-        "Núcleos CUDA",
-        "8960"
-      ],
-      [
-        "Interfaz",
-        "PCI Express 5.0 x16"
-      ],
-      [
-        "Edición",
-        "Especial Frieren"
-      ],
-      [
-        "Alimentación",
-        "1x conector 16 pines (12V-2x6)"
-      ],
-      [
-        "TDP",
-        "300 W"
-      ],
-      [
-        "Fuente recomendada",
-        "750 W"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/msi-geforce-rtx-5070-ti-16gb-frieren-edition-oc.webp",
-    "attrs": {
-      "tdp": 300,
-      "psuRec": 750,
-      "gb": 16,
-      "lowProfile": false
-    }
-  },
-  {
     "id": "msi-geforce-rtx-5070-ti-16gb-ventus-3x-oc",
     "nombre": "MSI GeForce RTX 5070 Ti 16GB Ventus 3X OC",
     "origen": "PLACA DE VIDEO GeForce RTX 5070 TI 16GB MSI VENTUS 3X OC",
@@ -37387,137 +34777,13 @@
     }
   },
   {
-    "id": "asus-prime-geforce-rtx-5070-ti-16gb-oc-edition",
-    "nombre": "ASUS Prime GeForce RTX 5070 Ti 16GB OC Edition",
-    "origen": "PLACA DE VIDEO GeForce RTX 5070 TI 16GB ASUS PRIME OC EDITION",
-    "marca": "ASUS",
-    "categoria": "Placas de video",
-    "sub": "NVIDIA",
-    "precio": 2910540,
-    "stock": "disponible",
-    "specs": [
-      "16GB GDDR7",
-      "Triple ventilador Prime",
-      "Gaming en 1440p/4K con DLSS 4"
-    ],
-    "desc": "Placa de video de gama alta de ASUS con el chip GeForce RTX 5070 Ti, de la línea Prime con triple ventilador. Rinde muy bien en 1440p y 4K con DLSS 4 y ray tracing de cuarta generación.",
-    "ficha": [
-      [
-        "Chip",
-        "NVIDIA GeForce RTX 5070 Ti"
-      ],
-      [
-        "Memoria",
-        "16 GB GDDR7"
-      ],
-      [
-        "Bus de memoria",
-        "256 bits"
-      ],
-      [
-        "Núcleos CUDA",
-        "8960"
-      ],
-      [
-        "Interfaz",
-        "PCI Express 5.0 x16"
-      ],
-      [
-        "Alimentación",
-        "1x conector 16 pines (12V-2x6)"
-      ],
-      [
-        "Refrigeración",
-        "Prime, triple ventilador"
-      ],
-      [
-        "TDP",
-        "300 W"
-      ],
-      [
-        "Fuente recomendada",
-        "750 W"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/asus-prime-geforce-rtx-5070-ti-16gb-oc-edition.webp",
-    "attrs": {
-      "tdp": 300,
-      "psuRec": 750,
-      "gb": 16,
-      "lowProfile": false
-    }
-  },
-  {
-    "id": "gigabyte-geforce-rtx-5070-ti-16gb-windforce-oc-sff",
-    "nombre": "Gigabyte GeForce RTX 5070 Ti 16GB Windforce OC SFF",
-    "origen": "PLACA DE VIDEO GeForce RTX 5070 TI 16GB GIGABYTE WINDFORCE OC SFF",
-    "marca": "Gigabyte",
-    "categoria": "Placas de video",
-    "sub": "NVIDIA",
-    "precio": 2922666,
-    "stock": "disponible",
-    "specs": [
-      "16GB GDDR7",
-      "Formato compacto (SFF)",
-      "Gaming en 1440p/4K con DLSS 4"
-    ],
-    "desc": "Placa de video de gama alta de Gigabyte con el chip GeForce RTX 5070 Ti, de la línea Windforce en formato compacto SFF pensado para armados chicos. Rinde muy bien en 1440p y 4K con DLSS 4 y ray tracing de cuarta generación.",
-    "ficha": [
-      [
-        "Chip",
-        "NVIDIA GeForce RTX 5070 Ti"
-      ],
-      [
-        "Memoria",
-        "16 GB GDDR7"
-      ],
-      [
-        "Bus de memoria",
-        "256 bits"
-      ],
-      [
-        "Núcleos CUDA",
-        "8960"
-      ],
-      [
-        "Interfaz",
-        "PCI Express 5.0 x16"
-      ],
-      [
-        "Formato",
-        "Compacto (SFF)"
-      ],
-      [
-        "Alimentación",
-        "1x conector 16 pines (12V-2x6)"
-      ],
-      [
-        "TDP",
-        "300 W"
-      ],
-      [
-        "Fuente recomendada",
-        "750 W"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/gigabyte-geforce-rtx-5070-ti-16gb-windforce-oc-sff.webp",
-    "attrs": {
-      "tdp": 300,
-      "psuRec": 750,
-      "gb": 16,
-      "lowProfile": false
-    }
-  },
-  {
     "id": "gigabyte-geforce-rtx-5070-ti-16gb-gaming-oc",
     "nombre": "Gigabyte GeForce RTX 5070 Ti 16GB Gaming OC",
     "origen": "PLACA DE VIDEO GeForce RTX 5070 TI 16GB GIGABTYTE GAMING OC",
     "marca": "Gigabyte",
     "categoria": "Placas de video",
     "sub": "NVIDIA",
-    "precio": 2976101,
+    "precio": 3038919,
     "stock": "disponible",
     "specs": [
       "16GB GDDR7",
@@ -37574,72 +34840,6 @@
     "alias": [
       "Placa De Video GeForce RTX 5070Ti 16Gb Gigabyte Gaming Oc"
     ]
-  },
-  {
-    "id": "gigabyte-geforce-rtx-5070-ti-16gb-aero-oc",
-    "nombre": "Gigabyte GeForce RTX 5070 Ti 16GB Aero OC",
-    "origen": "PLACA DE VIDEO GeForce RTX 5070 TI 16GB GIGABYTE AERO OC",
-    "marca": "Gigabyte",
-    "categoria": "Placas de video",
-    "sub": "NVIDIA",
-    "precio": 2999135,
-    "stock": "disponible",
-    "specs": [
-      "16GB GDDR7",
-      "Versión blanca Aero, triple ventilador",
-      "Gaming en 1440p/4K con DLSS 4"
-    ],
-    "desc": "Placa de video de gama alta de Gigabyte con el chip GeForce RTX 5070 Ti, de la línea Aero en color blanco. Rinde muy bien en 1440p y 4K con DLSS 4 y ray tracing de cuarta generación, ideal para armados con estética clara.",
-    "ficha": [
-      [
-        "Chip",
-        "NVIDIA GeForce RTX 5070 Ti"
-      ],
-      [
-        "Memoria",
-        "16 GB GDDR7"
-      ],
-      [
-        "Bus de memoria",
-        "256 bits"
-      ],
-      [
-        "Núcleos CUDA",
-        "8960"
-      ],
-      [
-        "Interfaz",
-        "PCI Express 5.0 x16"
-      ],
-      [
-        "Color",
-        "Blanco"
-      ],
-      [
-        "Alimentación",
-        "1x conector 16 pines (12V-2x6)"
-      ],
-      [
-        "Refrigeración",
-        "Aero, triple ventilador"
-      ],
-      [
-        "TDP",
-        "300 W"
-      ],
-      [
-        "Fuente recomendada",
-        "750 W"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/gigabyte-geforce-rtx-5070-ti-16gb-aero-oc.webp",
-    "attrs": {
-      "tdp": 300,
-      "psuRec": 750,
-      "gb": 16,
-      "lowProfile": false
-    }
   },
   {
     "id": "msi-geforce-rtx-5070-ti-16gb-shadow-3x-oc",
@@ -37704,75 +34904,13 @@
     }
   },
   {
-    "id": "msi-geforce-rtx-5070-ti-16gb-mlg-edition-oc",
-    "nombre": "MSI GeForce RTX 5070 Ti 16GB MLG Edition OC",
-    "origen": "PLACA DE VIDEO GeForce RTX 5070 TI 16GB MSI MLG EDITION OC",
-    "marca": "MSI",
-    "categoria": "Placas de video",
-    "sub": "NVIDIA",
-    "precio": 3118458,
-    "stock": "disponible",
-    "specs": [
-      "16GB GDDR7",
-      "Edición especial MLG",
-      "Gaming en 1440p/4K con DLSS 4"
-    ],
-    "desc": "Placa de video de gama alta de MSI con el chip GeForce RTX 5070 Ti, en una edición especial de estética gamer MLG. Rinde muy bien en 1440p y 4K con DLSS 4 y ray tracing de cuarta generación.",
-    "ficha": [
-      [
-        "Chip",
-        "NVIDIA GeForce RTX 5070 Ti"
-      ],
-      [
-        "Memoria",
-        "16 GB GDDR7"
-      ],
-      [
-        "Bus de memoria",
-        "256 bits"
-      ],
-      [
-        "Núcleos CUDA",
-        "8960"
-      ],
-      [
-        "Interfaz",
-        "PCI Express 5.0 x16"
-      ],
-      [
-        "Edición",
-        "Especial MLG"
-      ],
-      [
-        "Alimentación",
-        "1x conector 16 pines (12V-2x6)"
-      ],
-      [
-        "TDP",
-        "300 W"
-      ],
-      [
-        "Fuente recomendada",
-        "750 W"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/msi-geforce-rtx-5070-ti-16gb-mlg-edition-oc.webp",
-    "attrs": {
-      "tdp": 300,
-      "psuRec": 750,
-      "gb": 16,
-      "lowProfile": false
-    }
-  },
-  {
     "id": "msi-geforce-rtx-5080-16gb-gaming-trio-oc",
     "nombre": "MSI GeForce RTX 5080 16GB Gaming Trio OC",
     "origen": "PLACA DE VIDEO GeForce RTX 5080 16GB MSI GAMING TRIO OC",
     "marca": "MSI",
     "categoria": "Placas de video",
     "sub": "NVIDIA",
-    "precio": 4396271,
+    "precio": 4140097,
     "stock": "disponible",
     "specs": [
       "16GB GDDR7",
@@ -37820,68 +34958,6 @@
     ],
     "destacado": false,
     "imagen": "img/productos/msi-geforce-rtx-5080-16gb-gaming-trio-oc.webp",
-    "attrs": {
-      "tdp": 360,
-      "psuRec": 850,
-      "gb": 16,
-      "lowProfile": false
-    }
-  },
-  {
-    "id": "gigabyte-aorus-geforce-rtx-5080-16gb-infinity-wood-edition",
-    "nombre": "Gigabyte Aorus GeForce RTX 5080 16GB Infinity Wood Edition",
-    "origen": "PLACA DE VIDEO GeForce RTX 5080 16GB GIGABYTE AORUS INFINITY WOOD",
-    "marca": "Gigabyte",
-    "categoria": "Placas de video",
-    "sub": "NVIDIA",
-    "precio": 4508999,
-    "stock": "disponible",
-    "specs": [
-      "16GB GDDR7",
-      "Edición especial con acabado en madera",
-      "Gaming en 4K con DLSS 4"
-    ],
-    "desc": "Placa de video tope de gama de Gigabyte con el chip GeForce RTX 5080, de la línea premium Aorus en una edición especial con detalles de madera en el diseño. Rinde muy bien en 4K con DLSS 4 y ray tracing de cuarta generación.",
-    "ficha": [
-      [
-        "Chip",
-        "NVIDIA GeForce RTX 5080"
-      ],
-      [
-        "Memoria",
-        "16 GB GDDR7"
-      ],
-      [
-        "Bus de memoria",
-        "256 bits"
-      ],
-      [
-        "Núcleos CUDA",
-        "10752"
-      ],
-      [
-        "Interfaz",
-        "PCI Express 5.0 x16"
-      ],
-      [
-        "Edición",
-        "Especial Aorus Infinity Wood"
-      ],
-      [
-        "Alimentación",
-        "1x conector 16 pines (12V-2x6)"
-      ],
-      [
-        "TDP",
-        "360 W"
-      ],
-      [
-        "Fuente recomendada",
-        "850 W"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/gigabyte-aorus-geforce-rtx-5080-16gb-infinity-wood-edition.webp",
     "attrs": {
       "tdp": 360,
       "psuRec": 850,
@@ -38031,7 +35107,7 @@
     "marca": "Sentey",
     "categoria": "Fuentes de poder",
     "sub": "Fuentes de poder",
-    "precio": 66395,
+    "precio": 66641,
     "stock": "disponible",
     "specs": [
       "500W",
@@ -38298,7 +35374,7 @@
     "marca": "MSI",
     "categoria": "Fuentes de poder",
     "sub": "Fuentes de poder",
-    "precio": 80243,
+    "precio": 87987,
     "stock": "disponible",
     "specs": [
       "550W",
@@ -38395,42 +35471,6 @@
     "imagen": "img/productos/x-micro-700w-80-plus-bronze.webp",
     "attrs": {
       "watts": 700,
-      "cert": "80 Plus Bronze",
-      "formato": "ATX"
-    }
-  },
-  {
-    "id": "evolabs-power-650w-80-plus-bronze",
-    "nombre": "Evolabs Power 650W 80 Plus Bronze",
-    "origen": "Fuente Evolabs Power 650W 80 Plus Bronze",
-    "marca": "Evolabs",
-    "categoria": "Fuentes de poder",
-    "sub": "Fuentes de poder",
-    "precio": 90755,
-    "stock": "disponible",
-    "specs": [
-      "650W",
-      "80 Plus Bronze"
-    ],
-    "desc": "Fuente de la línea Power de Evolabs con certificación 80 Plus Bronze, pensada para armados hogareños y de oficina donde se busca una potencia intermedia a buen precio. Es una opción económica para acompañar placas de video de consumo moderado.",
-    "ficha": [
-      [
-        "Potencia",
-        "650W"
-      ],
-      [
-        "Certificación",
-        "80 Plus Bronze"
-      ],
-      [
-        "Formato",
-        "ATX"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/evolabs-power-650w-80-plus-bronze.webp",
-    "attrs": {
-      "watts": 650,
       "cert": "80 Plus Bronze",
       "formato": "ATX"
     }
@@ -38923,7 +35963,7 @@
     "marca": "Gigabyte",
     "categoria": "Fuentes de poder",
     "sub": "Fuentes de poder",
-    "precio": 123091,
+    "precio": 111925,
     "stock": "disponible",
     "specs": [
       "650W",
@@ -39000,7 +36040,7 @@
     "marca": "Gigabyte",
     "categoria": "Fuentes de poder",
     "sub": "Fuentes de poder",
-    "precio": 127859,
+    "precio": 120750,
     "stock": "disponible",
     "specs": [
       "750W",
@@ -39522,7 +36562,7 @@
     "marca": "Raptor Volt",
     "categoria": "Fuentes de poder",
     "sub": "Fuentes de poder",
-    "precio": 156657,
+    "precio": 156205,
     "stock": "disponible",
     "specs": [
       "800W",
@@ -40011,64 +37051,13 @@
     }
   },
   {
-    "id": "adata-xpg-core-reactor-ii-ve-750w-80-plus-gold-full-modular-atx-3-0",
-    "nombre": "Adata XPG Core Reactor II VE 750W 80 Plus Gold Full Modular ATX 3.0",
-    "origen": "Fuente Adata Xpg Core Reactor II VE 750W Full Modular 80 Plus Gold ATX 3.0",
-    "marca": "XPG",
-    "categoria": "Fuentes de poder",
-    "sub": "Fuentes de poder",
-    "precio": 179975,
-    "stock": "disponible",
-    "specs": [
-      "750W",
-      "80 Plus Gold",
-      "Full modular",
-      "ATX 3.0"
-    ],
-    "desc": "Fuente XPG Core Reactor II VE, totalmente modular, con certificación 80 Plus Gold y compatibilidad con el estándar ATX 3.0, en su versión de 750W. Buena opción de gama media-alta para PCs gamer con GPU de consumo elevado en picos de carga.",
-    "ficha": [
-      [
-        "Potencia",
-        "750W"
-      ],
-      [
-        "Certificación",
-        "80 Plus Gold"
-      ],
-      [
-        "Modular",
-        "Full"
-      ],
-      [
-        "Formato",
-        "ATX (ATX 3.0)"
-      ],
-      [
-        "Conector PCIe",
-        "12VHPWR (PCIe 5.0)"
-      ],
-      [
-        "Protecciones",
-        "OVP, OPP, SCP, UVP, OCP, OTP"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/adata-xpg-core-reactor-ii-ve-750w-80-plus-gold-full-modular-atx-3-0.webp",
-    "attrs": {
-      "watts": 750,
-      "cert": "80 Plus Gold",
-      "modular": "Full",
-      "formato": "ATX"
-    }
-  },
-  {
     "id": "sentey-gsp1050-gm-1050w-80-plus-gold-full-modular",
     "nombre": "Sentey GSP1050-GM 1050W 80 Plus Gold Full Modular",
     "origen": "Fuente Sentey GSP1050-GM 1050W 80 Plus Gold Full Modular",
     "marca": "Sentey",
     "categoria": "Fuentes de poder",
     "sub": "Fuentes de poder",
-    "precio": 179975,
+    "precio": 185343,
     "stock": "disponible",
     "specs": [
       "1050W",
@@ -40551,7 +37540,7 @@
     "marca": "Corsair",
     "categoria": "Fuentes de poder",
     "sub": "Fuentes de poder",
-    "precio": 197880,
+    "precio": 256300,
     "stock": "disponible",
     "specs": [
       "750W",
@@ -40791,7 +37780,7 @@
     "marca": "ASUS",
     "categoria": "Fuentes de poder",
     "sub": "Fuentes de poder",
-    "precio": 225923,
+    "precio": 236428,
     "stock": "disponible",
     "specs": [
       "750W",
@@ -41492,61 +38481,6 @@
     }
   },
   {
-    "id": "gigabyte-gp-ud1000gm-pg5-v2-ice-1000w-80-plus-gold-full-modular",
-    "nombre": "Gigabyte GP-UD1000GM PG5 V2 Ice 1000W 80 Plus Gold Full Modular",
-    "origen": "FUENTE 1000W GIGABYTE GP-UD1000GM PG5 V2 ICE 80 PLUS GOLD FULL MODULAR",
-    "marca": "Gigabyte",
-    "categoria": "Fuentes de poder",
-    "sub": "Fuentes de poder",
-    "precio": 271368,
-    "stock": "disponible",
-    "specs": [
-      "1000W",
-      "80 Plus Gold",
-      "Full modular",
-      "Blanca"
-    ],
-    "desc": "Fuente Gigabyte GP-UD1000GM V2 ICE, versión de gabinete blanco, totalmente modular y con certificación 80 Plus Gold, en su versión de 1000W. Pensada para armados temáticos claros de gama alta.",
-    "ficha": [
-      [
-        "Potencia",
-        "1000W"
-      ],
-      [
-        "Certificación",
-        "80 Plus Gold"
-      ],
-      [
-        "Modular",
-        "Full"
-      ],
-      [
-        "Formato",
-        "ATX"
-      ],
-      [
-        "Revisión",
-        "V2 ICE"
-      ],
-      [
-        "Color",
-        "Blanco"
-      ],
-      [
-        "Protecciones",
-        "OVP, OPP, SCP, UVP, OCP, OTP"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/gigabyte-gp-ud1000gm-pg5-v2-ice-1000w-80-plus-gold-full-modular.webp",
-    "attrs": {
-      "watts": 1000,
-      "cert": "80 Plus Gold",
-      "modular": "Full",
-      "formato": "ATX"
-    }
-  },
-  {
     "id": "asus-tuf-gaming-850g-850w-80-plus-gold",
     "nombre": "ASUS Tuf Gaming 850G 850W 80 Plus Gold",
     "origen": "FUENTE 850W ASUS TUF GAMING 850G 80 PLUS GOLD",
@@ -41599,7 +38533,7 @@
     "marca": "ASUS",
     "categoria": "Fuentes de poder",
     "sub": "Fuentes de poder",
-    "precio": 293999,
+    "precio": 308488,
     "stock": "disponible",
     "specs": [
       "1000W",
@@ -42458,7 +39392,7 @@
     "marca": "ASUS",
     "categoria": "Fuentes de poder",
     "sub": "Fuentes de poder",
-    "precio": 522875,
+    "precio": 502826,
     "stock": "disponible",
     "specs": [
       "1000W",
@@ -42915,7 +39849,7 @@
     "marca": "LNZ",
     "categoria": "Gabinetes",
     "sub": "-",
-    "precio": 61535,
+    "precio": 55450,
     "stock": "disponible",
     "specs": [
       "Micro-ATX / Mini-ITX",
@@ -43029,58 +39963,6 @@
     }
   },
   {
-    "id": "raptor-infinity-glass-tg-4fan-rgb",
-    "nombre": "Raptor Infinity Glass TG 4FAN RGB",
-    "origen": "GABINETE RAPTOR INFINITY GLASS TG 4FAN RGB",
-    "marca": "Raptor",
-    "categoria": "Gabinetes",
-    "sub": "-",
-    "precio": 64680,
-    "stock": "disponible",
-    "specs": [
-      "Micro-ATX / Mini-ITX",
-      "4 fans RGB incluidos",
-      "VGA hasta 310 mm"
-    ],
-    "desc": "Gabinete gamer Raptor Infinity Glass con panel de vidrio templado frontal y lateral y cuatro ventiladores RGB incluidos, compatible con placas Micro-ATX y Mini-ITX. Admite tarjetas de video de hasta 310 mm y coolers de CPU de hasta 165 mm.",
-    "ficha": [
-      [
-        "Formato",
-        "Micro-ATX / Mini-ITX (no ATX)"
-      ],
-      [
-        "Fuente incluida",
-        "No"
-      ],
-      [
-        "VGA máxima",
-        "310 mm"
-      ],
-      [
-        "Cooler CPU máximo",
-        "165 mm"
-      ],
-      [
-        "Ventiladores incluidos",
-        "4 (3 frontales + 1 trasero, RGB)"
-      ],
-      [
-        "Dimensiones",
-        "315 x 210 x 386 mm"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/raptor-infinity-glass-tg-4fan-rgb.webp",
-    "attrs": {
-      "formato": "Micro-ATX",
-      "fuente": 0,
-      "maxGpu": 310,
-      "maxCooler": 165,
-      "radiador": 0,
-      "fans": 4
-    }
-  },
-  {
     "id": "x-micro-kit-mid-tower-con-fuente-550w-teclado-y-mouse",
     "nombre": "X-Micro Kit Mid Tower con Fuente 550W, Teclado y Mouse",
     "origen": "Gabinete Kit Mid Tower X-Micro 550W + Teclado y Mouse",
@@ -43182,66 +40064,6 @@
     }
   },
   {
-    "id": "sentey-zeus-5-argb-fan-vidrio-templado-negro",
-    "nombre": "Sentey Zeus 5 ARGB Fan Vidrio Templado Negro",
-    "origen": "Gabinete Mid Tower Sentey Zeus 5 Argb Fan Vidrio Templado Negro",
-    "marca": "Sentey",
-    "categoria": "Gabinetes",
-    "sub": "-",
-    "precio": 74567,
-    "stock": "disponible",
-    "specs": [
-      "Micro-ATX / ITX",
-      "5 fans ARGB incluidos",
-      "VGA hasta 320 mm"
-    ],
-    "desc": "Gabinete Sentey Zeus 5 en color negro, con doble cámara y paneles de vidrio templado frontal y lateral, compatible con placas Micro-ATX e ITX. Incluye cinco ventiladores ARGB, admite tarjetas de video de hasta 320 mm y coolers de CPU de hasta 155 mm, con soporte de radiador de 240 mm.",
-    "ficha": [
-      [
-        "Formato",
-        "Micro-ATX / ITX (no ATX)"
-      ],
-      [
-        "Fuente incluida",
-        "No"
-      ],
-      [
-        "VGA máxima",
-        "320 mm"
-      ],
-      [
-        "Cooler CPU máximo",
-        "155 mm"
-      ],
-      [
-        "Radiador soportado",
-        "240 mm (top o lateral)"
-      ],
-      [
-        "Ventiladores incluidos",
-        "5 ARGB (2 laterales + 2 superiores + 1 trasero)"
-      ],
-      [
-        "Puertos frontales",
-        "1x USB 3.0, 1x USB 2.0, HD Audio"
-      ],
-      [
-        "Color",
-        "Negro"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/sentey-zeus-5-argb-fan-vidrio-templado-negro.webp",
-    "attrs": {
-      "formato": "Micro-ATX",
-      "fuente": 0,
-      "maxGpu": 320,
-      "maxCooler": 155,
-      "radiador": 240,
-      "fans": 5
-    }
-  },
-  {
     "id": "sentey-zeus-5-argb-fan-vidrio-templado-blanco",
     "nombre": "Sentey Zeus 5 ARGB Fan Vidrio Templado Blanco",
     "origen": "Gabinete Mid Tower Sentey Zeus 5 Argb Fan Vidrio Templado Blanco",
@@ -43308,7 +40130,7 @@
     "marca": "Cooler Master",
     "categoria": "Gabinetes",
     "sub": "-",
-    "precio": 86399,
+    "precio": 98884,
     "stock": "disponible",
     "specs": [
       "Micro-ATX / Mini-ITX",
@@ -43431,7 +40253,7 @@
     "marca": "Cooler Master",
     "categoria": "Gabinetes",
     "sub": "-",
-    "precio": 87443,
+    "precio": 97755,
     "stock": "disponible",
     "specs": [
       "Micro-ATX / Mini-ITX",
@@ -43475,66 +40297,6 @@
     ],
     "destacado": false,
     "imagen": "img/productos/cooler-master-elite-350-4-fan-argb-blanco.webp",
-    "attrs": {
-      "formato": "Micro-ATX",
-      "fuente": 0,
-      "maxGpu": 317,
-      "maxCooler": 163,
-      "radiador": 240,
-      "fans": 4
-    }
-  },
-  {
-    "id": "cooler-master-elite-350-4-fan-argb-negro",
-    "nombre": "Cooler Master Elite 350 4 Fan ARGB Negro",
-    "origen": "Gabinete Mini Tower Cooler Master Elite 350 4 Fan Argb Negro",
-    "marca": "Cooler Master",
-    "categoria": "Gabinetes",
-    "sub": "-",
-    "precio": 87443,
-    "stock": "disponible",
-    "specs": [
-      "Micro-ATX / Mini-ITX",
-      "4 fans ARGB incluidos",
-      "VGA hasta 317 mm"
-    ],
-    "desc": "Gabinete Cooler Master Elite 350 en color negro con cuatro ventiladores ARGB preinstalados, compatible con placas Micro-ATX y Mini-ITX. Admite tarjetas de video de hasta 317 mm y coolers de CPU de hasta 163 mm, con soporte de radiador de hasta 240 mm.",
-    "ficha": [
-      [
-        "Formato",
-        "Micro-ATX / Mini-ITX (no ATX)"
-      ],
-      [
-        "Fuente incluida",
-        "No"
-      ],
-      [
-        "VGA máxima",
-        "317 mm"
-      ],
-      [
-        "Cooler CPU máximo",
-        "163 mm"
-      ],
-      [
-        "Radiador soportado",
-        "120 / 240 mm superior"
-      ],
-      [
-        "Ventiladores incluidos",
-        "4 ARGB (3 frontales + 1 trasero)"
-      ],
-      [
-        "Puertos frontales",
-        "USB Tipo-C"
-      ],
-      [
-        "Color",
-        "Negro"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/cooler-master-elite-350-4-fan-argb-negro.webp",
     "attrs": {
       "formato": "Micro-ATX",
       "fuente": 0,
@@ -43737,7 +40499,7 @@
     "marca": "Cooler Master",
     "categoria": "Gabinetes",
     "sub": "-",
-    "precio": 93813,
+    "precio": 111000,
     "stock": "disponible",
     "specs": [
       "Micro-ATX / Mini-ITX",
@@ -44037,7 +40799,7 @@
     "marca": "Cooler Master",
     "categoria": "Gabinetes",
     "sub": "-",
-    "precio": 99155,
+    "precio": 96279,
     "stock": "disponible",
     "specs": [
       "Micro-ATX",
@@ -44547,70 +41309,6 @@
     }
   },
   {
-    "id": "adata-xpg-starker-air-white-2-fan",
-    "nombre": "ADATA XPG Starker Air White 2 Fan",
-    "origen": "Gabinete Mid Tower Xpg Starker Air White 2 Fan Vidrio Templado",
-    "marca": "ADATA XPG",
-    "categoria": "Gabinetes",
-    "sub": "-",
-    "precio": 109199,
-    "stock": "disponible",
-    "specs": [
-      "ATX / Micro-ATX / Mini-ITX",
-      "2 fans incluidos",
-      "VGA hasta 350 mm"
-    ],
-    "desc": "Gabinete gamer XPG Starker Air en color blanco, con frente de malla magnético y panel lateral de vidrio templado de 4 mm, compatible con placas ATX, Micro-ATX y Mini-ITX. Admite tarjetas de video de hasta 350 mm (320 mm con los fans instalados) y coolers de CPU de hasta 165 mm.",
-    "ficha": [
-      [
-        "Formato",
-        "ATX / Micro-ATX / Mini-ITX"
-      ],
-      [
-        "Fuente incluida",
-        "No"
-      ],
-      [
-        "VGA máxima",
-        "350 mm (320 mm con fans frontales)"
-      ],
-      [
-        "Cooler CPU máximo",
-        "165 mm"
-      ],
-      [
-        "Radiador soportado",
-        "Hasta 360 mm frontal"
-      ],
-      [
-        "Ventiladores incluidos",
-        "2 (1 frontal + 1 trasero ARGB)"
-      ],
-      [
-        "Puertos frontales",
-        "2x USB 3.0, Audio combo"
-      ],
-      [
-        "Fuente máxima",
-        "160 mm de largo"
-      ],
-      [
-        "Color",
-        "Blanco"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/adata-xpg-starker-air-white-2-fan.webp",
-    "attrs": {
-      "formato": "ATX",
-      "fuente": 0,
-      "maxGpu": 350,
-      "maxCooler": 165,
-      "radiador": 360,
-      "fans": 2
-    }
-  },
-  {
     "id": "thermaltake-s200-tg-4fan-argb-snow-white",
     "nombre": "Thermaltake S200 TG 4FAN ARGB Snow White",
     "origen": "GABINETE THERMALTAKE S200 TG 4FAN ARGB SNOW WHITE",
@@ -44737,47 +41435,6 @@
     ]
   },
   {
-    "id": "raptor-nova-prime-fuente-500w-80-plus-bronze",
-    "nombre": "Raptor Nova Prime + Fuente 500W 80 Plus Bronze",
-    "origen": "GABINETE RAPTOR NOVA PRIME + FUENTE 500W RAPTOR 80 PLUS BRONZE",
-    "marca": "Raptor",
-    "categoria": "Gabinetes",
-    "sub": "-",
-    "precio": 123269,
-    "stock": "disponible",
-    "specs": [
-      "Micro-ATX / Mini-ITX",
-      "Incluye fuente Raptor 500W 80 Plus Bronze",
-      "3 fans RGB incluidos"
-    ],
-    "desc": "Gabinete gamer Raptor Nova Prime con panel de vidrio templado y tres ventiladores RGB incluidos, en kit con fuente de alimentación Raptor de 500 W certificada 80 Plus Bronze. Compatible con placas Micro-ATX y Mini-ITX.",
-    "ficha": [
-      [
-        "Formato",
-        "Micro-ATX / Mini-ITX (no ATX)"
-      ],
-      [
-        "Fuente incluida",
-        "Sí, Raptor 500 W 80 Plus Bronze"
-      ],
-      [
-        "Ventiladores incluidos",
-        "3 RGB"
-      ],
-      [
-        "Dimensiones",
-        "320 x 195 x 400 mm"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/raptor-nova-prime-fuente-500w-80-plus-bronze.webp",
-    "attrs": {
-      "formato": "Micro-ATX",
-      "fuente": 500,
-      "fans": 3
-    }
-  },
-  {
     "id": "raptor-sentinel-4fan-rgb-fuente-500w-80-plus-bronze",
     "nombre": "Raptor Sentinel 4FAN RGB + Fuente 500W 80 Plus Bronze",
     "origen": "GABINETE RAPTOR SENTINEL 4FAN RGB + FUENTE 500W RAPTOR 80 PLUS BRONZE",
@@ -44822,66 +41479,6 @@
       "maxGpu": 320,
       "maxCooler": 170,
       "radiador": 0,
-      "fans": 4
-    }
-  },
-  {
-    "id": "xpg-valor-air-pro-tg-4fan-argb",
-    "nombre": "XPG Valor Air Pro TG 4FAN ARGB",
-    "origen": "GABINETE ADATA XPG VALOR AIR PRO TG 4FAN ARGB",
-    "marca": "ADATA XPG",
-    "categoria": "Gabinetes",
-    "sub": "-",
-    "precio": 124734,
-    "stock": "disponible",
-    "specs": [
-      "ATX / E-ATX / Micro-ATX / Mini-ITX",
-      "4 fans ARGB incluidos",
-      "VGA hasta 400 mm"
-    ],
-    "desc": "Gabinete gamer XPG Valor Air Pro, el modelo tope de gama de la línea Valor Air, con vidrio templado de 4 mm y cuatro ventiladores ARGB incluidos, compatible con placas E-ATX, ATX, Micro-ATX y Mini-ITX. Admite tarjetas de video de hasta 400 mm, coolers de CPU de hasta 167 mm y radiadores de hasta 360 mm.",
-    "ficha": [
-      [
-        "Formato",
-        "ATX / E-ATX / Micro-ATX / Mini-ITX"
-      ],
-      [
-        "Fuente incluida",
-        "No"
-      ],
-      [
-        "VGA máxima",
-        "400 mm"
-      ],
-      [
-        "Cooler CPU máximo",
-        "167 mm"
-      ],
-      [
-        "Radiador soportado",
-        "240 / 280 / 360 mm"
-      ],
-      [
-        "Ventiladores incluidos",
-        "4 ARGB"
-      ],
-      [
-        "Puertos frontales",
-        "1x USB-C 3.2, 2x USB-A 3.2, Audio combo"
-      ],
-      [
-        "Fuente máxima",
-        "200 mm de largo"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/xpg-valor-air-pro-tg-4fan-argb.webp",
-    "attrs": {
-      "formato": "ATX",
-      "fuente": 0,
-      "maxGpu": 400,
-      "maxCooler": 167,
-      "radiador": 360,
       "fans": 4
     }
   },
@@ -45124,70 +41721,6 @@
     }
   },
   {
-    "id": "asus-a31-plus-tg-argb-white",
-    "nombre": "Asus A31 Plus TG ARGB White",
-    "origen": "GABINETE ASUS A31 PLUS TG 4FAN ARGB WHITE",
-    "marca": "Asus",
-    "categoria": "Gabinetes",
-    "sub": "-",
-    "precio": 140629,
-    "stock": "disponible",
-    "specs": [
-      "ATX / Micro-ATX / Mini-ITX",
-      "4 fans ARGB incluidos",
-      "VGA hasta 380 mm"
-    ],
-    "desc": "Gabinete gamer Asus A31 Plus en color blanco, con doble panel de vidrio templado y compatibilidad con placas de conectores ocultos (BTF), cuatro ventiladores ARGB incluidos. Compatible con placas ATX, Micro-ATX y Mini-ITX, admite tarjetas de video de hasta 380 mm y coolers de CPU de hasta 165 mm, con soporte de radiador de hasta 360 mm.",
-    "ficha": [
-      [
-        "Formato",
-        "ATX / Micro-ATX / Mini-ITX"
-      ],
-      [
-        "Fuente incluida",
-        "No"
-      ],
-      [
-        "VGA máxima",
-        "380 mm"
-      ],
-      [
-        "Cooler CPU máximo",
-        "165 mm"
-      ],
-      [
-        "Radiador soportado",
-        "Hasta 360 mm"
-      ],
-      [
-        "Ventiladores incluidos",
-        "4 ARGB (3 laterales + 1 trasero)"
-      ],
-      [
-        "Puertos frontales",
-        "2x USB 3.2 Gen1, 1x USB 3.2 Gen2x2 Tipo-C, Audio"
-      ],
-      [
-        "Dimensiones",
-        "435 x 238 x 511 mm"
-      ],
-      [
-        "Color",
-        "Blanco"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/asus-a31-plus-tg-argb-white.webp",
-    "attrs": {
-      "formato": "ATX",
-      "fuente": 0,
-      "maxGpu": 380,
-      "maxCooler": 165,
-      "radiador": 360,
-      "fans": 4
-    }
-  },
-  {
     "id": "sentey-a40-7-argb-fan-vidrio-templado",
     "nombre": "Sentey A40 7 ARGB Fan Vidrio Templado",
     "origen": "Gabinete Mid Tower Sentey A40 7 Argb Fan Vidrio Templado",
@@ -45384,7 +41917,7 @@
     "marca": "X-Micro",
     "categoria": "Gabinetes",
     "sub": "-",
-    "precio": 144827,
+    "precio": 143404,
     "stock": "disponible",
     "specs": [
       "ATX / Micro-ATX / Mini-ITX",
@@ -46283,7 +42816,7 @@
     "marca": "Corsair",
     "categoria": "Gabinetes",
     "sub": "-",
-    "precio": 200255,
+    "precio": 253977,
     "stock": "disponible",
     "specs": [
       "ATX / E-ATX",
@@ -46326,70 +42859,6 @@
     "attrs": {
       "formato": "ATX",
       "fuente": 0,
-      "radiador": 360,
-      "fans": 3
-    }
-  },
-  {
-    "id": "corsair-frame-4000d-rs-argb-3-fan-blanco",
-    "nombre": "Corsair Frame 4000D RS ARGB 3 Fan Blanco",
-    "origen": "Gabinete Mid Tower Corsair Frame 4000D RS Argb 3 Fan Blanco",
-    "marca": "Corsair",
-    "categoria": "Gabinetes",
-    "sub": "-",
-    "precio": 200255,
-    "stock": "disponible",
-    "specs": [
-      "ATX",
-      "3 fans RS120 ARGB incluidos",
-      "VGA hasta 430 mm"
-    ],
-    "desc": "Gabinete Corsair Frame 4000D RS ARGB en color blanco, gabinete modular con sistema de montaje InfiniRail y tres ventiladores RS120 ARGB incluidos. Compatible con placas ATX y modelos de conectores ocultos, admite tarjetas de video de hasta 430 mm, coolers de CPU de hasta 170 mm y hasta dos radiadores de 360 mm.",
-    "ficha": [
-      [
-        "Formato",
-        "ATX"
-      ],
-      [
-        "Fuente incluida",
-        "No"
-      ],
-      [
-        "VGA máxima",
-        "430 mm (con fans frontales)"
-      ],
-      [
-        "Cooler CPU máximo",
-        "170 mm"
-      ],
-      [
-        "Radiador soportado",
-        "Hasta dos radiadores de 360 mm"
-      ],
-      [
-        "Ventiladores incluidos",
-        "3 RS120 ARGB"
-      ],
-      [
-        "Puertos frontales",
-        "1x USB 3.2 Gen2 Tipo-C, 2x USB 3.2 Gen1, Audio"
-      ],
-      [
-        "Código",
-        "CC-9011297-WW"
-      ],
-      [
-        "Color",
-        "Blanco"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/corsair-frame-4000d-rs-argb-3-fan-blanco.webp",
-    "attrs": {
-      "formato": "ATX",
-      "fuente": 0,
-      "maxGpu": 430,
-      "maxCooler": 170,
       "radiador": 360,
       "fans": 3
     }
@@ -46729,57 +43198,6 @@
     }
   },
   {
-    "id": "thermaltake-view-380-xl-tg-argb-snow-white",
-    "nombre": "Thermaltake View 380 XL TG ARGB Snow White",
-    "origen": "GABINETE THERMALTAKE VIEW 380 XL TG 4FAN ARGB SNOW WHITE",
-    "marca": "Thermaltake",
-    "categoria": "Gabinetes",
-    "sub": "-",
-    "precio": 233520,
-    "stock": "disponible",
-    "specs": [
-      "ATX",
-      "4 fans ARGB incluidos",
-      "VGA hasta 420 mm"
-    ],
-    "desc": "Gabinete gamer Thermaltake View 380 XL en color blanco, versión ampliada del View 380, chasis de doble cámara compatible con placas de conectores ocultos, cuatro ventiladores ARGB Lite incluidos. Admite tarjetas de video de hasta 420 mm y soporta radiadores de hasta 360 mm tanto en la parte superior como en el lateral de la placa madre.",
-    "ficha": [
-      [
-        "Formato",
-        "ATX"
-      ],
-      [
-        "Fuente incluida",
-        "No"
-      ],
-      [
-        "VGA máxima",
-        "420 mm"
-      ],
-      [
-        "Radiador soportado",
-        "360 mm superior y 360 mm lateral"
-      ],
-      [
-        "Ventiladores incluidos",
-        "4 ARGB Lite (3 laterales reversibles + 1 trasero)"
-      ],
-      [
-        "Color",
-        "Blanco"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/thermaltake-view-380-xl-tg-argb-snow-white.webp",
-    "attrs": {
-      "formato": "ATX",
-      "fuente": 0,
-      "maxGpu": 420,
-      "radiador": 360,
-      "fans": 4
-    }
-  },
-  {
     "id": "thermaltake-view-380-tg-argb",
     "nombre": "Thermaltake View 380 TG ARGB",
     "origen": "GABINETE THERMALTAKE VIEW 380 TG 4FAN ARGB",
@@ -46874,66 +43292,6 @@
       "formato": "ATX",
       "fuente": 750,
       "fans": 4
-    }
-  },
-  {
-    "id": "thermaltake-the-tower-600-tg-light-year-green",
-    "nombre": "Thermaltake The Tower 600 TG Light Year Green",
-    "origen": "GABINETE THERMALTAKE THE TOWER 600 TG 2FAN LIGHT YEAR GREEN",
-    "marca": "Thermaltake",
-    "categoria": "Gabinetes",
-    "sub": "-",
-    "precio": 251938,
-    "stock": "disponible",
-    "specs": [
-      "ATX / Micro-ATX / Mini-ITX",
-      "2 fans de 140 mm incluidos",
-      "VGA hasta 400 mm"
-    ],
-    "desc": "Gabinete gamer Thermaltake The Tower 600 en color verde (Light Year Green), diseño vertical tipo torre con paneles de vidrio templado frontal y lateral, dos ventiladores PWM de 140 mm incluidos. Compatible con placas ATX, Micro-ATX y Mini-ITX (incluye soporte para conectores ocultos), admite tarjetas de video de hasta 400 mm y coolers de CPU de hasta 210 mm.",
-    "ficha": [
-      [
-        "Formato",
-        "ATX / Micro-ATX / Mini-ITX"
-      ],
-      [
-        "Fuente incluida",
-        "No"
-      ],
-      [
-        "VGA máxima",
-        "400 mm (280 mm con cubierta de fuente)"
-      ],
-      [
-        "Cooler CPU máximo",
-        "210 mm"
-      ],
-      [
-        "Radiador soportado",
-        "Hasta 420 mm (lateral) y 360 mm (lateral opuesto)"
-      ],
-      [
-        "Ventiladores incluidos",
-        "2 PWM de 140 mm superiores"
-      ],
-      [
-        "Dimensiones",
-        "550 x 420 x 286,4 mm"
-      ],
-      [
-        "Color",
-        "Verde (Light Year Green)"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/thermaltake-the-tower-600-tg-light-year-green.webp",
-    "attrs": {
-      "formato": "ATX",
-      "fuente": 0,
-      "maxGpu": 400,
-      "maxCooler": 210,
-      "radiador": 420,
-      "fans": 2
     }
   },
   {
@@ -47349,7 +43707,7 @@
     "marca": "Corsair",
     "categoria": "Gabinetes",
     "sub": "-",
-    "precio": 363886,
+    "precio": 295318,
     "stock": "disponible",
     "specs": [
       "Micro-ATX",
@@ -47457,61 +43815,6 @@
     }
   },
   {
-    "id": "cooler-master-masterframe-600-tg-4fan-black",
-    "nombre": "Cooler Master MasterFrame 600 TG 4FAN Black",
-    "origen": "GABINETE COOLERMASTER MASTERFRAME 600 TG 4FAN MF600-KGNN-S00",
-    "marca": "Cooler Master",
-    "categoria": "Gabinetes",
-    "sub": "-",
-    "precio": 393972,
-    "stock": "disponible",
-    "specs": [
-      "ATX / E-ATX",
-      "Chasis abierto de aluminio",
-      "VGA hasta 485 mm"
-    ],
-    "desc": "Gabinete Cooler Master MasterFrame 600 en color negro, chasis abierto premium de aluminio con doble panel de vidrio templado, compatible con placas Mini-ITX a E-ATX. Admite tarjetas de video de hasta 485 mm y radiadores de hasta 420 mm.",
-    "ficha": [
-      [
-        "Formato",
-        "ATX / E-ATX"
-      ],
-      [
-        "Fuente incluida",
-        "No"
-      ],
-      [
-        "VGA máxima",
-        "485 mm"
-      ],
-      [
-        "Radiador soportado",
-        "Hasta 420 mm"
-      ],
-      [
-        "Ventiladores incluidos",
-        "4"
-      ],
-      [
-        "Dimensiones",
-        "544 x 531 x 261 mm"
-      ],
-      [
-        "Color",
-        "Negro"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/cooler-master-masterframe-600-tg-4fan-black.webp",
-    "attrs": {
-      "formato": "ATX",
-      "fuente": 0,
-      "maxGpu": 485,
-      "radiador": 420,
-      "fans": 4
-    }
-  },
-  {
     "id": "corsair-air-5400-rs-r-argb-white",
     "nombre": "Corsair Air 5400 RS-R ARGB White",
     "origen": "GABINETE CORSAIR AIR 5400 RS-R 3FAN ARGB WHITE CC-9011319-WW",
@@ -47569,65 +43872,6 @@
       "maxCooler": 185,
       "radiador": 360,
       "fans": 3
-    }
-  },
-  {
-    "id": "asus-rog-strix-helios-gx601-rgb-negro",
-    "nombre": "Asus ROG Strix Helios GX601 RGB Negro",
-    "origen": "GABINETE ASUS ROG STRIX HELIOS GX601 RGB MID-TOWER EATX NEGRO",
-    "marca": "Asus",
-    "categoria": "Gabinetes",
-    "sub": "-",
-    "precio": 481905,
-    "stock": "disponible",
-    "specs": [
-      "ATX / E-ATX",
-      "4 fans de 140 mm incluidos",
-      "VGA hasta 450 mm"
-    ],
-    "desc": "Gabinete gamer Asus ROG Strix Helios GX601 en color negro, chasis premium de aluminio y acero con panel de vidrio templado, cuatro ventiladores de 140 mm incluidos con hub controlador integrado. Compatible con placas E-ATX, ATX, Micro-ATX y Mini-ITX, admite tarjetas de video de hasta 450 mm y coolers de CPU de hasta 190 mm.",
-    "ficha": [
-      [
-        "Formato",
-        "ATX / E-ATX"
-      ],
-      [
-        "Fuente incluida",
-        "No"
-      ],
-      [
-        "VGA máxima",
-        "450 mm"
-      ],
-      [
-        "Cooler CPU máximo",
-        "190 mm"
-      ],
-      [
-        "Ventiladores incluidos",
-        "4 de 140 mm"
-      ],
-      [
-        "Puertos frontales",
-        "USB 3.1 Gen1 Tipo-A, USB 3.1 Gen2 Tipo-C"
-      ],
-      [
-        "Dimensiones",
-        "565 x 250 x 591 mm"
-      ],
-      [
-        "Color",
-        "Negro"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/asus-rog-strix-helios-gx601-rgb-negro.webp",
-    "attrs": {
-      "formato": "ATX",
-      "fuente": 0,
-      "maxGpu": 450,
-      "maxCooler": 190,
-      "fans": 4
     }
   },
   {
@@ -48941,48 +45185,13 @@
     }
   },
   {
-    "id": "mouse-aula-s12-pro-rgb-blanco",
-    "nombre": "Mouse Aula S12 Pro RGB Blanco",
-    "origen": "MOUSE AULA S12 PRO WIRED BLANCO USB RGB 12800 DPI",
-    "marca": "Aula",
-    "categoria": "Periféricos",
-    "sub": "Mouse",
-    "precio": 19663,
-    "stock": "disponible",
-    "specs": [
-      "12800 DPI",
-      "Cableado USB",
-      "Iluminación RGB"
-    ],
-    "desc": "Mouse gamer cableado de Aula, con sensor de hasta 12800 DPI e iluminación RGB. Pensado como opción económica para empezar en el gaming con buena precisión.",
-    "ficha": [
-      [
-        "Conexión",
-        "Cableado USB"
-      ],
-      [
-        "Resolución",
-        "12800 DPI"
-      ],
-      [
-        "Iluminación",
-        "RGB"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/mouse-aula-s12-pro-rgb-blanco.webp",
-    "attrs": {
-      "conexion": "Cableado"
-    }
-  },
-  {
     "id": "mouse-aula-s12-pro-rgb-negro",
     "nombre": "Mouse Aula S12 Pro RGB Negro",
     "origen": "MOUSE AULA S12 PRO WIRED NEGRO USB RGB 12800 DPI",
     "marca": "Aula",
     "categoria": "Periféricos",
     "sub": "Mouse",
-    "precio": 19663,
+    "precio": 17881,
     "stock": "disponible",
     "specs": [
       "12800 DPI",
@@ -49165,7 +45374,7 @@
     "marca": "Logitech",
     "categoria": "Periféricos",
     "sub": "Mouse",
-    "precio": 20879,
+    "precio": 21153,
     "stock": "disponible",
     "specs": [
       "1000 DPI óptico",
@@ -49386,56 +45595,6 @@
     "attrs": {
       "conexion": "Bluetooth"
     }
-  },
-  {
-    "id": "mouse-gamer-logitech-g203-lightsync-azul",
-    "nombre": "Mouse Gamer Logitech G203 Lightsync Azul",
-    "origen": "Mouse Gamer Logitech G203 Lightsync Azul",
-    "marca": "Logitech",
-    "categoria": "Periféricos",
-    "sub": "Mouse",
-    "precio": 34703,
-    "stock": "disponible",
-    "specs": [
-      "8000 DPI",
-      "Iluminación RGB Lightsync",
-      "6 botones programables"
-    ],
-    "desc": "Mouse gamer cableado de Logitech G, con sensor de hasta 8000 DPI e iluminación RGB Lightsync personalizable. Liviano y con buena respuesta, es una gran puerta de entrada al gaming.",
-    "ficha": [
-      [
-        "Conexión",
-        "Cableado USB"
-      ],
-      [
-        "Sensor",
-        "Óptico"
-      ],
-      [
-        "Resolución",
-        "8000 DPI"
-      ],
-      [
-        "Botones",
-        "6"
-      ],
-      [
-        "Iluminación",
-        "RGB Lightsync"
-      ],
-      [
-        "Peso",
-        "~85 g"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/mouse-gamer-logitech-g203-lightsync-azul.webp",
-    "attrs": {
-      "conexion": "Cableado"
-    },
-    "alias": [
-      "MOUSE LOGITECH G203 GAMING LIGHTSYNC BLUE 910-005795"
-    ]
   },
   {
     "id": "mouse-gamer-logitech-g203-lightsync-negro",
@@ -49885,56 +46044,6 @@
     }
   },
   {
-    "id": "mouse-logitech-m650-largo-bluetooth-blanco",
-    "nombre": "Mouse Logitech M650 Largo Bluetooth Blanco",
-    "origen": "Mouse Logitech M650 Largo Bluetooth Blanco",
-    "marca": "Logitech",
-    "categoria": "Periféricos",
-    "sub": "Mouse",
-    "precio": 50435,
-    "stock": "disponible",
-    "specs": [
-      "4000 DPI óptico",
-      "Bluetooth y receptor USB",
-      "Clic silencioso Signature"
-    ],
-    "desc": "Mouse inalámbrico de Logitech con clics silenciosos SilentTouch, sensor óptico de hasta 4000 DPI y rueda de scroll rápido. Diseño cómodo tamaño grande (Large) para manos medianas y grandes.",
-    "ficha": [
-      [
-        "Conexión",
-        "Bluetooth / USB (Logi Bolt)"
-      ],
-      [
-        "Sensor",
-        "Óptico"
-      ],
-      [
-        "Resolución",
-        "4000 DPI"
-      ],
-      [
-        "Botones",
-        "5"
-      ],
-      [
-        "Clic",
-        "Silencioso"
-      ],
-      [
-        "Tamaño",
-        "Largo"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/mouse-logitech-m650-largo-bluetooth-blanco.webp",
-    "attrs": {
-      "conexion": "Bluetooth"
-    },
-    "alias": [
-      "MOUSE LOGITECH WIRELESS M650 LARGE WHITE 910-006233"
-    ]
-  },
-  {
     "id": "mouse-gamer-logitech-g305-lightspeed-inalambrico-azul",
     "nombre": "Mouse Gamer Logitech G305 Lightspeed Inalámbrico Azul",
     "origen": "Mouse Gamer Logitech G305 Lightspeed Inalámbrico Azul",
@@ -49991,7 +46100,7 @@
     "marca": "Logitech",
     "categoria": "Periféricos",
     "sub": "Mouse",
-    "precio": 50543,
+    "precio": 57129,
     "stock": "disponible",
     "specs": [
       "12000 DPI Hero",
@@ -50038,7 +46147,7 @@
     "marca": "Logitech",
     "categoria": "Periféricos",
     "sub": "Mouse",
-    "precio": 51275,
+    "precio": 46208,
     "stock": "disponible",
     "specs": [
       "4000 DPI óptico",
@@ -50118,49 +46227,6 @@
     "imagen": "img/productos/mouse-gamer-evga-x17-cableado.webp",
     "attrs": {
       "conexion": "Cableado"
-    }
-  },
-  {
-    "id": "mouse-logitech-m650-bluetooth-negro",
-    "nombre": "Mouse Logitech M650 Bluetooth Negro",
-    "origen": "Mouse Logitech M650 Bluetooth Negro",
-    "marca": "Logitech",
-    "categoria": "Periféricos",
-    "sub": "Mouse",
-    "precio": 52427,
-    "stock": "disponible",
-    "specs": [
-      "4000 DPI óptico",
-      "Bluetooth y receptor USB",
-      "Clic silencioso Signature"
-    ],
-    "desc": "Mouse inalámbrico de Logitech con clics silenciosos SilentTouch, sensor óptico de hasta 4000 DPI y rueda de scroll rápido. Diseño cómodo tamaño estándar.",
-    "ficha": [
-      [
-        "Conexión",
-        "Bluetooth / USB (Logi Bolt)"
-      ],
-      [
-        "Sensor",
-        "Óptico"
-      ],
-      [
-        "Resolución",
-        "4000 DPI"
-      ],
-      [
-        "Botones",
-        "5"
-      ],
-      [
-        "Clic",
-        "Silencioso"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/mouse-logitech-m650-bluetooth-negro.webp",
-    "attrs": {
-      "conexion": "Bluetooth"
     }
   },
   {
@@ -50624,7 +46690,7 @@
     "marca": "HyperX",
     "categoria": "Periféricos",
     "sub": "Mouse",
-    "precio": 66011,
+    "precio": 77732,
     "stock": "disponible",
     "specs": [
       "26000 DPI",
@@ -51284,7 +47350,7 @@
     "marca": "Logitech",
     "categoria": "Periféricos",
     "sub": "Mouse",
-    "precio": 102563,
+    "precio": 278785,
     "stock": "disponible",
     "specs": [
       "25600 DPI Hero 2",
@@ -51665,53 +47731,6 @@
     ]
   },
   {
-    "id": "mouse-gamer-razer-deathadder-v3",
-    "nombre": "Mouse Gamer Razer DeathAdder V3",
-    "origen": "MOUSE GAMER RAZER DEATHADDER V3 RZ01-04640100-R3U1",
-    "marca": "Razer",
-    "categoria": "Periféricos",
-    "sub": "Mouse",
-    "precio": 130548,
-    "stock": "disponible",
-    "specs": [
-      "30000 DPI Focus Pro 30K",
-      "Cableado USB, cable Speedflex",
-      "Ultraliviano ~59 g"
-    ],
-    "desc": "Mouse gamer cableado Razer DeathAdder V3, con sensor Focus Pro de hasta 30000 DPI, cable Speedflex ultraliviano y forma ergonómica renovada. Pensado para esports gracias a su bajo peso y precisión.",
-    "ficha": [
-      [
-        "Conexión",
-        "Cableado USB"
-      ],
-      [
-        "Sensor",
-        "Focus Pro 30K"
-      ],
-      [
-        "Resolución",
-        "30000 DPI"
-      ],
-      [
-        "Botones",
-        "5"
-      ],
-      [
-        "Peso",
-        "~59 g"
-      ],
-      [
-        "Modelo",
-        "RZ01-04640100-R3U1"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/mouse-gamer-razer-deathadder-v3.webp",
-    "attrs": {
-      "conexion": "Cableado"
-    }
-  },
-  {
     "id": "mouse-logitech-mx-anywhere-3s-graphite",
     "nombre": "Mouse Logitech MX Anywhere 3S Graphite",
     "origen": "Mouse Logitech Mx Anywhere 3S Graphite",
@@ -51871,45 +47890,6 @@
     }
   },
   {
-    "id": "mouse-gamer-razer-basilisk-v3-x-hyperspeed",
-    "nombre": "Mouse Gamer Razer Basilisk V3 X Hyperspeed",
-    "origen": "Mouse Gamer Razer Basilisk V3 X Hyperspeed",
-    "marca": "Razer",
-    "categoria": "Periféricos",
-    "sub": "Mouse",
-    "precio": 139835,
-    "stock": "disponible",
-    "specs": [
-      "18000 DPI",
-      "Inalámbrico 2,4 GHz + Bluetooth",
-      "6 botones, ergonómico"
-    ],
-    "desc": "Mouse gamer inalámbrico Razer Basilisk V3 X Hyperspeed, con sensor óptico de hasta 18000 DPI y conexión dual 2,4 GHz o Bluetooth. Diseño ergonómico con buena autonomía de batería, orientado a jugadores casuales y competitivos.",
-    "ficha": [
-      [
-        "Conexión",
-        "Inalámbrico 2,4 GHz / Bluetooth"
-      ],
-      [
-        "Resolución",
-        "18000 DPI"
-      ],
-      [
-        "Botones",
-        "6"
-      ],
-      [
-        "Autonomía",
-        "Hasta 285 horas"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/mouse-gamer-razer-basilisk-v3-x-hyperspeed.webp",
-    "attrs": {
-      "conexion": "Inalámbrico"
-    }
-  },
-  {
     "id": "mouse-gamer-logitech-g502x-blanco",
     "nombre": "Mouse Gamer Logitech G502X Blanco",
     "origen": "MOUSE GAMER LOGITECH G502 X GAMING WHITE 910-006145 G502X",
@@ -51940,53 +47920,6 @@
     ],
     "destacado": false,
     "imagen": "img/productos/mouse-gamer-logitech-g502x-blanco.webp",
-    "attrs": {
-      "conexion": "Cableado"
-    }
-  },
-  {
-    "id": "mouse-gamer-razer-basilisk-v3-35k",
-    "nombre": "Mouse Gamer Razer Basilisk V3 35K",
-    "origen": "MOUSE GAMER RAZER BASILISK V3 35K RZ01-05230100-R3M1",
-    "marca": "Razer",
-    "categoria": "Periféricos",
-    "sub": "Mouse",
-    "precio": 141481,
-    "stock": "disponible",
-    "specs": [
-      "35000 DPI Focus Pro",
-      "Cableado USB",
-      "Rueda HyperScroll, 11 botones, RGB"
-    ],
-    "desc": "Mouse gamer cableado Razer Basilisk V3, actualizado con sensor Focus Pro de hasta 35000 DPI, 11 botones programables y rueda de scroll híbrida HyperScroll. Diseño ergonómico con reposadedos ajustable e iluminación RGB Chroma.",
-    "ficha": [
-      [
-        "Conexión",
-        "Cableado USB"
-      ],
-      [
-        "Sensor",
-        "Focus Pro 35K"
-      ],
-      [
-        "Resolución",
-        "35000 DPI"
-      ],
-      [
-        "Botones",
-        "11"
-      ],
-      [
-        "Iluminación",
-        "RGB Chroma"
-      ],
-      [
-        "Modelo",
-        "RZ01-05230100-R3M1"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/mouse-gamer-razer-basilisk-v3-35k.webp",
     "attrs": {
       "conexion": "Cableado"
     }
@@ -52303,7 +48236,7 @@
     "marca": "Logitech",
     "categoria": "Periféricos",
     "sub": "Mouse",
-    "precio": 175859,
+    "precio": 249488,
     "stock": "disponible",
     "specs": [
       "32000 DPI Hero 2",
@@ -52403,7 +48336,7 @@
     "marca": "Logitech",
     "categoria": "Periféricos",
     "sub": "Mouse",
-    "precio": 182555,
+    "precio": 176409,
     "stock": "disponible",
     "specs": [
       "44000 DPI Hero 2",
@@ -53020,7 +48953,7 @@
     "marca": "Razer",
     "categoria": "Periféricos",
     "sub": "Mouse",
-    "precio": 256812,
+    "precio": 232230,
     "stock": "disponible",
     "specs": [
       "35000 DPI Focus Pro",
@@ -53070,7 +49003,7 @@
     "marca": "Logitech",
     "categoria": "Periféricos",
     "sub": "Mouse",
-    "precio": 275509,
+    "precio": 277862,
     "stock": "disponible",
     "specs": [
       "25600 DPI Hero 2",
@@ -53105,7 +49038,7 @@
     "marca": "Razer",
     "categoria": "Periféricos",
     "sub": "Mouse",
-    "precio": 287841,
+    "precio": 333106,
     "stock": "disponible",
     "specs": [
       "35000 DPI Focus Pro",
@@ -54329,7 +50262,7 @@
     "marca": "Redragon",
     "categoria": "Periféricos",
     "sub": "Teclados",
-    "precio": 47555,
+    "precio": 88616,
     "stock": "disponible",
     "specs": [
       "Formato TKL ultra delgado (87 teclas)",
@@ -55231,7 +51164,7 @@
     "marca": "AULA",
     "categoria": "Periféricos",
     "sub": "Teclados",
-    "precio": 59432,
+    "precio": 57326,
     "stock": "disponible",
     "specs": [
       "Formato full size (104 teclas)",
@@ -55584,7 +51517,7 @@
     "marca": "AULA",
     "categoria": "Periféricos",
     "sub": "Teclados",
-    "precio": 62939,
+    "precio": 121129,
     "stock": "disponible",
     "specs": [
       "Formato 75% con perilla multifunción",
@@ -56128,7 +52061,7 @@
     "marca": "HyperX",
     "categoria": "Periféricos",
     "sub": "Teclados",
-    "precio": 67343,
+    "precio": 164278,
     "stock": "disponible",
     "specs": [
       "Formato TKL, estructura toda de aluminio",
@@ -56229,7 +52162,7 @@
     "marca": "AULA",
     "categoria": "Periféricos",
     "sub": "Teclados",
-    "precio": 67470,
+    "precio": 66607,
     "stock": "disponible",
     "specs": [
       "Formato full size retro (108 teclas)",
@@ -56269,57 +52202,6 @@
     ],
     "destacado": false,
     "imagen": "img/productos/teclado-gamer-mecanico-aula-f2088-air-azul-degrade-switch-marron.webp",
-    "attrs": {
-      "conexion": "Inalámbrico"
-    }
-  },
-  {
-    "id": "teclado-gamer-mecanico-aula-f2088-air-gris-switch-rojo",
-    "nombre": "Teclado Gamer Mecánico AULA F2088 Air Gris Switch Rojo",
-    "origen": "TECLADO MECANICO AULA F2088AIR GREY WIRELESS FULL RAINBOW RGB SWITCH RED",
-    "marca": "AULA",
-    "categoria": "Periféricos",
-    "sub": "Teclados",
-    "precio": 67470,
-    "stock": "disponible",
-    "specs": [
-      "Formato full size retro (108 teclas)",
-      "Switch mecánico Red lineal",
-      "Conexión inalámbrica"
-    ],
-    "desc": "El AULA F2088 Air es un teclado mecánico de estilo retro tipo máquina de escribir, con teclas redondeadas y retroiluminación RGB full rainbow. En este colorway, gris con switch Red. Tiene perilla dedicada para volumen y modos de luz, además de reposamuñecas magnético extraíble.",
-    "ficha": [
-      [
-        "Tipo",
-        "Mecánico, estilo retro"
-      ],
-      [
-        "Teclas",
-        "108"
-      ],
-      [
-        "Switch",
-        "Mecánico Red (lineal)"
-      ],
-      [
-        "Iluminación",
-        "RGB Rainbow"
-      ],
-      [
-        "Conexión",
-        "Inalámbrico"
-      ],
-      [
-        "Reposamuñecas",
-        "Magnético, extraíble"
-      ],
-      [
-        "Peso",
-        "≈1,2 kg"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/teclado-gamer-mecanico-aula-f2088-air-gris-switch-rojo.webp",
     "attrs": {
       "conexion": "Inalámbrico"
     }
@@ -56741,7 +52623,7 @@
     "marca": "AULA",
     "categoria": "Periféricos",
     "sub": "Teclados",
-    "precio": 77063,
+    "precio": 67597,
     "stock": "disponible",
     "specs": [
       "Formato 60% con switches Hall Effect",
@@ -57105,7 +52987,7 @@
     "marca": "Redragon",
     "categoria": "Periféricos",
     "sub": "Teclados",
-    "precio": 86495,
+    "precio": 97014,
     "stock": "disponible",
     "specs": [
       "Formato full size (108 teclas)",
@@ -57511,7 +53393,7 @@
     "marca": "Redragon",
     "categoria": "Periféricos",
     "sub": "Teclados",
-    "precio": 99743,
+    "precio": 113677,
     "stock": "disponible",
     "specs": [
       "Formato 96% (mantiene pad numérico)",
@@ -58220,7 +54102,7 @@
     "marca": "Aula",
     "categoria": "Periféricos",
     "sub": "Teclados",
-    "precio": 111827,
+    "precio": 106536,
     "stock": "disponible",
     "specs": [
       "Formato 75% (80 teclas) con pantalla LCD y perilla",
@@ -58481,115 +54363,6 @@
     }
   },
   {
-    "id": "teclado-logitech-signature-slim-k950-inalambrico-blanco",
-    "nombre": "Teclado Logitech Signature Slim K950 Inalámbrico Blanco",
-    "origen": "Teclado Logitech Signature Slim K950 Inalámbrico Blanco",
-    "marca": "Logitech",
-    "categoria": "Periféricos",
-    "sub": "Teclados",
-    "precio": 116303,
-    "stock": "disponible",
-    "specs": [
-      "Perfil ultra delgado y teclas silenciosas",
-      "Conexión Bluetooth o receptor Logi Bolt 2.4 GHz",
-      "Hasta 3 años de batería con 2 pilas AAA"
-    ],
-    "desc": "El Logitech Signature Slim K950 es un teclado de perfil bajo y teclas silenciosas, pensado para oficina y uso diario prolongado. Se conecta por Bluetooth o con el receptor Logi Bolt de 2.4 GHz, e incluye una tecla dedicada para dictado por voz e IA. Sus pilas AAA rinden hasta 3 años de uso.",
-    "ficha": [
-      [
-        "Conexión",
-        "Bluetooth Low Energy o Logi Bolt 2.4 GHz"
-      ],
-      [
-        "Perfil",
-        "Ultra delgado, 21 mm"
-      ],
-      [
-        "Teclas",
-        "Silenciosas"
-      ],
-      [
-        "Batería",
-        "2 pilas AAA, hasta 3 años"
-      ],
-      [
-        "Teclado numérico",
-        "Sí"
-      ],
-      [
-        "Compatibilidad",
-        "Windows, macOS, Chrome OS, Linux"
-      ],
-      [
-        "Peso",
-        "≈450 g"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/teclado-logitech-signature-slim-k950-inalambrico-blanco.webp",
-    "attrs": {
-      "conexion": "Bluetooth"
-    },
-    "alias": [
-      "TECLADO WIRELESS LOGITECH K950 SIGNATURE SLIM WHITE 920-012593"
-    ]
-  },
-  {
-    "id": "teclado-gamer-mecanico-aula-f75-max-negro-y-naranja-switch-star-vector",
-    "nombre": "Teclado Gamer Mecánico Aula F75 Max Negro y Naranja Switch Star Vector",
-    "origen": "Teclado Gamer Aula F75 Max Rgb Sw Star Vector Negro Naranja",
-    "marca": "Aula",
-    "categoria": "Periféricos",
-    "sub": "Teclados",
-    "precio": 117611,
-    "stock": "disponible",
-    "specs": [
-      "Formato 75%, gasket mount con hot-swap",
-      "Tri-modo: USB-C, Bluetooth y 2.4 GHz",
-      "Batería de mayor capacidad (versión Max)"
-    ],
-    "desc": "El Aula F75 Max es la versión con batería ampliada de la línea F75, un teclado mecánico 75% con gasket mount y switches Star Vector pre-lubricados hot-swap. Mantiene la conectividad tri-modo entre cable USB-C, Bluetooth y 2.4 GHz, con perilla multifunción y keycaps PBT. En este colorway negro y naranja.",
-    "ficha": [
-      [
-        "Tipo",
-        "Mecánico, gasket mount"
-      ],
-      [
-        "Formato",
-        "75%"
-      ],
-      [
-        "Switch",
-        "Star Vector pre-lubricado, hot-swap 3/5 pines"
-      ],
-      [
-        "Conexión",
-        "USB-C / Bluetooth 5.0 / 2.4 GHz"
-      ],
-      [
-        "Batería",
-        "Ampliada (versión Max)"
-      ],
-      [
-        "Keycaps",
-        "PBT"
-      ],
-      [
-        "Amortiguación",
-        "5 capas"
-      ],
-      [
-        "Control",
-        "Perilla multifunción"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/teclado-gamer-mecanico-aula-f75-max-negro-y-naranja-switch-star-vector.webp",
-    "attrs": {
-      "conexion": "Cableado / Inalámbrico 2.4G / Bluetooth"
-    }
-  },
-  {
     "id": "teclado-logitech-signature-slim-k950-inalambrico-negro",
     "nombre": "Teclado Logitech Signature Slim K950 Inalámbrico Negro",
     "origen": "Teclado Logitech K950 Ergo Slim Negro",
@@ -58638,116 +54411,6 @@
     "imagen": "img/productos/teclado-logitech-signature-slim-k950-inalambrico-negro.webp",
     "attrs": {
       "conexion": "Bluetooth"
-    }
-  },
-  {
-    "id": "teclado-gamer-mecanico-aula-nova-75-negro-transparente-switch-star-vec",
-    "nombre": "Teclado Gamer Mecánico Aula Nova 75 Negro Transparente Switch Star Vector",
-    "origen": "TECLADO MECANICO AULA NOVA 75 BLACK TRANSPARENTE WIRELESS 75% RGB SWITCH STAR VE",
-    "marca": "Aula",
-    "categoria": "Periféricos",
-    "sub": "Teclados",
-    "precio": 120249,
-    "stock": "disponible",
-    "specs": [
-      "Formato 75% (80 teclas) con pantalla TFT y perilla",
-      "Tri-modo: Bluetooth 5.0, 2.4 GHz y USB-C",
-      "Gasket mount, hot-swap 3/5 pines"
-    ],
-    "desc": "El Aula Nova 75 es un teclado mecánico 75% con una pantalla TFT de 1,14″ y perilla multifunción, construido con placa de fibra de carbono/FR4 sobre una estructura gasket mount. Trae switches pre-lubricados hot-swap y conectividad tri-modo entre Bluetooth, 2.4 GHz y USB-C. En este colorway negro transparente.",
-    "ficha": [
-      [
-        "Tipo",
-        "Mecánico, gasket mount"
-      ],
-      [
-        "Teclas",
-        "80 (75%)"
-      ],
-      [
-        "Pantalla",
-        "TFT 1,14″"
-      ],
-      [
-        "Switch",
-        "Pre-lubricado, hot-swap 3/5 pines"
-      ],
-      [
-        "Conexión",
-        "USB-C / Bluetooth 5.0 / 2.4 GHz"
-      ],
-      [
-        "Batería",
-        "4000 mAh"
-      ],
-      [
-        "Keycaps",
-        "PBT"
-      ],
-      [
-        "Control",
-        "Perilla multifunción"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/teclado-gamer-mecanico-aula-nova-75-negro-transparente-switch-star-vec.webp",
-    "attrs": {
-      "conexion": "Cableado / Inalámbrico 2.4G / Bluetooth"
-    }
-  },
-  {
-    "id": "teclado-gamer-mecanico-aula-nova-75-gris-blanco-y-rojo-switch-star-vec",
-    "nombre": "Teclado Gamer Mecánico Aula Nova 75 Gris, Blanco y Rojo Switch Star Vector",
-    "origen": "TECLADO MECANICO AULA NOVA 75 GREY-WHITE-RED WIRELESS 75% RGB SWITCH STAR VECTOR",
-    "marca": "Aula",
-    "categoria": "Periféricos",
-    "sub": "Teclados",
-    "precio": 120249,
-    "stock": "disponible",
-    "specs": [
-      "Formato 75% (80 teclas) con pantalla TFT y perilla",
-      "Tri-modo: Bluetooth 5.0, 2.4 GHz y USB-C",
-      "Gasket mount, hot-swap 3/5 pines"
-    ],
-    "desc": "El Aula Nova 75 es un teclado mecánico 75% con una pantalla TFT de 1,14″ y perilla multifunción, construido con placa de fibra de carbono/FR4 sobre una estructura gasket mount. Trae switches pre-lubricados hot-swap y conectividad tri-modo entre Bluetooth, 2.4 GHz y USB-C. En este colorway gris, blanco y rojo.",
-    "ficha": [
-      [
-        "Tipo",
-        "Mecánico, gasket mount"
-      ],
-      [
-        "Teclas",
-        "80 (75%)"
-      ],
-      [
-        "Pantalla",
-        "TFT 1,14″"
-      ],
-      [
-        "Switch",
-        "Pre-lubricado, hot-swap 3/5 pines"
-      ],
-      [
-        "Conexión",
-        "USB-C / Bluetooth 5.0 / 2.4 GHz"
-      ],
-      [
-        "Batería",
-        "4000 mAh"
-      ],
-      [
-        "Keycaps",
-        "PBT"
-      ],
-      [
-        "Control",
-        "Perilla multifunción"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/teclado-gamer-mecanico-aula-nova-75-gris-blanco-y-rojo-switch-star-vec.webp",
-    "attrs": {
-      "conexion": "Cableado / Inalámbrico 2.4G / Bluetooth"
     }
   },
   {
@@ -59354,65 +55017,6 @@
     }
   },
   {
-    "id": "teclado-gamer-mecanico-ducky-one-3-mini-60-negro-switch-rojo",
-    "nombre": "Teclado Gamer Mecánico Ducky One 3 Mini 60 Negro Switch Rojo",
-    "origen": "Teclado Gamer Ducky One 3 Mini 60 Mecánico Negro Rgb Usb-c Sw Rojo",
-    "marca": "Ducky",
-    "categoria": "Periféricos",
-    "sub": "Teclados",
-    "precio": 173903,
-    "stock": "disponible",
-    "specs": [
-      "Formato 60% con Cherry MX Red hot-swap",
-      "Keycaps PBT doble inyección",
-      "RGB por tecla, color negro"
-    ],
-    "desc": "El Ducky One 3 Mini en color negro es un teclado mecánico compacto de formato 60%, con switches Cherry MX Red lineales en zócalos hot-swap Kailh, así que se pueden cambiar sin soldar. Usa la construcción Quack Mechanics de Ducky, con capas de silicona y espuma que mejoran el sonido, keycaps PBT de doble inyección y cable USB-C desmontable. Es una opción premium para quien busca un teclado chico, silencioso y rápido para jugar.",
-    "ficha": [
-      [
-        "Tipo",
-        "Mecánico 60%"
-      ],
-      [
-        "Switch",
-        "Cherry MX Red (lineal), hot-swap"
-      ],
-      [
-        "Zócalos",
-        "Kailh hot-swap"
-      ],
-      [
-        "Keycaps",
-        "PBT doble inyección"
-      ],
-      [
-        "Iluminación",
-        "RGB por tecla"
-      ],
-      [
-        "Conexión",
-        "USB-C con cable, desmontable"
-      ],
-      [
-        "Anti-ghosting",
-        "N-key rollover"
-      ],
-      [
-        "Amortiguación",
-        "Silicona + espuma (Quack Mechanics)"
-      ],
-      [
-        "Color",
-        "Negro"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/teclado-gamer-mecanico-ducky-one-3-mini-60-negro-switch-rojo.webp",
-    "attrs": {
-      "conexion": "Cableado"
-    }
-  },
-  {
     "id": "teclado-gamer-mecanico-logitech-g512-x-75-rgb-blanco",
     "nombre": "Teclado Gamer Mecánico Logitech G512 X 75 RGB Blanco",
     "origen": "Teclado Gamer Logitech G512 X 75 Mecánico Rgb Blanco",
@@ -59535,7 +55139,7 @@
     "marca": "Logitech",
     "categoria": "Periféricos",
     "sub": "Teclados",
-    "precio": 147935,
+    "precio": 124440,
     "stock": "disponible",
     "specs": [
       "Formato TKL de bajo perfil, inalámbrico Lightspeed",
@@ -59637,61 +55241,6 @@
     ],
     "destacado": false,
     "imagen": "img/productos/teclado-gamer-mecanico-ducky-one-2-pro-mini-60-negro-switch-rojo.webp",
-    "attrs": {
-      "conexion": "Cableado"
-    }
-  },
-  {
-    "id": "teclado-gamer-mecanico-ducky-one-3-tkl-80-negro-switch-rojo",
-    "nombre": "Teclado Gamer Mecánico Ducky One 3 TKL 80 Negro Switch Rojo",
-    "origen": "Teclado Gamer Ducky One 3 Tkl 80 Mecánico Negro Rgb Usb-c Sw Rojo",
-    "marca": "Ducky",
-    "categoria": "Periféricos",
-    "sub": "Teclados",
-    "precio": 152615,
-    "stock": "disponible",
-    "specs": [
-      "Formato TKL con Cherry MX Red hot-swap",
-      "Sockets Kailh hot-swap de 5 pines",
-      "Keycaps PBT doble inyección con Quack Mechanics"
-    ],
-    "desc": "El Ducky One 3 TKL es un teclado mecánico tenkeyless con switches Cherry MX Red lineales hot-swap y cable USB-C desmontable. Incorpora la filosofía Quack Mechanics de Ducky, con espuma de silicona bajo la placa y en el gabinete para un sonido más profundo. Es una opción de alta calidad para quienes buscan un mecánico premium sin bloque numérico.",
-    "ficha": [
-      [
-        "Tipo",
-        "Mecánico TKL"
-      ],
-      [
-        "Switch",
-        "Cherry MX Red, hot-swap"
-      ],
-      [
-        "Conexión",
-        "USB-C con cable, desmontable"
-      ],
-      [
-        "Keycaps",
-        "PBT doble inyección"
-      ],
-      [
-        "Anti-ghosting",
-        "N-key rollover"
-      ],
-      [
-        "Amortiguación",
-        "Placa de silicona + espuma EVA"
-      ],
-      [
-        "Color",
-        "Negro"
-      ],
-      [
-        "RGB",
-        "Sí, per-key"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/teclado-gamer-mecanico-ducky-one-3-tkl-80-negro-switch-rojo.webp",
     "attrs": {
       "conexion": "Cableado"
     }
@@ -59813,7 +55362,7 @@
     "marca": "HyperX",
     "categoria": "Periféricos",
     "sub": "Teclados",
-    "precio": 156743,
+    "precio": 279916,
     "stock": "disponible",
     "specs": [
       "Formato 75% con switches HyperX hot-swap",
@@ -60035,7 +55584,7 @@
     "marca": "Ducky",
     "categoria": "Periféricos",
     "sub": "Teclados",
-    "precio": 171562,
+    "precio": 177008,
     "stock": "disponible",
     "specs": [
       "Formato 65% (SF) con Cherry MX Speed Silver",
@@ -60310,7 +55859,7 @@
     "marca": "Logitech",
     "categoria": "Periféricos",
     "sub": "Teclados",
-    "precio": 180311,
+    "precio": 193602,
     "stock": "disponible",
     "specs": [
       "Formato compacto sin bloque numérico",
@@ -60684,7 +56233,7 @@
     "marca": "Razer",
     "categoria": "Periféricos",
     "sub": "Teclados",
-    "precio": 203579,
+    "precio": 328117,
     "stock": "disponible",
     "specs": [
       "Formato 75% con switches mecánicos Razer",
@@ -61170,61 +56719,6 @@
     ],
     "destacado": false,
     "imagen": "img/productos/teclado-gamer-mecanico-ducky-one-3-blanco-switch-rojo.webp",
-    "attrs": {
-      "conexion": "Cableado"
-    }
-  },
-  {
-    "id": "teclado-gamer-magnetico-aula-ag60-pro-rojo-y-blanco",
-    "nombre": "Teclado Gamer Magnético Aula AG60 Pro Rojo y Blanco",
-    "origen": "Teclado Gamer Aula AG60 Pro Rojo Case Rojo y Blanco Dual",
-    "marca": "Aula",
-    "categoria": "Periféricos",
-    "sub": "Teclados",
-    "precio": 250523,
-    "stock": "disponible",
-    "specs": [
-      "Formato 60% con chasis CNC de aluminio",
-      "Switches magnéticos Hall Effect, actuación desde 0,02 mm",
-      "Polling rate de 8000 Hz, doble motor de tacto"
-    ],
-    "desc": "El Aula AG60 Pro es un teclado gamer compacto de formato 60% con chasis de aluminio mecanizado en CNC y switches magnéticos Hall Effect de alta precisión. Permite ajustar el punto de actuación desde 0,02 mm y alcanza un polling rate de 8000 Hz, con tecnología de doble motor para alternar entre tacto suave y firme. En este colorway rojo con detalles blancos.",
-    "ficha": [
-      [
-        "Tipo",
-        "Magnético (Hall Effect)"
-      ],
-      [
-        "Formato",
-        "60%"
-      ],
-      [
-        "Chasis",
-        "Aluminio CNC"
-      ],
-      [
-        "Actuación",
-        "Ajustable desde 0,02 mm"
-      ],
-      [
-        "Polling rate",
-        "8000 Hz"
-      ],
-      [
-        "Conexión",
-        "USB con cable"
-      ],
-      [
-        "Iluminación",
-        "RGB, 2 LEDs por tecla"
-      ],
-      [
-        "Amortiguación",
-        "5 capas"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/teclado-gamer-magnetico-aula-ag60-pro-rojo-y-blanco.webp",
     "attrs": {
       "conexion": "Cableado"
     }
@@ -61777,7 +57271,7 @@
     "marca": "Logitech",
     "categoria": "Periféricos",
     "sub": "Teclados",
-    "precio": 276708,
+    "precio": 267904,
     "stock": "disponible",
     "specs": [
       "Formato TKL compacto con switches mecánicos táctiles",
@@ -61890,7 +57384,7 @@
     "marca": "Aula",
     "categoria": "Periféricos",
     "sub": "Teclados",
-    "precio": 313254,
+    "precio": 323127,
     "stock": "disponible",
     "specs": [
       "Formato 98% con pantalla táctil IPS",
@@ -62379,61 +57873,6 @@
     "imagen": "img/productos/teclado-gamer-mecanico-logitech-pro-x-tkl-lightspeed-blanco-amr.webp",
     "attrs": {
       "conexion": "Inalámbrico"
-    }
-  },
-  {
-    "id": "teclado-gamer-razer-huntsman-v3-pro-tkl-ingles",
-    "nombre": "Teclado Gamer Razer Huntsman V3 Pro TKL Inglés",
-    "origen": "TECLADO GAMER RAZER HUNTSMAN V3 PRO TKL INGLES RZ03-04980200-R3U1",
-    "marca": "Razer",
-    "categoria": "Periféricos",
-    "sub": "Teclados",
-    "precio": 389095,
-    "stock": "disponible",
-    "specs": [
-      "Formato TKL con switches ópticos analógicos Razer",
-      "Actuación ajustable y Rapid Trigger",
-      "Polling rate de 8000 Hz, chasis de aluminio"
-    ],
-    "desc": "El Razer Huntsman V3 Pro TKL es un teclado gamer de alta gama en formato tenkeyless, con switches ópticos analógicos que permiten ajustar el punto de actuación y activar Rapid Trigger para una respuesta ultra rápida. Tiene chasis de aluminio, polling rate de hasta 8000 Hz y una pequeña pantalla de estado. Es una de las opciones más avanzadas de Razer para esports.",
-    "ficha": [
-      [
-        "Tipo",
-        "Óptico-mecánico analógico, TKL"
-      ],
-      [
-        "Switch",
-        "Razer Optical Gen-4 Analógico"
-      ],
-      [
-        "Actuación",
-        "Ajustable 0,1–4,0 mm, Rapid Trigger"
-      ],
-      [
-        "Polling rate",
-        "8000 Hz"
-      ],
-      [
-        "Conexión",
-        "USB con cable"
-      ],
-      [
-        "Chasis",
-        "Aluminio"
-      ],
-      [
-        "Layout",
-        "Inglés"
-      ],
-      [
-        "Software",
-        "Razer Synapse"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/teclado-gamer-razer-huntsman-v3-pro-tkl-ingles.webp",
-    "attrs": {
-      "conexion": "Cableado"
     }
   },
   {
@@ -63360,7 +58799,7 @@
     "marca": "Logitech",
     "categoria": "Periféricos",
     "sub": "Auriculares y micrófonos",
-    "precio": 59867,
+    "precio": 65923,
     "stock": "disponible",
     "specs": [
       "Conexión USB",
@@ -63757,7 +59196,7 @@
     "marca": "Redragon",
     "categoria": "Periféricos",
     "sub": "Auriculares y micrófonos",
-    "precio": 71471,
+    "precio": 85638,
     "stock": "disponible",
     "specs": [
       "Sonido 7.1 virtual",
@@ -64163,7 +59602,7 @@
     "marca": "Redragon",
     "categoria": "Periféricos",
     "sub": "Auriculares y micrófonos",
-    "precio": 88488,
+    "precio": 80709,
     "stock": "disponible",
     "specs": [
       "Inalámbrico 2.4GHz + Bluetooth",
@@ -64520,118 +59959,6 @@
     "attrs": {}
   },
   {
-    "id": "auricular-gamer-razer-blackshark-v2-x",
-    "nombre": "Auricular Gamer Razer BlackShark V2 X",
-    "origen": "AURICULAR GAMER RAZER BLACKSHARK V2 X WIRED RZ04-03240100-R3U1",
-    "marca": "Razer",
-    "categoria": "Periféricos",
-    "sub": "Auriculares y micrófonos",
-    "precio": 109524,
-    "stock": "disponible",
-    "specs": [
-      "Drivers de 50mm",
-      "Sonido envolvente 7.1",
-      "Micrófono cardioide desmontable"
-    ],
-    "desc": "Auricular gamer con cable de Razer, con drivers de 50mm y sonido envolvente 7.1, pensado para esports por su liviano de 240g. Compatible con PC, PS4/PS5, Switch y Xbox.",
-    "ficha": [
-      [
-        "Conexión",
-        "3.5mm"
-      ],
-      [
-        "Tipo",
-        "Over-ear cerrado"
-      ],
-      [
-        "Driver",
-        "50mm"
-      ],
-      [
-        "Sonido",
-        "7.1 envolvente (vía software en PC)"
-      ],
-      [
-        "Micrófono",
-        "Cardioide, desmontable"
-      ],
-      [
-        "Peso",
-        "~240 g"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/auricular-gamer-razer-blackshark-v2-x.webp",
-    "attrs": {}
-  },
-  {
-    "id": "auriculares-gamer-razer-blackshark-v2-x-for-playstation-negro",
-    "nombre": "Auricular Gamer Razer BlackShark V2 X for PlayStation Negro",
-    "origen": "AURICULAR GAMER RAZER BLACKSHARK V2 X PC/PS5/SWITCH/XBOX RZ04-03241000-R3UA",
-    "marca": "Razer",
-    "categoria": "Periféricos",
-    "sub": "Auriculares y micrófonos",
-    "precio": 141004,
-    "stock": "disponible",
-    "specs": [
-      "Licencia oficial PlayStation",
-      "Drivers TriForce de 50 mm",
-      "Micrófono cardioide HyperClear"
-    ],
-    "desc": "Versión con licencia oficial de PlayStation de los Razer BlackShark V2 X, auriculares gamer con cable pensados para esports. Tienen drivers TriForce de 50 mm, micrófono cardioide HyperClear flexible y copas cerradas con almohadillas de espuma viscoelástica que aíslan bien el ruido. Pesan unos 240 g y, por su conector de 3,5 mm, también funcionan en PC, Xbox, Switch y celulares.",
-    "ficha": [
-      [
-        "Conexión",
-        "3,5 mm con cable"
-      ],
-      [
-        "Tipo",
-        "Over-ear cerrado"
-      ],
-      [
-        "Drivers",
-        "Razer TriForce 50 mm"
-      ],
-      [
-        "Respuesta en frecuencia",
-        "12 Hz - 28 kHz"
-      ],
-      [
-        "Micrófono",
-        "Cardioide HyperClear, flexible"
-      ],
-      [
-        "Controles",
-        "Rueda de volumen en el auricular"
-      ],
-      [
-        "Peso",
-        "≈240 g"
-      ],
-      [
-        "Cable",
-        "1,3 m"
-      ],
-      [
-        "Compatibilidad",
-        "PS5, PS4, PC, Xbox, Switch, móviles"
-      ],
-      [
-        "Color",
-        "Negro"
-      ],
-      [
-        "Part number",
-        "RZ04-03241000-R3UA"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/auriculares-gamer-razer-blackshark-v2-x-for-playstation-negro.webp",
-    "attrs": {
-      "conexion": "Cableado"
-    }
-  },
-  {
     "id": "auricular-gamer-logitech-g335-blanco",
     "nombre": "Auricular Gamer Logitech G335 Blanco",
     "origen": "Auricular Gamer Logitech G335 Blanco",
@@ -64682,7 +60009,7 @@
     "marca": "Razer",
     "categoria": "Periféricos",
     "sub": "Auriculares y micrófonos",
-    "precio": 111411,
+    "precio": 111097,
     "stock": "disponible",
     "specs": [
       "Drivers de 50mm",
@@ -64723,7 +60050,7 @@
     "marca": "HyperX",
     "categoria": "Periféricos",
     "sub": "Auriculares y micrófonos",
-    "precio": 118864,
+    "precio": 116546,
     "stock": "disponible",
     "specs": [
       "Drivers de 50mm",
@@ -64845,7 +60172,7 @@
     "marca": "Aula",
     "categoria": "Periféricos",
     "sub": "Auriculares y micrófonos",
-    "precio": 122282,
+    "precio": 118449,
     "stock": "disponible",
     "specs": [
       "Inalámbrico USB 2.4GHz",
@@ -65310,43 +60637,6 @@
     "attrs": {}
   },
   {
-    "id": "auricular-inalambrico-cooler-master-ch351-carbon",
-    "nombre": "Auricular Inalámbrico Cooler Master CH351 Carbon",
-    "origen": "AURICULAR WIRELESS COOLERMASTER CH351 CARBON",
-    "marca": "Cooler Master",
-    "categoria": "Periféricos",
-    "sub": "Auriculares y micrófonos",
-    "precio": 173482,
-    "stock": "disponible",
-    "specs": [
-      "Inalámbrico 2.4GHz",
-      "Micrófono desmontable",
-      "Batería de larga duración"
-    ],
-    "desc": "Auricular gamer inalámbrico de Cooler Master, con conexión 2.4GHz, micrófono desmontable y buena autonomía. Pensado para jugar sin cables en PC.",
-    "ficha": [
-      [
-        "Conexión",
-        "Inalámbrico 2.4GHz"
-      ],
-      [
-        "Tipo",
-        "Over-ear cerrado"
-      ],
-      [
-        "Micrófono",
-        "Desmontable"
-      ],
-      [
-        "Color",
-        "Carbon (negro)"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/auricular-inalambrico-cooler-master-ch351-carbon.webp",
-    "attrs": {}
-  },
-  {
     "id": "auricular-corsair-hs65-surround-7-1-white",
     "nombre": "Auricular Corsair HS65 Surround 7.1 White",
     "origen": "AURICULAR C/MICROFONO CORSAIR HS65 SURROUND 7.1 WHITE CA-9011271-NA",
@@ -65475,7 +60765,7 @@
     "marca": "Logitech",
     "categoria": "Periféricos",
     "sub": "Auriculares y micrófonos",
-    "precio": 208355,
+    "precio": 223673,
     "stock": "disponible",
     "specs": [
       "Inalámbrico Lightspeed",
@@ -65595,43 +60885,6 @@
     "attrs": {}
   },
   {
-    "id": "auricular-jbl-quantum-360-wireless-bluetooth-negro",
-    "nombre": "Auricular JBL Quantum 360 Wireless + Bluetooth Negro",
-    "origen": "AURICULAR GAMER C/MIC JBL QUANTUM 360 WIRELESS + BLUETOOTH NEGRO",
-    "marca": "JBL",
-    "categoria": "Periféricos",
-    "sub": "Auriculares y micrófonos",
-    "precio": 236945,
-    "stock": "disponible",
-    "specs": [
-      "Conexión dual 2.4GHz + Bluetooth",
-      "Micrófono con reducción de ruido",
-      "Diseño liviano"
-    ],
-    "desc": "Auricular gamer inalámbrico de JBL con conexión dual 2.4GHz y Bluetooth, permitiendo enlazar juego y llamadas al mismo tiempo, en color negro.",
-    "ficha": [
-      [
-        "Conexión",
-        "2.4GHz + Bluetooth"
-      ],
-      [
-        "Tipo",
-        "Over-ear cerrado"
-      ],
-      [
-        "Micrófono",
-        "Con reducción de ruido"
-      ],
-      [
-        "Color",
-        "Negro"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/auricular-jbl-quantum-360-wireless-bluetooth-negro.webp",
-    "attrs": {}
-  },
-  {
     "id": "auricular-gamer-logitech-g325-inalambrico",
     "nombre": "Auricular Gamer Logitech G325 Inalámbrico",
     "origen": "AURICULAR WIRELESS C/MIC LOGITECH G325 LIGHTSPEED 981-001523",
@@ -65744,47 +60997,6 @@
     ],
     "destacado": false,
     "imagen": "img/productos/auricular-inalambrico-jbl-quantum-520-black.webp",
-    "attrs": {}
-  },
-  {
-    "id": "auricular-logitech-zone-vibe-100-negro",
-    "nombre": "Auricular Logitech Zone Vibe 100 Negro",
-    "origen": "Auricular Chat Logitech Zone Vibe 100 Negro",
-    "marca": "Logitech",
-    "categoria": "Periféricos",
-    "sub": "Auriculares y micrófonos",
-    "precio": 253787,
-    "stock": "disponible",
-    "specs": [
-      "Bluetooth",
-      "Micrófono con reducción de ruido",
-      "Hasta 20 h de batería"
-    ],
-    "desc": "Auricular inalámbrico Bluetooth de Logitech pensado para trabajo híbrido y videollamadas, con micrófono con reducción de ruido y buena autonomía, en color negro.",
-    "ficha": [
-      [
-        "Conexión",
-        "Bluetooth"
-      ],
-      [
-        "Tipo",
-        "Over-ear"
-      ],
-      [
-        "Micrófono",
-        "Con reducción de ruido"
-      ],
-      [
-        "Batería",
-        "Hasta ~20 h"
-      ],
-      [
-        "Color",
-        "Negro"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/auricular-logitech-zone-vibe-100-negro.webp",
     "attrs": {}
   },
   {
@@ -65912,43 +61124,6 @@
     "attrs": {
       "conexion": "Inalámbrico"
     }
-  },
-  {
-    "id": "auricular-logitech-zone-vibe-100-rose",
-    "nombre": "Auricular Logitech Zone Vibe 100 Rose",
-    "origen": "AURICULAR C/MICROFONO WIRELESS LOGITECH ZONE VIBE 100 ROSE 981-001223",
-    "marca": "Logitech",
-    "categoria": "Periféricos",
-    "sub": "Auriculares y micrófonos",
-    "precio": 272868,
-    "stock": "disponible",
-    "specs": [
-      "Bluetooth",
-      "Micrófono con reducción de ruido",
-      "Hasta 20 h de batería"
-    ],
-    "desc": "Auricular inalámbrico Bluetooth de Logitech pensado para trabajo híbrido y videollamadas, con micrófono con reducción de ruido y buena autonomía, en color rosa.",
-    "ficha": [
-      [
-        "Conexión",
-        "Bluetooth"
-      ],
-      [
-        "Tipo",
-        "Over-ear"
-      ],
-      [
-        "Micrófono",
-        "Con reducción de ruido"
-      ],
-      [
-        "Color",
-        "Rosa"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/auricular-logitech-zone-vibe-100-rose.webp",
-    "attrs": {}
   },
   {
     "id": "auricular-logitech-zone-vibe-100-white",
@@ -66158,7 +61333,7 @@
     "marca": "Logitech",
     "categoria": "Periféricos",
     "sub": "Auriculares y micrófonos",
-    "precio": 335999,
+    "precio": 354566,
     "stock": "disponible",
     "specs": [
       "Inalámbrico Lightspeed",
@@ -66372,7 +61547,7 @@
     "marca": "Logitech",
     "categoria": "Periféricos",
     "sub": "Auriculares y micrófonos",
-    "precio": 366083,
+    "precio": 471484,
     "stock": "disponible",
     "specs": [
       "Inalámbrico Lightspeed",
@@ -66502,47 +61677,6 @@
     ]
   },
   {
-    "id": "auricular-razer-blackshark-v3-black",
-    "nombre": "Auricular Razer BlackShark V3 Black",
-    "origen": "AURICULAR WIRELESS RAZER BLACKSHARK V3 BLACK RZ04-05410100-R3U1",
-    "marca": "Razer",
-    "categoria": "Periféricos",
-    "sub": "Auriculares y micrófonos",
-    "precio": 404410,
-    "stock": "disponible",
-    "specs": [
-      "Drivers de 50mm Bio-Cellulose",
-      "Sonido THX Spatial Audio",
-      "Micrófono desmontable"
-    ],
-    "desc": "Auricular gamer con cable de Razer, con drivers Bio-Cellulose de 50mm y sonido espacial THX, micrófono desmontable, en color negro.",
-    "ficha": [
-      [
-        "Conexión",
-        "3.5mm / USB"
-      ],
-      [
-        "Tipo",
-        "Over-ear cerrado"
-      ],
-      [
-        "Driver",
-        "50mm Bio-Cellulose"
-      ],
-      [
-        "Micrófono",
-        "Desmontable"
-      ],
-      [
-        "Color",
-        "Negro"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/auricular-razer-blackshark-v3-black.webp",
-    "attrs": {}
-  },
-  {
     "id": "auricular-inalambrico-razer-blackshark-v2-pro-playstation-blanco",
     "nombre": "Auricular Inalámbrico Razer BlackShark V2 Pro PlayStation Blanco",
     "origen": "Auricular Inalámbrico Gamer Razer Blackshark V2 Pro PlayStation Blanco",
@@ -66632,50 +61766,6 @@
     ]
   },
   {
-    "id": "auricular-inalambrico-logitech-zone-wireless-2-negro",
-    "nombre": "Auricular Inalámbrico Logitech Zone Wireless 2 Negro",
-    "origen": "Auricular Inalámbrico Logitech Zone 2 Es Negro",
-    "marca": "Logitech",
-    "categoria": "Periféricos",
-    "sub": "Auriculares y micrófonos",
-    "precio": 428219,
-    "stock": "disponible",
-    "specs": [
-      "Bluetooth + dongle USB",
-      "Certificado para videollamadas",
-      "Micrófono con reducción de ruido"
-    ],
-    "desc": "Auricular inalámbrico premium de Logitech pensado para trabajo híbrido, con Bluetooth y micrófono con reducción de ruido, en color negro.",
-    "ficha": [
-      [
-        "Conexión",
-        "Bluetooth + dongle USB"
-      ],
-      [
-        "Tipo",
-        "Over-ear"
-      ],
-      [
-        "Micrófono",
-        "Con reducción de ruido"
-      ],
-      [
-        "Color",
-        "Negro"
-      ],
-      [
-        "Uso recomendado",
-        "Oficina / videollamadas"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/auricular-inalambrico-logitech-zone-wireless-2-negro.webp",
-    "attrs": {},
-    "alias": [
-      "AURICULAR C/MICROFONO LOGITECH ZONE WIRELESS 2 BLACK 981-001504"
-    ]
-  },
-  {
     "id": "auricular-inalambrico-logitech-zone-wireless-2-rosa",
     "nombre": "Auricular Inalámbrico Logitech Zone Wireless 2 Rosa",
     "origen": "Auricular Inalámbrico Logitech Zone 2 Es Rosa",
@@ -66720,50 +61810,6 @@
     ]
   },
   {
-    "id": "auricular-gamer-razer-blackshark-v2-pro-negro-inalambrico",
-    "nombre": "Auricular Gamer Razer BlackShark V2 Pro Negro Inalámbrico",
-    "origen": "Auricular Gamer Razer Blackshark V2 Pro Negro Inalámbrico",
-    "marca": "Razer",
-    "categoria": "Periféricos",
-    "sub": "Auriculares y micrófonos",
-    "precio": 453959,
-    "stock": "disponible",
-    "specs": [
-      "Inalámbrico 2.4GHz",
-      "Drivers de 50mm",
-      "Micrófono desmontable"
-    ],
-    "desc": "Auricular gamer inalámbrico de Razer con drivers de 50mm y micrófono desmontable, en color negro. Pensado para jugar sin cables con baja latencia.",
-    "ficha": [
-      [
-        "Conexión",
-        "Inalámbrico 2.4GHz"
-      ],
-      [
-        "Tipo",
-        "Over-ear cerrado"
-      ],
-      [
-        "Driver",
-        "50mm"
-      ],
-      [
-        "Micrófono",
-        "Desmontable"
-      ],
-      [
-        "Color",
-        "Negro"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/auricular-gamer-razer-blackshark-v2-pro-negro-inalambrico.webp",
-    "attrs": {},
-    "alias": [
-      "AURICULAR C/MIC WIRELESS RAZER BLACKSHARK V2 PRO RZ04-04530100-R3U1"
-    ]
-  },
-  {
     "id": "auricular-inalambrico-razer-blackshark-v2-pro-white",
     "nombre": "Auricular Inalámbrico Razer BlackShark V2 Pro White",
     "origen": "AURICULAR WIRELESS C/MICROFONO RAZER BLACKSHARK V2 PRO WHITE RZ04-04530200-R3U1",
@@ -66802,51 +61848,6 @@
     ],
     "destacado": false,
     "imagen": "img/productos/auricular-inalambrico-razer-blackshark-v2-pro-white.webp",
-    "attrs": {}
-  },
-  {
-    "id": "auricular-gamer-logitech-g-pro-x2-lightspeed-rosa",
-    "nombre": "Auricular Gamer Logitech G Pro X2 Lightspeed Rosa",
-    "origen": "Auricular Gamer Logitech G Pro X2 Lightspeed Rosa",
-    "marca": "Logitech",
-    "categoria": "Periféricos",
-    "sub": "Auriculares y micrófonos",
-    "precio": 580787,
-    "stock": "disponible",
-    "specs": [
-      "Inalámbrico Lightspeed",
-      "Drivers Graphene de 50mm",
-      "Micrófono desmontable con Blue VO!CE"
-    ],
-    "desc": "Auricular gamer inalámbrico de alta gama de Logitech G, con drivers de grafeno de 50mm y micrófono desmontable con tecnología Blue VO!CE, en color rosa.",
-    "ficha": [
-      [
-        "Conexión",
-        "Inalámbrico Lightspeed 2.4GHz"
-      ],
-      [
-        "Tipo",
-        "Over-ear cerrado"
-      ],
-      [
-        "Driver",
-        "Grafeno 50mm"
-      ],
-      [
-        "Micrófono",
-        "Desmontable, Blue VO!CE"
-      ],
-      [
-        "Batería",
-        "Hasta ~50 h"
-      ],
-      [
-        "Color",
-        "Rosa"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/auricular-gamer-logitech-g-pro-x2-lightspeed-rosa.webp",
     "attrs": {}
   },
   {
@@ -67212,51 +62213,6 @@
     "attrs": {}
   },
   {
-    "id": "auricular-logitech-astro-a50-x-lightspeed-con-base-black",
-    "nombre": "Auricular Logitech Astro A50 X Lightspeed con Base Black",
-    "origen": "AURICULAR WIRELESS LOGITECH ASTRO A50 GEN5 LIGHTSPEED C/BASE BLACK 939-002217",
-    "marca": "Logitech",
-    "categoria": "Periféricos",
-    "sub": "Auriculares y micrófonos",
-    "precio": 886476,
-    "stock": "disponible",
-    "specs": [
-      "Inalámbrico Lightspeed",
-      "Incluye base de carga",
-      "Multiplataforma PC/PS5/Xbox"
-    ],
-    "desc": "Auricular gamer inalámbrico premium de Astro (Logitech), con base de carga incluida y conexión Lightspeed multiplataforma para PC, PS5 y Xbox, en color negro.",
-    "ficha": [
-      [
-        "Conexión",
-        "Inalámbrico Lightspeed 2.4GHz"
-      ],
-      [
-        "Tipo",
-        "Over-ear cerrado"
-      ],
-      [
-        "Base de carga",
-        "Incluida"
-      ],
-      [
-        "Micrófono",
-        "Desmontable"
-      ],
-      [
-        "Compatibilidad",
-        "PC, PS5, Xbox"
-      ],
-      [
-        "Color",
-        "Negro"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/auricular-logitech-astro-a50-x-lightspeed-con-base-black.webp",
-    "attrs": {}
-  },
-  {
     "id": "auricular-corsair-virtuoso-max-wireless-carbon",
     "nombre": "Auricular Corsair Virtuoso Max Wireless Carbon",
     "origen": "AURICULAR CORSAIR VIRTUOSO MAX WIRELESS CARBON",
@@ -67410,43 +62366,6 @@
     ],
     "destacado": false,
     "imagen": "img/productos/microfono-redragon-gm300-blazar-streaming.webp",
-    "attrs": {}
-  },
-  {
-    "id": "microfono-razer-seiren-v3-mini-rosa",
-    "nombre": "Micrófono Razer Seiren V3 Mini Rosa",
-    "origen": "Micrófono Razer Seiren V3 Mini Ultra Compact Usb Streaming Rosa",
-    "marca": "Razer",
-    "categoria": "Periféricos",
-    "sub": "Auriculares y micrófonos",
-    "precio": 128747,
-    "stock": "disponible",
-    "specs": [
-      "Micrófono de condensador USB compacto",
-      "Ultra compacto",
-      "Ideal para streaming"
-    ],
-    "desc": "Micrófono USB de condensador ultra compacto de Razer, pensado para streaming y videollamadas en escritorios con poco espacio, en color rosa.",
-    "ficha": [
-      [
-        "Conexión",
-        "USB-C"
-      ],
-      [
-        "Tipo",
-        "Condensador"
-      ],
-      [
-        "Diseño",
-        "Ultra compacto"
-      ],
-      [
-        "Color",
-        "Rosa"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/microfono-razer-seiren-v3-mini-rosa.webp",
     "attrs": {}
   },
   {
@@ -67674,7 +62593,7 @@
     "marca": "HyperX",
     "categoria": "Periféricos",
     "sub": "Auriculares y micrófonos",
-    "precio": 251159,
+    "precio": 244903,
     "stock": "disponible",
     "specs": [
       "Micrófono de condensador USB",
@@ -67718,7 +62637,7 @@
     "marca": "Razer",
     "categoria": "Periféricos",
     "sub": "Auriculares y micrófonos",
-    "precio": 253523,
+    "precio": 276656,
     "stock": "disponible",
     "specs": [
       "Micrófono de condensador USB",
@@ -67758,7 +62677,7 @@
     "marca": "Logitech",
     "categoria": "Periféricos",
     "sub": "Auriculares y micrófonos",
-    "precio": 254579,
+    "precio": 320360,
     "stock": "disponible",
     "specs": [
       "Micrófono de condensador USB",
@@ -68026,7 +62945,7 @@
     "marca": "Redragon",
     "categoria": "Periféricos",
     "sub": "Mousepads",
-    "precio": 7427,
+    "precio": 9755,
     "stock": "disponible",
     "specs": [
       "Tamaño mediano",
@@ -68059,7 +62978,7 @@
     "marca": "Raptor",
     "categoria": "Periféricos",
     "sub": "Mousepads",
-    "precio": 7935,
+    "precio": 8487,
     "stock": "disponible",
     "specs": [
       "Tamaño M: 450x400x3mm",
@@ -68194,47 +63113,6 @@
     ],
     "destacado": false,
     "imagen": "img/productos/mousepad-logitech-200x230mm-blue-gray.webp",
-    "attrs": {}
-  },
-  {
-    "id": "mousepad-raptor-ultra-glide-rgb-antideslizante-xl-900x400x3mm",
-    "nombre": "Mousepad Raptor Ultra Glide RGB Antideslizante XL 900x400x3mm",
-    "origen": "MOUSEPAD GAMER RAPTOR ULTRA GLIDE RGB ANTIDESLIZANTE IMPERMEABLE XL 900X400X3MM",
-    "marca": "Raptor",
-    "categoria": "Periféricos",
-    "sub": "Mousepads",
-    "precio": 19579,
-    "stock": "disponible",
-    "specs": [
-      "Tamaño XL: 900x400x3mm",
-      "Iluminación RGB",
-      "Impermeable"
-    ],
-    "desc": "Mousepad gamer de tela de Raptor, tamaño extra grande, con iluminación RGB en los bordes, base antideslizante y tratamiento impermeable.",
-    "ficha": [
-      [
-        "Tamaño",
-        "900 x 400 x 3 mm (XL)"
-      ],
-      [
-        "Superficie",
-        "Tela"
-      ],
-      [
-        "Iluminación",
-        "RGB"
-      ],
-      [
-        "Base",
-        "Antideslizante"
-      ],
-      [
-        "Resistencia al agua",
-        "Sí"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/mousepad-raptor-ultra-glide-rgb-antideslizante-xl-900x400x3mm.webp",
     "attrs": {}
   },
   {
@@ -68522,43 +63400,6 @@
     "attrs": {}
   },
   {
-    "id": "mousepad-razer-gigantus-v2-large",
-    "nombre": "Mousepad Razer Gigantus V2 Large",
-    "origen": "MOUSEPAD RAZER GIGANTUS V2 LARGE RZ02-03330300-R3U1",
-    "marca": "Razer",
-    "categoria": "Periféricos",
-    "sub": "Mousepads",
-    "precio": 37600,
-    "stock": "disponible",
-    "specs": [
-      "Tamaño grande",
-      "Superficie de tela optimizada",
-      "Base de goma antideslizante"
-    ],
-    "desc": "Mousepad gamer de tela de Razer, tamaño grande, con base de goma antideslizante y bordes cosidos para mayor durabilidad.",
-    "ficha": [
-      [
-        "Superficie",
-        "Tela"
-      ],
-      [
-        "Base",
-        "Antideslizante"
-      ],
-      [
-        "Bordes",
-        "Cosidos"
-      ],
-      [
-        "Tamaño",
-        "Grande"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/mousepad-razer-gigantus-v2-large.webp",
-    "attrs": {}
-  },
-  {
     "id": "mousepad-logitech-xl-grey-300x700mm-deskpad",
     "nombre": "Mousepad Logitech XL Grey 300x700mm Deskpad",
     "origen": "MOUSEPAD LOGITECH XL GREY 300X700MM DESKPAD 956-000047",
@@ -68594,46 +63435,6 @@
     "destacado": false,
     "imagen": "img/productos/mousepad-logitech-xl-grey-300x700mm-deskpad.webp",
     "attrs": {}
-  },
-  {
-    "id": "pad-mouse-logitech-extra-largo-lila",
-    "nombre": "Pad Mouse Logitech Extra Largo Lila",
-    "origen": "Pad Mouse Logitech Extra Largo Lila",
-    "marca": "Logitech",
-    "categoria": "Periféricos",
-    "sub": "Mousepads",
-    "precio": 45491,
-    "stock": "disponible",
-    "specs": [
-      "Tamaño extra largo (deskpad)",
-      "Superficie de tela",
-      "Base antideslizante"
-    ],
-    "desc": "Mousepad de tela de Logitech, tamaño extra largo tipo deskpad, con base antideslizante, en color lila.",
-    "ficha": [
-      [
-        "Tamaño",
-        "Extra largo (deskpad)"
-      ],
-      [
-        "Superficie",
-        "Tela"
-      ],
-      [
-        "Base",
-        "Antideslizante"
-      ],
-      [
-        "Color",
-        "Lila"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/pad-mouse-logitech-extra-largo-lila.webp",
-    "attrs": {},
-    "alias": [
-      "MOUSEPAD LOGITECH DESKPAD XL LILA 956-000148"
-    ]
   },
   {
     "id": "mousepad-logitech-300x700mm-deskpad-xl-rose",
@@ -68706,43 +63507,6 @@
     "attrs": {}
   },
   {
-    "id": "mousepad-razer-gigantus-v2-medium-hello-kitty-edition",
-    "nombre": "Mousepad Razer Gigantus V2 Medium Hello Kitty Edition",
-    "origen": "MOUSEPAD RAZER GIGANTUS V2 MEDIUM HELLO KITTY EDITION RZ02-03333400-R3M1",
-    "marca": "Razer",
-    "categoria": "Periféricos",
-    "sub": "Mousepads",
-    "precio": 67651,
-    "stock": "disponible",
-    "specs": [
-      "Edición especial Hello Kitty",
-      "Tamaño mediano",
-      "Superficie de tela optimizada"
-    ],
-    "desc": "Mousepad gamer de tela de Razer, edición especial Hello Kitty, tamaño mediano, con base de goma antideslizante.",
-    "ficha": [
-      [
-        "Superficie",
-        "Tela"
-      ],
-      [
-        "Base",
-        "Antideslizante"
-      ],
-      [
-        "Tamaño",
-        "Mediano"
-      ],
-      [
-        "Edición",
-        "Hello Kitty"
-      ]
-    ],
-    "destacado": false,
-    "imagen": "img/productos/mousepad-razer-gigantus-v2-medium-hello-kitty-edition.webp",
-    "attrs": {}
-  },
-  {
     "id": "mousepad-logitech-g740-gaming-400x460",
     "nombre": "Mousepad Logitech G740 Gaming 400x460",
     "origen": "MOUSEPAD LOGITECH G740 GAMING 400X460 943-000804",
@@ -68782,7 +63546,7 @@
     "marca": "Razer",
     "categoria": "Periféricos",
     "sub": "Mousepads",
-    "precio": 79513,
+    "precio": 79888,
     "stock": "disponible",
     "specs": [
       "Tamaño XXL",
