@@ -5,7 +5,7 @@
     "categoria": "Hogar / Oficina",
     "descripcion": "Ideal para trabajo administrativo, navegación, clases online y facturación.",
     "destacado": false,
-    "precio": 467482,
+    "precio": 534139,
     "imagen": "",
     "componentes": [
       {
@@ -25,7 +25,7 @@
         "qty": 1
       },
       {
-        "id": "gabinete-kit-gamer-c-fuente-600w-rgb-teclado-mouse-y-parlantes-aurus",
+        "id": "x-micro-kit-mid-tower-con-fuente-550w-teclado-y-mouse",
         "qty": 1
       }
     ]
@@ -48,7 +48,7 @@
         "qty": 1
       },
       {
-        "id": "lexar-16gb-ddr4-3200mhz",
+        "id": "hiksemi-hiker-16gb-ddr4-3200mhz",
         "qty": 1
       },
       {
@@ -375,11 +375,11 @@
   },
   {
     "id": "pc-pc-gamer-white-edition-ryzen-5-9600x-rtx-5060",
-    "nombre": "PC Gamer White Edition Ryzen 5 9600X + RTX 5060",
+    "nombre": "PC Gamer White Edition Ryzen 5 9600X + RTX 5060 Ti",
     "categoria": "Gamer",
     "descripcion": "Toda blanca: gabinete, placa de video, memoria RGB, cooler ARGB y fuente en blanco. Zen 5 y RTX 5060 para jugar en 1080p ultra con estilo.",
     "destacado": true,
-    "precio": 3364104,
+    "precio": 3494986,
     "imagen": "",
     "componentes": [
       {
@@ -403,7 +403,7 @@
         "qty": 1
       },
       {
-        "id": "msi-geforce-rtx-5060-8gb-ventus-2x-oc-white",
+        "id": "gigabyte-geforce-rtx-5060-ti-8gb-eagle-oc-ice",
         "qty": 1
       },
       {
@@ -422,7 +422,7 @@
     "categoria": "Gamer",
     "descripcion": "El mejor procesador para juegos con 3D V-Cache y RTX 5070: 1440p ultra a altos FPS. Refrigeración líquida ARGB y gabinete panorámico.",
     "destacado": true,
-    "precio": 5778828,
+    "precio": 5773223,
     "imagen": "",
     "componentes": [
       {
@@ -430,7 +430,7 @@
         "qty": 1
       },
       {
-        "id": "gigabyte-b650m-gaming-plus-wifi-ddr5-am5",
+        "id": "msi-b650m-gaming-wifi-ddr5-am5",
         "qty": 1
       },
       {
@@ -438,7 +438,7 @@
         "qty": 1
       },
       {
-        "id": "adata-xpg-armax-rgb-black-16gb-ddr5-6000mhz-cl36-expo",
+        "id": "adata-xpg-novakey-rgb-black-16gb-ddr5-6000mhz-cl48-expo",
         "qty": 2
       },
       {
@@ -446,7 +446,7 @@
         "qty": 1
       },
       {
-        "id": "gigabyte-geforce-rtx-5070-12gb-gaming-oc",
+        "id": "gigabyte-geforce-rtx-5070-12gb-eagle-oc-sff",
         "qty": 1
       },
       {
@@ -465,7 +465,7 @@
     "categoria": "Gamer",
     "descripcion": "Lo máximo: Ryzen 7 9800X3D, RTX 5070 Ti de 16GB, 32GB DDR5 6400 y SSD Gen5. Para 1440p y 4K sin concesiones.",
     "destacado": false,
-    "precio": 6781698,
+    "precio": 7865155,
     "imagen": "",
     "componentes": [
       {
@@ -481,11 +481,11 @@
         "qty": 1
       },
       {
-        "id": "patriot-viper-venom-32gb-2x16gb-ddr5-6400mhz",
-        "qty": 1
+        "id": "adata-xpg-novakey-rgb-black-16gb-ddr5-6000mhz-cl48-expo",
+        "qty": 2
       },
       {
-        "id": "ssd-kingston-fury-renegade-g5-1tb-m-2-nvme-pcie-gen5",
+        "id": "ssd-kingston-fury-renegade-1tb-m-2-nvme-pcie-gen4",
         "qty": 1
       },
       {
@@ -493,7 +493,7 @@
         "qty": 1
       },
       {
-        "id": "fuente-850w-sentey-mbp850-gm-atx-3-1-pcie-5-1-80-plus-bronze-semi-modu",
+        "id": "cooler-master-mwe-gold-v3-850w-80-plus-gold-full-modular",
         "qty": 1
       },
       {
